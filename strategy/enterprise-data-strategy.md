@@ -32,6 +32,23 @@ The architecture should separate data acquisition, integration, analytical inter
 
 Security, governance, quality, lineage, validation, and ownership span every layer.
 
+```mermaid
+flowchart TD
+    A["Operational systems and external sources"] --> B["Bronze / source-aligned preservation"]
+    B --> C["Silver / conformance and quality"]
+    C --> D["Gold / business-ready facts and dimensions"]
+    D --> E["Governed semantic models"]
+    E --> F["Reports and spreadsheets"]
+    E --> G["Planning and applications"]
+    E --> H["Authorized analytical AI"]
+    I["Security, stewardship, lineage and validation"] -.-> B
+    I -.-> C
+    I -.-> D
+    I -.-> E
+```
+
+This is a conceptual medallion example, not a mandatory physical deployment topology. Existing trustworthy curated layers may fulfill a stage; semantic engineering remains a separate responsibility.
+
 A medallion architecture—Bronze for source-aligned preservation, Silver for cleansing and integration, and Gold for business-ready data—is one useful implementation pattern. These layers are not mandatory physical boundaries for every source. Existing curated source-system layers may be leveraged when their meaning, history, quality, and traceability are understood. Gold data alone does not automatically establish the analytical meaning needed for enterprise self-service or conversational analytics.
 
 ## Common execution gaps

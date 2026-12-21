@@ -49,6 +49,24 @@ Shared dimensions, reference data, and business definitions should establish con
 
 Source-system and functional experts must explain how transactions are generated, record grain, underlying business processes, configurations, exceptions, historical changes, and financial and operational implications.
 
+### Star schema layouts
+
+A star schema is a logical modeling pattern: a fact table at a documented grain, related to dimensions with unique keys. The two views below show the **same illustrative Sales model**, with one row per sales line and a single-direction, one-to-many relationship from each dimension to the fact. PK denotes a unique dimension key and FK the matching fact key. Neither layout changes DAX filter behavior.
+
+#### Hub-and-spoke
+
+![Hub-and-spoke Sales star schema with Date, Product, Customer and Entity dimensions](../visuals/star-schema-hub-spoke.svg)
+
+Use this layout to communicate the business process and its analytical perspectives. It makes the fact and the role of each dimension obvious in a design discussion.
+
+#### Inverted-L
+
+![Inverted-L Sales star schema with Date and Product above, Customer and Entity to the left, and Sales below and right](../visuals/star-schema-inverted-l.svg)
+
+For an engineering workspace, an inverted-L arrangement can be more practical: align commonly used dimensions along the top and left, keep related facts below/right, and minimize crossing relationship lines. For a multi-fact model, group related facts and shared dimensions rather than crowding a single layout; separate subject-area views can make a model easier to review.
+
+The important decisions are grain, unique dimension keys, relationship cardinality, direction, role-playing dimensions, and the semantics of any exceptional paths—not which visual arrangement is used. See [Microsoft's star schema guidance](https://learn.microsoft.com/en-us/power-bi/guidance/star-schema) and the [synthetic finance lab](../reference-implementations/finance-model/README.md#schema-contract) for a practical two-fact example.
+
 ## Governed business logic
 
 Enterprise definitions should be centrally coordinated where consistency is necessary. However, organizations must preserve legitimate distinctions between business concepts.

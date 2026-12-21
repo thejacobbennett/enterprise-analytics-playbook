@@ -16,6 +16,12 @@ A central analytics organization should establish enterprise technical excellenc
 
 These responsibilities may reside within one function or closely aligned teams.
 
+### Federated delivery in practice
+
+![A central hub of COE, enterprise development and enablement connected to qualified business-aligned teams](../visuals/coe-hub-spoke.svg)
+
+The hub owns shared responsibilities and supports technical delivery at the spokes. Business teams can own specialized solutions when they have the capability and accountability to do so; the connections depict collaboration, not an organizational chart.
+
 ## Detailed responsibility matrix
 
 | Function | Central COE | Enterprise development | Business-aligned analytics |
@@ -50,6 +56,21 @@ Where practical, these capabilities should provide building blocks that business
 Enterprise foundations create leverage by reducing the technical effort required to deliver subsequent business solutions.
 
 ## Determining technical ownership
+
+```mermaid
+flowchart TD
+    A["Assess scope, reuse, risk and support"] --> B{"Enterprise-wide or shared strategic asset?"}
+    B -->|Yes| C["Enterprise-led or joint ownership"]
+    B -->|No| D{"Qualified domain team and clear support?"}
+    D -->|Yes| E["Business-led within shared standards"]
+    D -->|Not yet| F["Collaborative or central-led delivery"]
+    C --> G["Agree business and technical owners"]
+    E --> G
+    F --> G
+    G --> H["Review ownership when scope or capability changes"]
+```
+
+Use this as a starting point, not an automatic assignment rule; risk, dependencies and the business's ability to sustain the solution can warrant a different arrangement.
 
 Ownership should be based on enterprise reach, potential reuse, business specialization, technical complexity, risk and criticality, demonstrated business technical capability, and the ability to maintain and support the resulting solution.
 

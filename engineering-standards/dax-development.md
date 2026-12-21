@@ -4,6 +4,17 @@
 
 ## Measure architecture
 
+```mermaid
+flowchart TD
+    A["Fact amount or quantity"] --> B["Base measures"]
+    B --> C["Approved business definitions"]
+    C --> D["Time or scenario context"]
+    D --> E["Variances, ratios and rates"]
+    E --> F["Text, color and format helpers"]
+```
+
+Each layer has a distinct responsibility. Base measures remain reusable and numeric, and presentation consumes rather than rewrites approved values.
+
 Organize calculations as a dependency graph, not a bag of independent formulas. A source-level amount or quantity feeds base measures; an approved classification layer determines business measures; scenario and period logic transforms those measures; comparisons and ratios consume numeric results; display helpers consume those results without changing them.
 
 | Layer | Typical purpose | Example |
@@ -33,6 +44,19 @@ Work with a calendar that supplies an ordered period index, fiscal year, fiscal 
 A selected range can be transformed into an equally aligned comparison range, including YTD-to-prior-YTD, rolling windows, and full-year-to-prior-full-year. For point-in-time measures, use opening and closing boundary dates consistently across ratio and cash-flow calculations. Confirm prior-year comparability for 53-week years and historical mapping changes.
 
 ## UDF versus calculation group versus script
+
+```mermaid
+flowchart TD
+    A["Need reusable business logic?"] --> B{"Shared approved measure?"}
+    B -->|Yes| S["Shared semantic model"]
+    B -->|No| C{"Need a callable function with parameters?"}
+    C -->|Yes| D["DAX UDF with explicit contract"]
+    C -->|No| E{"Apply common transformation across measures?"}
+    E -->|Yes| F["Calculation group with precedence and exclusions"]
+    E -->|No| G["Curated explicit measures / script to scaffold if useful"]
+```
+
+These mechanisms are complementary. A UDF may implement logic invoked by measures or a calculation group; a script can generate reviewed model objects. Evaluate compatibility, semantics and discoverability.
 
 Use a scalar UDF for reusable numeric or text transformation. Use an expression parameter for a function that deliberately reevaluates a measure after changing date or scenario context; a scalar evaluated in the caller context cannot be re-aggregated retrospectively. Use a calculation group for common transformations applicable to many explicit measures, with precedence and exclusions for non-additive measures. Use a script to materialize curated measures when discoverability matters. A shared semantic model is the preferred distribution mechanism for governed business measures; UDFs replicated to independent models still require release management.
 

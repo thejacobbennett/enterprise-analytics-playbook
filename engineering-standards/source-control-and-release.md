@@ -6,6 +6,23 @@ PBIP is a project structure; TMDL represents the semantic model and PBIR represe
 
 ## Development flow
 
+```mermaid
+flowchart TD
+    A["Versioned baseline"] --> B["Feature branch / isolated development"]
+    B --> C["Review TMDL or PBIR diff"]
+    C --> D["Static checks and development engine tests"]
+    D --> E{"Technical and business review"}
+    E -->|Revise| B
+    E -->|Approved| F["Test deployment and security / UAT"]
+    F --> G{"Release gate passed?"}
+    G -->|No| B
+    G -->|Yes| H["Authorized production deployment"]
+    H --> I["Verify freshness, monitor and record version"]
+    I -->|Incident requiring recovery| J["Approved rollback / recovery"]
+```
+
+A merge alone is not a production deployment. Environment bindings, security, test outcomes and authorization remain explicit gates.
+
 1. Start from a versioned baseline. Create a scoped branch and identify the business requirement, model/report dependencies and acceptance checks.
 2. Work against an isolated development copy with synthetic or authorized data. For metadata automation, run dry-run and review the exact objects targeted. Preserve stable identifiers; avoid replacing an existing model wholesale merely to add a shared component.
 3. Inspect TMDL/PBIR changes. Ensure file structure, relationships, labels, expression dependencies, object references and formats remain valid. Check secrets and private identifiers.

@@ -12,6 +12,22 @@ Master data establishes consistent representations of important business entitie
 
 **Local system entities → Entity resolution and crosswalks → Governed enterprise entities.**
 
+```mermaid
+flowchart TD
+    A["Source A / local customer ID"] --> M["Standardize, match and resolve identity"]
+    B["Source B / different customer ID"] --> M
+    C["Source C / local customer ID"] --> M
+    M --> Q{"Match and hierarchy sufficiently trusted?"}
+    Q -->|Yes| X["Crosswalk with source keys and enterprise ID"]
+    Q -->|No| R["Steward reviews exception"]
+    R -->|Correct or approve| M
+    R -->|Still unresolved| U["Flag and preserve unmatched record"]
+    X --> D["Governed customer dimension"]
+    D --> E["Cross-system facts and semantic models"]
+```
+
+Keep local identifiers and effective history so financial and operational results remain traceable. Unresolved records are surfaced, not silently removed.
+
 Master data management requires:
 
 - Persistent enterprise identifiers.

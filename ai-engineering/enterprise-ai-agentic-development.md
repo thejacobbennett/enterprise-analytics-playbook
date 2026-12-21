@@ -32,6 +32,25 @@ Different AI experiences should consume the appropriate sources of business cont
 
 **Business question or workflow → AI assistant or agent → Authorized analytical data, business context, and knowledge → Validated insight or authorized action.**
 
+```mermaid
+flowchart TD
+    U["User question or workflow request"] --> I["Identity and risk check"]
+    I --> A["Assistant or scoped agent"]
+    A --> M["Authorized models and measures"]
+    A --> K["Authorized knowledge and context"]
+    M --> V["Check grounding, context and permissions"]
+    K --> V
+    V --> Q{"Evidence sufficient and authorized?"}
+    Q -->|No| C["Clarify, disclose limitations or stop"]
+    Q -->|Yes| R{"External or consequential action?"}
+    R -->|No| S["Return supported insight"]
+    R -->|Yes| G["Apply required approval and access checks"]
+    G -->|Approved| X["Execute permitted action and audit"]
+    G -->|Not approved| C
+```
+
+The architecture is conceptual. Access checks, evaluation, monitoring and audit are cross-cutting requirements; not every question requires a semantic model or action.
+
 Identity, permissions, evaluation, auditability, and appropriate human oversight apply throughout.
 
 ## Semantic models and business ontologies

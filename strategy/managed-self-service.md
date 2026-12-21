@@ -80,6 +80,23 @@ A successful business-developed solution can be promoted into an enterprise capa
 
 ## Routing analytical requests
 
+```mermaid
+flowchart TD
+    A["Business question or desired capability"] --> B{"Trusted answer already available?"}
+    B -->|Yes| C["Discover, access and explore"]
+    B -->|No| D{"Can a governed model answer it?"}
+    D -->|Yes| E["New analysis or thin report"]
+    D -->|No| F{"Qualified team and local scope?"}
+    F -->|Yes| G["Business-led domain extension"]
+    F -->|No| H["Collaborative or enterprise-led foundation"]
+    E --> I["Publish according to audience and risk"]
+    G --> I
+    H --> I
+    I --> J["Review ownership, quality and support"]
+```
+
+A conversational or application-based experience can also be appropriate when authorized and fit for purpose. Route advanced AI, predictive and high-risk use cases to suitable experts.
+
 | Business need | Appropriate delivery path |
 |---|---|
 | Answer available in existing content | Improve discovery, authorized access, or user education. |

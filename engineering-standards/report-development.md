@@ -11,6 +11,12 @@
 | Approved definitions and documented exceptions | Report measures specific to local questions |
 | Metadata, refresh and support visibility | Additional analysis pages and drill-through detail |
 
+### Example: shared report layout
+
+![Report wireframe highlighting consistent navigation, decision context, KPI area, trend, comparison and drill-through](../visuals/report-layout-blueprint.svg)
+
+The wireframe is a design reference, not a mandatory template or representation of actual company results. Preserve familiar navigation, date and unit context, distribution, ownership and support; vary the analytical content according to the business decision.
+
 ## Design procedure
 
 1. Identify audience, decisions, expected actions, review cadence and device constraints. Sketch the decision flow before building visuals.

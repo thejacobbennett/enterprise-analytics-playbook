@@ -8,6 +8,10 @@ A professional strategy, engineering standards and reusable technical resource l
 
 My approach is grounded in experience across finance, business operations, analytics engineering, development, platform administration and technical leadership. I believe organizations should centralize capabilities that benefit from enterprise scale while distributing development where business proximity and demonstrated technical expertise create greater value.
 
+![Enterprise analytics from data foundations through governed semantics to decision experiences](visuals/playbook-overview.svg)
+
+[Browse the visual guide](visuals/README.md) · [Semantic model layouts](architecture/semantic-model-architecture.md#star-schema-layouts) · [Federated operating model](strategy/center-of-excellence.md#federated-delivery-in-practice)
+
 ## Explore the playbook
 
 | Area | What you will find |

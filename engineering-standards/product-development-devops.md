@@ -8,6 +8,17 @@ Analytical solutions should be treated as maintained business products rather th
 
 ## Development lifecycle
 
+```mermaid
+flowchart TD
+    A["Engage and discover"] --> B["Design and build"]
+    B --> C["Reconcile and validate"]
+    C -->|Changes needed| B
+    C -->|Accepted| D["Release and enable users"]
+    D --> E["Monitor and support"]
+    E -->|Enhance| A
+    E -->|Retire when justified| F["Controlled retirement"]
+```
+
 | Stage | Primary activities |
 |---|---|
 | Engagement and discovery | Business needs, source discovery, requirements, ownership and success criteria |

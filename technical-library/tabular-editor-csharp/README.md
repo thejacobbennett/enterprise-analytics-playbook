@@ -19,6 +19,23 @@ Each `.cs` is an independent advanced script intended for Tabular Editor 2/3 wit
 
 ## Usage principles
 
+```mermaid
+flowchart TD
+    A["Select compatible disposable model and script"] --> B{"Read-only or mutation?"}
+    B -->|Read-only| C["Run diagnostics locally"]
+    B -->|Mutation| D["Run with apply = false"]
+    D --> E["Review exact proposed object changes"]
+    E --> F{"Approved and backed up?"}
+    F -->|No| G["Stop or revise configuration"]
+    F -->|Yes| H["Set apply = true and rerun"]
+    H --> I["Inspect diff and engine validate"]
+    I --> J{"Validation passed?"}
+    J -->|No| G
+    J -->|Yes| K["Save manually, commit and use release process"]
+```
+
+This is a safe execution pattern, not an automated deployment system; scripts do not save or deploy on your behalf.
+
 Selection is an explicit choice, not proof a change is appropriate. Review report/Excel/semantic dependency impacts. On changes to relationships, security, partitions, hidden status, sort and names, thoroughly validate the actual model. A model can have downstream consumers not visible to the script. Preserve actual business descriptions; never use unrestricted generated text as approved business metadata. Diagnostics may contain confidential object names; keep them local and approved.
 
 References: [Tabular Editor scripting API](https://docs.tabulareditor.com/en/api/index.html), [C# scripts](https://docs.tabulareditor.com/en/features/csharp-scripts.html), [column properties](https://docs.tabulareditor.com/en/references/object-properties/columns.html).

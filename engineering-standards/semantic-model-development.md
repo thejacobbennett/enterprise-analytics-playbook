@@ -17,6 +17,21 @@ Use shared models where common meaning and security matter. A model can span adj
 
 ## Model design procedure
 
+```mermaid
+flowchart TD
+    A["Decisions, users and security boundaries"] --> B["Define fact grain and dimensions"]
+    B --> C["Confirm keys, relationships and filtering"]
+    C --> D["Choose storage and connectivity"]
+    D --> E["Build reusable measures and metadata"]
+    E --> F["Reconcile totals and test exceptional context"]
+    F --> G["Security and performance review"]
+    G --> H{"Ready for consumers?"}
+    H -->|Revise| B
+    H -->|Yes| I["Publish and steward model"]
+```
+
+See the [hub-and-spoke and inverted-L examples](../architecture/semantic-model-architecture.md#star-schema-layouts) for alternate ways to organize model diagrams.
+
 1. Identify primary decisions, intended consumers, source owner, data freshness expectations and authorization boundaries.
 2. Document every fact grain in one sentence: one row represents what, at which date/time, and for which entity? Identify additive, semi-additive and non-additive fields.
 3. Create dimensions with tested uniqueness and stable identifiers; preserve source crosswalks and historical attributes where needed. Resolve or explicitly surface unknown members; do not silently discard orphaned transactions.

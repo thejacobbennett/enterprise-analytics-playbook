@@ -18,6 +18,19 @@ The illustrative finance architecture separates raw accounting facts, financial 
 
 ## Measure architecture
 
+```mermaid
+flowchart TD
+    L["Ledger facts at defined grain"] --> B["Base scenario measures"]
+    B --> M["Governed account classifications"]
+    M --> T["Period or scenario transformation"]
+    T --> C["Numeric comparisons and ratios"]
+    S["Balance snapshots at closing boundary"] --> Q["Opening and closing balance logic"]
+    Q --> C
+    C --> P["Statement presentation and formatting"]
+```
+
+Transaction flows and semi-additive snapshots remain separate until a calculation explicitly combines compatible outcomes. Presentation does not alter the numeric results.
+
 A base measure aggregates a homogeneous amount for the chosen scenario. Account classification creates approved revenue, cost and operating metrics; use domain-specific functions or measures backed by a mapping contract. Time functions reevaluate expression parameters under fiscal context. Scenario comparisons use identical classification and comparable time windows. Ratios use matched numerator and denominator scopes. Presentation handles statement lines, sorting, row visibility, labels, and favorable/unfavorable indicators without changing accounting totals.
 
 ## Balance sheet, cash flow and adjustments

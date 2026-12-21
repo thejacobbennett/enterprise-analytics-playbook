@@ -14,6 +14,10 @@ This reproducible reference fixture demonstrates the relationship between scenar
 
 ## Schema contract
 
+![Schema of the lab: Date and Entity are shared dimensions; Account and Scenario filter Ledger only; no fact-to-fact relationship](../../visuals/finance-lab-schema.svg)
+
+This diagram matches the included CSV schema. In the simplified lab, balances are actual-only and a scenario selection does not filter the `BalanceSnapshot` fact. In a production model, scenario applicability and account classification for balances require explicit business rules.
+
 | Table/file | Grain | Columns |
 |---|---|---|
 | Date.csv | Daily row, 2024–2025 | Date (date), Year, MonthNumber, MonthName, MonthEnd (date), MonthIndex, YearMonth |
