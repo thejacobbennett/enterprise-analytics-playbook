@@ -1,0 +1,30 @@
+createOrReplace
+	/// Approved disconnected window map: one row per AnchorIndex, WindowKey, ComparisonOffset. Never infer prior periods by subtracting 12.
+	function 'Portfolio.Fiscal.MappedWindow' =
+		( valueExpr : SCALAR NUMERIC EXPR, anchorIndex : INT64, windowKey : STRING, comparisonOffset : INT64 ) =>
+			VAR windowRows = FILTER ( ALL ( FiscalWindowMap ), FiscalWindowMap[AnchorIndex] = anchorIndex && FiscalWindowMap[WindowKey] = windowKey && FiscalWindowMap[ComparisonOffset] = comparisonOffset )
+			VAR firstIndex = MAXX ( windowRows, FiscalWindowMap[FirstRegularIndex] )
+			VAR lastIndex = MAXX ( windowRows, FiscalWindowMap[LastRegularIndex] )
+			RETURN IF ( NOT ISBLANK ( anchorIndex ) && NOT ISBLANK ( windowKey ) && NOT ISBLANK ( comparisonOffset ) && COUNTROWS ( windowRows ) = 1, Portfolio.Fiscal.RegularWindow ( valueExpr, firstIndex, lastIndex ) )
+
+	/// Opening snapshot boundary supplied by the approved map; an absent snapshot stays blank.
+	function 'Portfolio.Fiscal.MappedOpening' =
+		( balanceExpr : SCALAR NUMERIC EXPR, anchorIndex : INT64, windowKey : STRING, comparisonOffset : INT64 ) =>
+			VAR windowRows = FILTER ( ALL ( FiscalWindowMap ), FiscalWindowMap[AnchorIndex] = anchorIndex && FiscalWindowMap[WindowKey] = windowKey && FiscalWindowMap[ComparisonOffset] = comparisonOffset )
+			RETURN IF ( NOT ISBLANK ( anchorIndex ) && NOT ISBLANK ( windowKey ) && NOT ISBLANK ( comparisonOffset ) && COUNTROWS ( windowRows ) = 1, Portfolio.Fiscal.AtPeriod ( balanceExpr, MAXX ( windowRows, FiscalWindowMap[OpeningSnapshotIndex] ) ) )
+
+	/// Closing snapshot boundary supplied by the approved map; do not sum adjustment versions.
+	function 'Portfolio.Fiscal.MappedClosing' =
+		( balanceExpr : SCALAR NUMERIC EXPR, anchorIndex : INT64, windowKey : STRING, comparisonOffset : INT64 ) =>
+			VAR windowRows = FILTER ( ALL ( FiscalWindowMap ), FiscalWindowMap[AnchorIndex] = anchorIndex && FiscalWindowMap[WindowKey] = windowKey && FiscalWindowMap[ComparisonOffset] = comparisonOffset )
+			RETURN IF ( NOT ISBLANK ( anchorIndex ) && NOT ISBLANK ( windowKey ) && NOT ISBLANK ( comparisonOffset ) && COUNTROWS ( windowRows ) = 1, Portfolio.Fiscal.AtPeriod ( balanceExpr, MAXX ( windowRows, FiscalWindowMap[ClosingSnapshotIndex] ) ) )
+
+	/// Mean of prior comparable mapped windows. Missing windows are skipped only when requireCompleteHistory is false.
+	function 'Portfolio.Fiscal.PriorWindowAverage' =
+		( valueExpr : SCALAR NUMERIC EXPR, anchorIndex : INT64, windowKey : STRING, years : INT64, requireCompleteHistory : BOOLEAN ) =>
+			IF ( years > 0 && years <= 20 && NOT ISBLANK ( anchorIndex ) && NOT ISBLANK ( windowKey ),
+				VAR results = ADDCOLUMNS ( GENERATESERIES ( 1, years ), "@WindowValue",
+					VAR comparisonOffset = [Value]
+					RETURN Portfolio.Fiscal.MappedWindow ( valueExpr, anchorIndex, windowKey, comparisonOffset ) )
+				VAR available = FILTER ( results, NOT ISBLANK ( [@WindowValue] ) )
+				RETURN IF ( NOT requireCompleteHistory || COUNTROWS ( available ) = years, AVERAGEX ( available, [@WindowValue] ) ) )

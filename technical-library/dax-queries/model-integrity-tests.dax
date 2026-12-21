@@ -1,0 +1,16 @@
+// Jacob Bennett · Bulldog Analytics
+// Finance fixture assertions, use an authorized disposable model. Expected each Failures = 0.
+EVALUATE
+VAR orphanAccounts = FILTER ( Ledger, ISBLANK ( Ledger[AccountKey] ) || ISBLANK ( RELATED ( Account[AccountKey] ) ) )
+VAR orphanEntities = FILTER ( Ledger, ISBLANK ( Ledger[Entity] ) || ISBLANK ( RELATED ( Entity[Entity] ) ) )
+VAR badDates = FILTER ( Ledger, ISBLANK ( Ledger[Date] ) || ISBLANK ( RELATED ( 'Date'[Date] ) ) || MOD ( Ledger[Date], 1 ) <> 0 )
+VAR dateRows = COUNTROWS ( 'Date' )
+VAR dateKeys = COUNTROWS ( DISTINCT ( 'Date'[Date] ) )
+VAR dateSpan = DATEDIFF ( MIN ( 'Date'[Date] ), MAX ( 'Date'[Date] ), DAY ) + 1
+RETURN
+    UNION (
+        ROW ( "Test", "Ledger account key integrity", "Failures", COALESCE ( COUNTROWS ( orphanAccounts ), 0 ) ),
+        ROW ( "Test", "Ledger entity key integrity", "Failures", COALESCE ( COUNTROWS ( orphanEntities ), 0 ) ),
+        ROW ( "Test", "Ledger dates match calendar and are date-only", "Failures", COALESCE ( COUNTROWS ( badDates ), 0 ) ),
+        ROW ( "Test", "Calendar unique nonblank contiguous dates", "Failures", IF ( dateRows > 0 && dateRows = dateKeys && dateRows = dateSpan && NOT CONTAINS ( 'Date', 'Date'[Date], BLANK () ), 0, 1 ) )
+    )

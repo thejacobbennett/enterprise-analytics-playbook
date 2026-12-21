@@ -1,0 +1,30 @@
+createOrReplace
+	/// Explicit caller-defined keys; return blank on absent, duplicate or unrecognized choice. EXPR branches defer evaluation.
+	function 'Portfolio.Select.Two' =
+		( selectedKey : STRING, keyOne : STRING, firstExpr : SCALAR NUMERIC EXPR, keyTwo : STRING, secondExpr : SCALAR NUMERIC EXPR ) =>
+			IF ( ISBLANK ( selectedKey ) || keyOne = keyTwo, BLANK (), SWITCH ( selectedKey, keyOne, firstExpr, keyTwo, secondExpr, BLANK () ) )
+
+	/// Three-way selection, e.g. governed unit alternatives. The selected measures must already implement conversion.
+	function 'Portfolio.Select.Three' =
+		( selectedKey : STRING, keyOne : STRING, firstExpr : SCALAR NUMERIC EXPR, keyTwo : STRING, secondExpr : SCALAR NUMERIC EXPR, keyThree : STRING, thirdExpr : SCALAR NUMERIC EXPR ) =>
+			IF ( ISBLANK ( selectedKey ) || keyOne = keyTwo || keyOne = keyThree || keyTwo = keyThree, BLANK (), SWITCH ( selectedKey, keyOne, firstExpr, keyTwo, secondExpr, keyThree, thirdExpr, BLANK () ) )
+
+	/// Text-only variance label. Ratio deltas are displayed in percentage points; missing inputs never become zero.
+	function 'Portfolio.Display.DeltaText' =
+		( actualValue : NUMERIC, targetValue : NUMERIC, percentPoints : BOOLEAN, higherIsBetter : BOOLEAN ) =>
+			VAR delta = Portfolio.Math.VarianceAmount ( actualValue, targetValue )
+			VAR relative = Portfolio.Math.VariancePct ( actualValue, targetValue )
+			VAR statusText = Portfolio.Display.VarianceStatus ( delta, higherIsBetter )
+			RETURN IF ( ISBLANK ( delta ), "No comparison", IF ( percentPoints, FORMAT ( 100 * delta, "+0.0;-0.0;0.0", "en-US" ) & " pp", FORMAT ( delta, "+#,##0.00;-#,##0.00;0.00", "en-US" ) & IF ( ISBLANK ( relative ), "", " | " & FORMAT ( relative, "+0.0%;-0.0%;0.0%", "en-US" ) ) ) & " | " & statusText )
+
+	/// Compose title from approved display metadata. Explicit arguments avoid hidden model dependencies.
+	function 'Portfolio.Display.MetricTitle' =
+		( metricLabel : STRING, unitLabel : STRING, windowLabel : STRING, currencyCode : STRING ) =>
+			COALESCE ( metricLabel, "Select a metric" ) & IF ( NOT ISBLANK ( unitLabel ) && unitLabel <> "", " per " & unitLabel, "" ) & IF ( NOT ISBLANK ( windowLabel ) && windowLabel <> "", " | " & windowLabel, "" ) & IF ( NOT ISBLANK ( currencyCode ) && currencyCode <> "", " (" & currencyCode & ")", "" )
+
+	/// Inclusive open-ended aging range. Blank ages are unknown, not zero. Preserve existing day filters.
+	function 'Portfolio.Aging.Between' =
+		( valueExpr : SCALAR NUMERIC EXPR, daysColumn : COLUMNREF, fromDays : INT64, throughDays : INT64 ) =>
+			IF ( NOT ISBLANK ( fromDays ) && NOT ISBLANK ( throughDays ) && fromDays > throughDays, BLANK (),
+				CALCULATE ( valueExpr, KEEPFILTERS ( FILTER ( VALUES ( daysColumn ),
+					NOT ISBLANK ( daysColumn ) && ( ISBLANK ( fromDays ) || daysColumn >= fromDays ) && ( ISBLANK ( throughDays ) || daysColumn <= throughDays ) ) ) ) )

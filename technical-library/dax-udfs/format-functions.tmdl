@@ -1,0 +1,60 @@
+createOrReplace
+	/// Return a quoted model-format literal. Reject control characters and embedded quotes in caller-provided suffixes.
+	function 'Portfolio.Format.Literal' =
+		( labelText : STRING ) =>
+			IF ( ISBLANK ( labelText ) || labelText = "", "", IF ( CONTAINSSTRING ( labelText, UNICHAR ( 34 ) ) || CONTAINSSTRING ( labelText, UNICHAR ( 10 ) ) || CONTAINSSTRING ( labelText, UNICHAR ( 13 ) ), BLANK (), UNICHAR ( 34 ) & labelText & UNICHAR ( 34 ) ) )
+
+	/// Numeric model-format body with optional K/M/B scaling. Use visual display units None. Preserve the numeric measure itself.
+	function 'Portfolio.Format.NumberBody' =
+		( amount : NUMERIC, decimalPlaces : INT64, useScale : BOOLEAN ) =>
+			VAR places = MAX ( 0, MIN ( 6, COALESCE ( decimalPlaces, 0 ) ) )
+			VAR scaledPlaces = MAX ( 1, places )
+			VAR magnitude = ABS ( amount )
+			VAR factor = SWITCH ( TRUE (),
+				NOT useScale, 1,
+				ROUND ( magnitude / 1000000, scaledPlaces ) >= 1000, 1000000000,
+				ROUND ( magnitude / 1000, scaledPlaces ) >= 1000, 1000000,
+				ROUND ( magnitude, places ) >= 1000, 1000,
+				1 )
+			VAR precision = IF ( factor = 1, places, scaledPlaces )
+			VAR commas = SWITCH ( factor, 1000, ",", 1000000, ",,", 1000000000, ",,,", "" )
+			VAR suffix = SWITCH ( factor, 1000, "K", 1000000, "M", 1000000000, "B", "" )
+			RETURN IF ( ISBLANK ( amount ), BLANK (), "#,##0" & commas & IF ( precision > 0, "." & REPT ( "0", precision ), "" ) & Portfolio.Format.Literal ( suffix ) )
+
+	/// Positive, negative and zero format sections. Exact Boolean options avoid fragile substring matching.
+	function 'Portfolio.Format.Sections' =
+		( body : STRING, signedPositive : BOOLEAN, accountingNegative : BOOLEAN, zeroAsDash : BOOLEAN ) =>
+			IF ( ISBLANK ( body ), BLANK (), IF ( signedPositive, "+", "" ) & body & ";" & IF ( accountingNegative, "(" & body & ")", "-" & body ) & ";" & IF ( zeroAsDash, Portfolio.Format.Literal ( "-" ), body ) )
+
+	/// Whitelist display symbols; unknown code deliberately returns no symbol, not a conversion.
+	function 'Portfolio.Format.CurrencySymbol' =
+		( currencyCode : STRING ) =>
+			Portfolio.Format.Literal ( SWITCH ( UPPER ( currencyCode ), "USD", "$", "EUR", "€", "GBP", "£", "JPY", "¥", "CAD", "C$", "AUD", "A$", "" ) )
+
+	/// Numeric amount display in a specified currency. Currency selection and FX conversion are separate responsibilities.
+	function 'Portfolio.Format.Currency' =
+		( amount : NUMERIC, currencyCode : STRING, decimalPlaces : INT64, useScale : BOOLEAN = FALSE (), accountingNegative : BOOLEAN = TRUE (), zeroAsDash : BOOLEAN = FALSE () ) =>
+			IF ( ISBLANK ( amount ), BLANK (), Portfolio.Format.Sections ( Portfolio.Format.CurrencySymbol ( currencyCode ) & Portfolio.Format.NumberBody ( amount, decimalPlaces, useScale ), FALSE (), accountingNegative, zeroAsDash ) )
+
+	/// Currency per compatible unit; unit label must come from governed metadata, not arbitrary free text.
+	function 'Portfolio.Format.CurrencyPerUnit' =
+		( amount : NUMERIC, currencyCode : STRING, unitLabel : STRING, decimalPlaces : INT64, useScale : BOOLEAN = FALSE () ) =>
+			VAR suffix = Portfolio.Format.Literal ( IF ( unitLabel <> "", "/" & unitLabel, "" ) )
+			RETURN IF ( ISBLANK ( amount ) || ( unitLabel <> "" && ISBLANK ( suffix ) ), BLANK (), Portfolio.Format.Sections ( Portfolio.Format.CurrencySymbol ( currencyCode ) & Portfolio.Format.NumberBody ( amount, decimalPlaces, useScale ) & suffix, FALSE (), TRUE (), FALSE () ) )
+
+	/// Quantity display with explicitly approved unit label; no conversion is performed.
+	function 'Portfolio.Format.Quantity' =
+		( amount : NUMERIC, unitLabel : STRING, decimalPlaces : INT64, useScale : BOOLEAN = FALSE () ) =>
+			VAR suffix = Portfolio.Format.Literal ( IF ( unitLabel <> "", " " & unitLabel, "" ) )
+			RETURN IF ( ISBLANK ( amount ) || ( unitLabel <> "" && ISBLANK ( suffix ) ), BLANK (), Portfolio.Format.Sections ( Portfolio.Format.NumberBody ( amount, decimalPlaces, useScale ) & suffix, FALSE (), FALSE (), FALSE () ) )
+
+	/// Percentage format for a fractional numeric value (0.125 displays 12.5% at one decimal place).
+	function 'Portfolio.Format.Percentage' =
+		( amount : NUMERIC, decimalPlaces : INT64, signedPositive : BOOLEAN = FALSE (), zeroAsDash : BOOLEAN = FALSE () ) =>
+			VAR places = MAX ( 0, MIN ( 6, COALESCE ( decimalPlaces, 0 ) ) )
+			RETURN IF ( ISBLANK ( amount ), BLANK (), Portfolio.Format.Sections ( "0" & IF ( places > 0, "." & REPT ( "0", places ), "" ) & "%", signedPositive, FALSE (), zeroAsDash ) )
+
+	/// Card display: two decimal places below the configurable threshold; one above.
+	function 'Portfolio.Format.CardCurrency' =
+		( amount : NUMERIC, currencyCode : STRING, threshold : NUMERIC ) =>
+			IF ( ISBLANK ( threshold ) || threshold <= 0, BLANK (), Portfolio.Format.Currency ( amount, currencyCode, IF ( ABS ( amount ) < threshold, 2, 1 ), TRUE (), TRUE (), FALSE () ) )

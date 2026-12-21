@@ -29,8 +29,20 @@ The contract arrows show prerequisites, not a claim that every function depends 
 | Portfolio.Time | Deferred expression and explicit date boundaries | Requires a model date table named Date with a Date column and appropriate active relationships |
 | Portfolio.Finance | A scenario expression with a governed account category contract | Model-bound; sample adapter for generic Revenue/Cost categories |
 | Portfolio.Fiscal | Explicit fiscal year, quarter, ordered period and adjustment policy | Model-bound; separate fiscal-period adapter, not installed in the daily-date fixture |
+| Portfolio.Format | Numeric format strings, currency/unit labels and scaling | Portable; no conversion or model references |
+| Portfolio.Select | Stable keys and deferred expressions | Portable |
+| Portfolio.Aging | Explicit inclusive bounds, column reference | Model-bound column passed by caller |
+| Portfolio.FilterSummary | Direct column selections and month ranges | Model objects passed by caller |
+| Portfolio.Calendar | Classic calendar time intelligence | Complete date table; separate from fiscal mapping |
 
 `VAL` (default for scalars) captures a value from the call context. `EXPR` defers evaluation to the function context; time functions need this semantics so CALCULATE can re-evaluate the supplied measure, rather than receiving a frozen aggregate. Pass `[Revenue]`, not an already evaluated variable, where re-evaluation is required. The date functions supplied here use inclusive calendar windows and an explicit Date contract; fiscal period indexes, adjustment periods and 53-week calendars need a separate adapter. Month-based comparisons must use comparable fiscal definitions.
+
+
+
+## Additional components
+
+- [Presentation, selection and filtering functions](presentation-and-selection.md)
+- [Explicit fiscal window mapping](fiscal-window-mapping.md)
 
 ## Install and validate
 
@@ -40,7 +52,8 @@ The contract arrows show prerequisites, not a claim that every function depends 
 4. Only if the Date contract matches, install [date-contract-functions.tmdl](date-contract-functions.tmdl). Run [test-date-functions.dax](test-date-functions.dax) on the synthetic fixture after loading both scripts. Validate context reevaluation and compare with equivalent non-UDF queries.
 5. Optional: for the synthetic model, review [finance-contract-functions.tmdl](finance-contract-functions.tmdl) and run [test-finance-functions.dax](test-finance-functions.dax). The category-total function deliberately removes Account filters, unlike the category-within-selection function. Use the appropriate one for statement totals vs account-row analysis.
 6. Optional: install [fiscal-period-contract-functions.tmdl](fiscal-period-contract-functions.tmdl) only in a model with the stated contract. See [fiscal adapter contract](fiscal-adapter-contract.md). This adapter does not run in the included daily calendar model.
-7. Save project, run engine validation and commit definitions. Deploy through existing change control. Do not replace the model's complete `functions.tmdl` file or overwrite a newer component without review.
+7. Install the format, selection, filter-context or calendar-reference scripts as needed using the [presentation and selection guide](presentation-and-selection.md). For mapped fiscal comparisons, install the fiscal map functions after the fiscal-period module using the [map contract](fiscal-window-mapping.md).
+8. Save project, run engine validation and commit definitions. Deploy through existing change control. Do not replace the model's complete `functions.tmdl` file or overwrite a newer component without review.
 
 ## Examples
 
@@ -53,4 +66,4 @@ Cost Variance Status = Portfolio.Display.VarianceStatus ( [Cost Variance], FALSE
 
 For dynamic time selection, define one approved window selector and pass its explicit start/end to `Portfolio.Time.Window`. Opening/closing use boundary functions and approved snapshot rules; never add adjustment snapshots blindly. Financial statement display and zero suppression remain separate helpers. Forecast accuracy here uses one-minus-absolute-relative-error, may be negative, and is blank for zero actual; use a separately approved aggregation policy.
 
-The supplied scripts have been authored against documented syntax, but have not been executed in a Power BI engine. Verify your target runtime. Future components: fiscal-index adapter, scenario calculation groups, comparable 53-week windows, restatement policies, dynamic income statement lines and specialized finance ratios.
+The supplied scripts have been authored against documented syntax, but have not been executed in a Power BI engine. Verify your target runtime. The fiscal-index mapping and statement layout adapters are supplied as model-bound examples. Future components include tested scenario calculation groups, production restatement adapters, and specialized finance ratios.

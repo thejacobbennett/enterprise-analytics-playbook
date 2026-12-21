@@ -1,0 +1,21 @@
+// Jacob Bennett · Bulldog Analytics
+// Independent credit exposure adapter. Install no model function until approved.
+// Customer[CustomerKey] unique; Date active to FactReceivable snapshot, AgingBucket filters fact.
+// Existing [Credit Limit] and [Open Balance] measures evaluated at the selected snapshot;
+// limit is governed per customer. No date filter is removed; exposure deliberately ignores aging bucket only.
+// Customer scope and RLS remain intact. These are descriptive analytical flags, not credit decisions.
+DEFINE
+    FUNCTION Portfolio.Credit.ByCustomer =
+        () =>
+        ADDCOLUMNS (
+            FILTER ( VALUES ( Customer[CustomerKey] ), NOT ISBLANK ( Customer[CustomerKey] ) ),
+            "@Limit", CALCULATE ( [Credit Limit], REMOVEFILTERS ( AgingBucket ) ),
+            "@Exposure", CALCULATE ( [Open Balance], REMOVEFILTERS ( AgingBucket ) ) )
+    MEASURE FactReceivable[Customers Above Limit] =
+        IF ( HASONEVALUE ( 'Date'[Date] ),
+            COALESCE ( COUNTROWS ( FILTER ( Portfolio.Credit.ByCustomer (), NOT ISBLANK ( [@Exposure] ) && [@Limit] > 0 && [@Exposure] > [@Limit] ) ), 0 ) )
+    MEASURE FactReceivable[Customers Missing Limit] =
+        IF ( HASONEVALUE ( 'Date'[Date] ),
+            COALESCE ( COUNTROWS ( FILTER ( Portfolio.Credit.ByCustomer (), NOT ISBLANK ( [@Exposure] ) && ( ISBLANK ( [@Limit] ) || [@Limit] <= 0 ) ) ), 0 ) )
+EVALUATE
+SUMMARIZECOLUMNS ( 'Date'[Date], "Above limit", [Customers Above Limit], "Missing or invalid limit", [Customers Missing Limit] )

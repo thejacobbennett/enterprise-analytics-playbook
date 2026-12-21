@@ -1,0 +1,25 @@
+createOrReplace
+	/// Directly applied column filters, not all cross-filters. Cap output; explicit sort order; omit inaccessible values.
+	function 'Portfolio.FilterSummary.Column' =
+		( fieldLabel : STRING, itemColumn : COLUMNREF, maxItems : INT64 ) =>
+			IF ( ISFILTERED ( itemColumn ),
+				VAR cap = MAX ( 1, MIN ( 20, COALESCE ( maxItems, 5 ) ) )
+				VAR kept = FILTERS ( itemColumn )
+				VAR countKept = COUNTROWS ( kept )
+				VAR shown = TOPN ( cap, kept, itemColumn, ASC )
+				RETURN fieldLabel & " (" & CONCATENATEX ( shown, IF ( ISBLANK ( itemColumn ), "(Blank)", itemColumn & "" ), ", ", itemColumn, ASC ) & IF ( countKept > cap, ", +" & FORMAT ( countKept - cap, "0" ) & " more", "" ) & ")" )
+
+	/// Consecutive selected month runs. MonthStart must be a real date at each month start.
+	function 'Portfolio.FilterSummary.MonthRanges' =
+		( fieldLabel : STRING, dateTable : TABLEREF, monthStartColumn : COLUMNREF, maxRuns : INT64 ) =>
+			IF ( ISFILTERED ( dateTable ),
+				VAR cap = MAX ( 1, MIN ( 12, COALESCE ( maxRuns, 4 ) ) )
+				VAR selectedMonths = FILTER ( VALUES ( monthStartColumn ), NOT ISBLANK ( monthStartColumn ) )
+				VAR runStarts = FILTER ( selectedMonths, NOT ( EDATE ( monthStartColumn, -1 ) IN selectedMonths ) )
+				VAR runCount = COUNTROWS ( runStarts )
+				RETURN IF ( runCount > 0,
+					fieldLabel & " (" & CONCATENATEX ( TOPN ( cap, runStarts, monthStartColumn, ASC ),
+						VAR runStart = monthStartColumn
+						VAR runEnd = MINX ( FILTER ( selectedMonths, monthStartColumn >= runStart && NOT ( EDATE ( monthStartColumn, 1 ) IN selectedMonths ) ), monthStartColumn )
+						RETURN FORMAT ( runStart, "mmm yyyy", "en-US" ) & IF ( runEnd <> runStart, " – " & FORMAT ( runEnd, "mmm yyyy", "en-US" ), "" ),
+						", ", monthStartColumn, ASC ) & IF ( runCount > cap, ", +" & FORMAT ( runCount - cap, "0" ) & " more", "" ) & ")" ) )

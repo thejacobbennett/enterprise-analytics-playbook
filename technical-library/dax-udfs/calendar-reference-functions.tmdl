@@ -1,0 +1,25 @@
+createOrReplace
+	/// Use only a marked, complete calendar with compatible date relationships. This reference adapter complements Portfolio.Time explicit windows.
+	function 'Portfolio.Calendar.YTD' =
+		( valueExpr : SCALAR NUMERIC EXPR, dateColumn : COLUMNREF ) =>
+			CALCULATE ( valueExpr, DATESYTD ( dateColumn ) )
+
+	/// Calendar quarter-to-date.
+	function 'Portfolio.Calendar.QTD' =
+		( valueExpr : SCALAR NUMERIC EXPR, dateColumn : COLUMNREF ) =>
+			CALCULATE ( valueExpr, DATESQTD ( dateColumn ) )
+
+	/// Prior-year comparable calendar date selection. Classic date-column semantics; verify leap days and noncontiguous selections.
+	function 'Portfolio.Calendar.PriorYear' =
+		( valueExpr : SCALAR NUMERIC EXPR, dateColumn : COLUMNREF ) =>
+			CALCULATE ( valueExpr, SAMEPERIODLASTYEAR ( dateColumn ) )
+
+	/// Shift a contiguous date selection by the specified number of calendar months.
+	function 'Portfolio.Calendar.ShiftMonths' =
+		( valueExpr : SCALAR NUMERIC EXPR, dateColumn : COLUMNREF, months : INT64 ) =>
+			CALCULATE ( valueExpr, DATEADD ( dateColumn, months, MONTH ) )
+
+	/// Full calendar-year total for an explicitly chosen year, independent of other date filters.
+	function 'Portfolio.Calendar.YearTotal' =
+		( valueExpr : SCALAR NUMERIC EXPR, dateTable : TABLEREF, yearColumn : COLUMNREF, yearValue : INT64 ) =>
+			IF ( ISBLANK ( yearValue ), BLANK (), CALCULATE ( valueExpr, REMOVEFILTERS ( dateTable ), yearColumn = yearValue ) )

@@ -9,3 +9,8 @@ Create each as a blank query with the indicated name; the files are function def
 - [FxRefreshUtc.pq](FxRefreshUtc.pq): call `FxRefreshUtc("Model query evaluation")`.
 
 See [Power Query engineering standard](../../engineering-standards/power-query-development.md).
+
+## Additional components
+
+- [Resilient ingestion and model preparation](ingestion-and-governance.md)
+- [Synthetic function checks](test-functions.pq)

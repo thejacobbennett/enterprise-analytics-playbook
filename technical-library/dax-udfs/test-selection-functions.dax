@@ -1,0 +1,18 @@
+// Install portable-functions.tmdl and selection-and-presentation-functions.tmdl before running.
+EVALUATE
+VAR Cases =
+    UNION (
+        ROW ( "Case", "First selection", "Actual", Portfolio.Select.Two ( "A", "A", 10, "B", 20 ), "Expected", 10 ),
+        ROW ( "Case", "Second selection", "Actual", Portfolio.Select.Two ( "B", "A", 10, "B", 20 ), "Expected", 20 ),
+        ROW ( "Case", "Invalid selection", "Actual", Portfolio.Select.Two ( "C", "A", 10, "B", 20 ), "Expected", BLANK () ),
+        ROW ( "Case", "Duplicate keys rejected", "Actual", Portfolio.Select.Two ( "A", "A", 10, "A", 20 ), "Expected", BLANK () ),
+        ROW ( "Case", "Third selection", "Actual", Portfolio.Select.Three ( "C", "A", 10, "B", 20, "C", 30 ), "Expected", 30 )
+    )
+RETURN ADDCOLUMNS ( Cases, "Pass", [Actual] == [Expected] )
+EVALUATE
+ROW (
+    "Missing comparison", Portfolio.Display.DeltaText ( BLANK (), 5, FALSE (), TRUE () ),
+    "Percentage points", Portfolio.Display.DeltaText ( 0.2, 0.1, TRUE (), TRUE () ),
+    "Zero comparator", Portfolio.Display.DeltaText ( 5, 0, FALSE (), TRUE () ),
+    "Title", Portfolio.Display.MetricTitle ( "Revenue", "unit", "YTD", "USD" )
+)

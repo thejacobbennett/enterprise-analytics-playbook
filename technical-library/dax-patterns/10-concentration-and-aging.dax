@@ -1,0 +1,28 @@
+// Jacob Bennett · Bulldog Analytics
+// Independent receivables adapter: Customer[CustomerKey] unique, FactReceivable has one open-item row
+// per as-of snapshot/item, amount is positive exposure magnitude, DaysPastDue numeric or blank.
+// Date active to snapshot; select exactly ONE snapshot date before evaluating.
+DEFINE
+    MEASURE FactReceivable[Exposure] =
+        IF ( HASONEVALUE ( 'Date'[Date] ), SUM ( FactReceivable[Amount] ) )
+    MEASURE FactReceivable[Weighted Days Past Due] =
+        VAR validRows = FILTER ( FactReceivable, NOT ISBLANK ( FactReceivable[DaysPastDue] ) && FactReceivable[Amount] > 0 )
+        RETURN IF ( HASONEVALUE ( 'Date'[Date] ),
+            DIVIDE ( SUMX ( validRows, FactReceivable[Amount] * FactReceivable[DaysPastDue] ), SUMX ( validRows, FactReceivable[Amount] ) ) )
+    MEASURE FactReceivable[Exposure 31 to 60 Days] =
+        CALCULATE ( [Exposure], KEEPFILTERS ( NOT ISBLANK ( FactReceivable[DaysPastDue] ) && FactReceivable[DaysPastDue] >= 31 && FactReceivable[DaysPastDue] <= 60 ) )
+    MEASURE FactReceivable[Exposure Unknown Age] =
+        CALCULATE ( [Exposure], KEEPFILTERS ( ISBLANK ( FactReceivable[DaysPastDue] ) ) )
+    MEASURE FactReceivable[Top Five Exposure Share] =
+        VAR byCustomer = CALCULATETABLE (
+            FILTER ( ADDCOLUMNS ( VALUES ( Customer[CustomerKey] ), "@Amount", [Exposure] ), NOT ISBLANK ( [@Amount] ) && [@Amount] > 0 ),
+            ALLSELECTED ( Customer[CustomerKey] ) )
+        VAR topCustomers = TOPN ( 5, byCustomer, [@Amount], DESC, Customer[CustomerKey], ASC )
+        RETURN DIVIDE ( SUMX ( topCustomers, [@Amount] ), SUMX ( byCustomer, [@Amount] ) )
+    MEASURE FactReceivable[Largest Exposure Customer Key] =
+        VAR byCustomer = CALCULATETABLE (
+            FILTER ( ADDCOLUMNS ( VALUES ( Customer[CustomerKey] ), "@Amount", [Exposure] ), NOT ISBLANK ( [@Amount] ) && [@Amount] > 0 ),
+            ALLSELECTED ( Customer[CustomerKey] ) )
+        RETURN MAXX ( TOPN ( 1, byCustomer, [@Amount], DESC, Customer[CustomerKey], ASC ), Customer[CustomerKey] )
+EVALUATE
+SUMMARIZECOLUMNS ( 'Date'[Date], "Exposure", [Exposure], "Weighted days", [Weighted Days Past Due], "31–60", [Exposure 31 to 60 Days], "Unknown age", [Exposure Unknown Age], "Top 5 share", [Top Five Exposure Share], "Largest key", [Largest Exposure Customer Key] )

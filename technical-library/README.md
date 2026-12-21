@@ -2,7 +2,7 @@
 
 *Jacob Bennett · [Bulldog Analytics](https://bulldog-analytics.com/) · Enterprise Analytics Playbook*
 
-Reusable source-level examples with requirements and verification steps.
+Reusable source-level examples with requirements and verification steps. The library covers semantic calculations, formatting and reporting, governed ingestion, metadata automation, and validation. Install components selectively using their model contracts; none should overwrite a production model without review.
 
 ## Contents
 

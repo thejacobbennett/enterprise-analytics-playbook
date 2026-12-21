@@ -1,0 +1,15 @@
+// Jacob Bennett · Bulldog Analytics
+// Synthetic FINANCE FIXTURE: use query-local measures; 'Date'[YearMonth] is unique.
+// RelativePeriods is optional and NOT needed by this query.
+DEFINE
+    MEASURE Ledger[Trend Value] =
+        CALCULATE ( SUM ( Ledger[Amount] ), Account[Category] = "Revenue", 'Scenario'[Scenario] = "Actual" )
+    MEASURE Ledger[Trend Extreme Label] =
+        VAR points = FILTER ( ADDCOLUMNS ( ALLSELECTED ( 'Date'[YearMonth] ), "@Value", [Trend Value] ), NOT ISBLANK ( [@Value] ) )
+        VAR lowValue = MINX ( points, [@Value] )
+        VAR highValue = MAXX ( points, [@Value] )
+        VAR currentValue = [Trend Value]
+        RETURN IF ( ISINSCOPE ( 'Date'[YearMonth] ) && NOT ISBLANK ( currentValue ) && ( currentValue = lowValue || currentValue = highValue ), currentValue )
+EVALUATE
+SUMMARIZECOLUMNS ( 'Date'[YearMonth], "Trend", [Trend Value], "Extreme label", [Trend Extreme Label] )
+ORDER BY 'Date'[YearMonth]

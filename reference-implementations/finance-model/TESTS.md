@@ -22,3 +22,9 @@ The included Python validator checks synthetic data and expected mathematical re
 | M/schema | Missing named column, reversed dates | Fail with useful error; calendar date and sort contracts valid |
 
 For real deployments add fiscal boundary, adjustment-period and restatement fixtures, currency and quantity conversion tests, negative or zero denominator cases, missing entity snapshot, noncontiguous selections, RLS/OLS checks, engine performance and client regression. Record model version, tool version, runtime, date, result and reviewer. Never interpret a static check as an engine pass.
+
+## Expanded library tests
+
+The fixture can exercise the [format](../../technical-library/dax-udfs/test-format-functions.dax) and [selection](../../technical-library/dax-udfs/test-selection-functions.dax) test queries (install noted dependencies first), [trend annotations](../../technical-library/dax-patterns/11-report-experience.dax), [model integrity query](../../technical-library/dax-queries/model-integrity-tests.dax), and [calendar calculation group](../../technical-library/tmdl/calculation-groups.md). Review numeric format rendering in actual visuals, selections, tied extrema, dimension integrity and calendar transformations. Run the [Power Query function checks](../../technical-library/power-query-m/test-functions.pq) with all named functions installed as blank queries.
+
+The fiscal window map, operational flow, aging, credit exposure, statement mapping and freshness observation patterns require independent synthetic tables and contracts; the finance lab does not automatically supply them. Follow the linked library guides for acceptance cases and record engine results separately. Tests are not reported as passed merely because the source is available.

@@ -1,0 +1,33 @@
+// Jacob Bennett · Bulldog Analytics
+// Independent statement-layout adapter, not the synthetic finance model.
+// StatementLine[LineKey] unique; LineType = Detail, Subtotal or Ratio. No relation to Account.
+// StatementMap[LineKey] -> StatementLine one-to-many; AccountKey, Component (Amount/Numerator/Denominator), Weight numeric.
+// FactLedger has active dimension Account[AccountKey]; normalized signed Amount by governed accounting policy.
+// Mapping must be unique per line/component/account key. Weights and ratio definitions require approval.
+DEFINE
+    MEASURE FactLedger[Base Amount] = SUM ( FactLedger[Amount] )
+    MEASURE FactLedger[Layout Component] =
+        VAR component = SELECTEDVALUE ( StatementComponent[Component] )
+        VAR line = SELECTEDVALUE ( StatementLine[LineKey] )
+        VAR mappingRows =
+            CALCULATETABLE ( FILTER ( StatementMap, StatementMap[LineKey] = line && StatementMap[Component] = component ), REMOVEFILTERS ( Account ) )
+        VAR lineType = SELECTEDVALUE ( StatementLine[LineType] )
+        RETURN IF ( NOT ISBLANK ( line ) && NOT ISBLANK ( component ),
+            IF ( lineType = "Detail",
+                SUMX ( mappingRows, VAR accountKey = StatementMap[AccountKey] VAR weight = StatementMap[Weight]
+                    RETURN weight * CALCULATE ( [Base Amount], KEEPFILTERS ( TREATAS ( { accountKey }, Account[AccountKey] ) ) ) ),
+                SUMX ( mappingRows, VAR accountKey = StatementMap[AccountKey] VAR weight = StatementMap[Weight]
+                    RETURN weight * CALCULATE ( [Base Amount], REMOVEFILTERS ( Account ), TREATAS ( { accountKey }, Account[AccountKey] ) ) ) ) )
+    MEASURE FactLedger[Statement Value] =
+        VAR lineType = SELECTEDVALUE ( StatementLine[LineType] )
+        VAR accountDetail = ISINSCOPE ( Account[AccountKey] )
+        VAR numerator = CALCULATE ( [Layout Component], StatementComponent[Component] = "Numerator" )
+        VAR denominator = CALCULATE ( [Layout Component], StatementComponent[Component] = "Denominator" )
+        RETURN SWITCH ( TRUE (),
+            NOT HASONEVALUE ( StatementLine[LineKey] ), BLANK (),
+            lineType IN { "Subtotal", "Ratio" } && accountDetail, BLANK (),
+            lineType = "Ratio", IF ( NOT ISBLANK ( numerator ) && NOT ISBLANK ( denominator ), DIVIDE ( numerator, denominator ) ),
+            lineType IN { "Detail", "Subtotal" }, CALCULATE ( [Layout Component], StatementComponent[Component] = "Amount" ),
+            BLANK () )
+EVALUATE
+SUMMARIZECOLUMNS ( StatementLine[LineKey], "Value", [Statement Value] )

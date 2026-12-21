@@ -339,8 +339,44 @@
       "diagrams": []
     },
     {
+      "path": "technical-library/dax-patterns/operational-and-reporting-patterns.md",
+      "title": "Operational analytics and reporting patterns",
+      "group": "technical-library",
+      "diagrams": []
+    },
+    {
+      "path": "technical-library/dax-queries/validation-and-security.md",
+      "title": "Data quality, security and release evidence",
+      "group": "technical-library",
+      "diagrams": []
+    },
+    {
       "path": "technical-library/dax-udfs/fiscal-adapter-contract.md",
       "title": "Fiscal period and scenario adapter",
+      "group": "technical-library",
+      "diagrams": []
+    },
+    {
+      "path": "technical-library/dax-udfs/fiscal-window-mapping.md",
+      "title": "Explicit fiscal window mapping",
+      "group": "technical-library",
+      "diagrams": []
+    },
+    {
+      "path": "technical-library/dax-udfs/presentation-and-selection.md",
+      "title": "Presentation, selection and filtering functions",
+      "group": "technical-library",
+      "diagrams": []
+    },
+    {
+      "path": "technical-library/power-query-m/ingestion-and-governance.md",
+      "title": "Resilient ingestion and model preparation",
+      "group": "technical-library",
+      "diagrams": []
+    },
+    {
+      "path": "technical-library/tmdl/calculation-groups.md",
+      "title": "Calendar calculation group reference",
       "group": "technical-library",
       "diagrams": []
     },

@@ -13,7 +13,7 @@ This is an independent professional playbook and engineering reference by Jacob 
 
 ## What has not been validated
 
-There is no Power BI/Analysis Services engine or Tabular Editor runtime in this workspace. No DAX or UDF expression, TMDL import, Power Query function, Tabular Editor script, role behavior or report has been executed in those environments. These are implementation candidates, not certified production code. Follow the fixture's [engine test checklist](reference-implementations/finance-model/TESTS.md) and individual library contracts; confirm the actual version, model features and permissions. The fiscal adapter is intentionally separate from the included calendar-date fixture and needs its own tests. SQL examples need a target SQL database and loaded fixture tables. The original app concepts are presented as proposed integrations, not working application deliverables.
+There is no Power BI/Analysis Services engine or Tabular Editor runtime in this workspace. No DAX or UDF expression, TMDL import, Power Query function, Tabular Editor script, role behavior or report has been executed in those environments. These are implementation candidates, not certified production code. Follow the fixture's [engine test checklist](reference-implementations/finance-model/TESTS.md) and individual library contracts; confirm the actual version, model features and permissions. Expanded query, UDF, M and TMDL examples include synthetic tests and explicit model contracts; source-level checks do not establish engine execution or visual behavior. The fiscal adapter is intentionally separate from the included calendar-date fixture and needs its own tests. SQL examples need a target SQL database and loaded fixture tables. The original app concepts are presented as proposed integrations, not working application deliverables.
 
 ## Suggested progression
 
@@ -21,4 +21,4 @@ There is no Power BI/Analysis Services engine or Tabular Editor runtime in this 
 2. Build the synthetic Power BI model, run all query and UDF tests, and record engine/tool versions and evidence.
 3. Test C# scripts on disposable models, review dry-run and after-state, check reruns/no duplication, verify authorization and validate rollback.
 4. Build a sample documentation report, test consumer roles and package a non-confidential PBIP reference. Add actual report layout and planning demos when complete.
-5. Add a supported importable BPA ruleset, calculation group adapter, and CI engine validation when target environment is available. Adopt semantic versioning and release process after compatibility results.
+5. Validate and extend the calendar calculation group component, add a supported importable BPA ruleset, and implement CI engine validation when the target environment is available. Adopt semantic versioning and release process after compatibility results.

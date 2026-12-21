@@ -1,0 +1,59 @@
+// Jacob Bennett · Bulldog Analytics
+// Independent operational adapter, NOT the finance fixture.
+// Required: Date[Date] complete daily calendar, active relationship to FactItem[CreatedDate];
+// FactItem one row per nonblank ItemKey, date-only CreatedDate, ClosedDate (blank if open),
+// FinishDate (blank if unfinished), CycleDays numeric; PeriodDays[Days] disconnected.
+// DimTag -> BridgeTag[TagKey], BridgeTag[ItemKey] membership; no bridge-to-fact propagation.
+// Choose one AsOf date and a positive integer horizon. Validate cutoffs and reopen/version semantics.
+DEFINE
+    MEASURE FactItem[Item Count] = DISTINCTCOUNT ( FactItem[ItemKey] )
+    MEASURE FactItem[As Of Date] = SELECTEDVALUE ( 'Date'[Date] )
+    MEASURE FactItem[Period Days] =
+        VAR days = SELECTEDVALUE ( PeriodDays[Days] )
+        RETURN IF ( days > 0 && days = INT ( days ), days )
+    MEASURE FactItem[Open As Of] =
+        VAR anchor = [As Of Date]
+        RETURN IF ( NOT ISBLANK ( anchor ),
+            COALESCE ( CALCULATE ( [Item Count], REMOVEFILTERS ( 'Date' ),
+                KEEPFILTERS ( NOT ISBLANK ( FactItem[CreatedDate] ) && FactItem[CreatedDate] <= anchor ),
+                KEEPFILTERS ( ISBLANK ( FactItem[ClosedDate] ) || FactItem[ClosedDate] > anchor ) ), 0 ) )
+    MEASURE FactItem[New In Window] =
+        VAR anchor = [As Of Date]
+        VAR days = [Period Days]
+        RETURN IF ( NOT ISBLANK ( anchor ) && NOT ISBLANK ( days ),
+            COALESCE ( CALCULATE ( [Item Count], REMOVEFILTERS ( 'Date' ),
+                DATESBETWEEN ( 'Date'[Date], anchor - days + 1, anchor ) ), 0 ) )
+    MEASURE FactItem[New In Prior Window] =
+        VAR anchor = [As Of Date]
+        VAR days = [Period Days]
+        RETURN IF ( NOT ISBLANK ( anchor ) && NOT ISBLANK ( days ),
+            COALESCE ( CALCULATE ( [Item Count], REMOVEFILTERS ( 'Date' ),
+                DATESBETWEEN ( 'Date'[Date], anchor - 2 * days + 1, anchor - days ) ), 0 ) )
+    MEASURE FactItem[New Change Pct] =
+        VAR currentCount = [New In Window]
+        VAR priorCount = [New In Prior Window]
+        RETURN IF ( NOT ISBLANK ( currentCount ) && NOT ISBLANK ( priorCount ), DIVIDE ( currentCount - priorCount, priorCount ) )
+    MEASURE FactItem[Finished In Window] =
+        VAR anchor = [As Of Date]
+        VAR days = [Period Days]
+        RETURN IF ( NOT ISBLANK ( anchor ) && NOT ISBLANK ( days ),
+            COALESCE ( CALCULATE ( [Item Count], REMOVEFILTERS ( 'Date' ),
+                KEEPFILTERS ( NOT ISBLANK ( FactItem[FinishDate] ) && FactItem[FinishDate] >= anchor - days + 1 && FactItem[FinishDate] <= anchor ) ), 0 ) )
+    MEASURE FactItem[Cycle Days P85] =
+        VAR anchor = [As Of Date]
+        VAR days = [Period Days]
+        VAR tagKeys = CALCULATETABLE ( VALUES ( BridgeTag[ItemKey] ), REMOVEFILTERS ( 'Date' ) )
+        VAR tagFiltered = ISFILTERED ( DimTag )
+        RETURN IF ( NOT ISBLANK ( anchor ) && NOT ISBLANK ( days ),
+            IF ( tagFiltered,
+                CALCULATE ( IF ( NOT ISEMPTY ( FactItem ), PERCENTILEX.INC ( FactItem, FactItem[CycleDays], 0.85 ) ),
+                    REMOVEFILTERS ( 'Date' ),
+                    KEEPFILTERS ( NOT ISBLANK ( FactItem[CycleDays] ) && FactItem[CycleDays] >= 0 ),
+                    KEEPFILTERS ( NOT ISBLANK ( FactItem[FinishDate] ) && FactItem[FinishDate] >= anchor - days + 1 && FactItem[FinishDate] <= anchor ),
+                    KEEPFILTERS ( TREATAS ( tagKeys, FactItem[ItemKey] ) ) ),
+                CALCULATE ( IF ( NOT ISEMPTY ( FactItem ), PERCENTILEX.INC ( FactItem, FactItem[CycleDays], 0.85 ) ),
+                    REMOVEFILTERS ( 'Date' ),
+                    KEEPFILTERS ( NOT ISBLANK ( FactItem[CycleDays] ) && FactItem[CycleDays] >= 0 ),
+                    KEEPFILTERS ( NOT ISBLANK ( FactItem[FinishDate] ) && FactItem[FinishDate] >= anchor - days + 1 && FactItem[FinishDate] <= anchor ) ) ) )
+EVALUATE
+SUMMARIZECOLUMNS ( 'Date'[Date], PeriodDays[Days], "Open", [Open As Of], "New", [New In Window], "Prior", [New In Prior Window], "Change %", [New Change Pct], "Finished", [Finished In Window], "P85 Cycle Days", [Cycle Days P85] )

@@ -1,0 +1,17 @@
+// Jacob Bennett · Bulldog Analytics
+// Independent adapter: RefreshObservation[Source], [ObservedUtc] loaded as UTC datetime;
+// FactLoad[LoadUtc] timezone-normalized datetime; one row per source. No freshness SLA inferred.
+// Required distinct source labels: SemanticModel and FactLoad.
+EVALUATE
+VAR modelRows = FILTER ( ALL ( RefreshObservation ), RefreshObservation[Source] = "SemanticModel" )
+VAR factRows = FILTER ( ALL ( RefreshObservation ), RefreshObservation[Source] = "FactLoad" )
+VAR modelStamp = MAXX ( modelRows, RefreshObservation[ObservedUtc] )
+VAR reported = MAXX ( factRows, RefreshObservation[ObservedUtc] )
+VAR actual = MAX ( FactLoad[LoadUtc] )
+RETURN
+    UNION (
+        ROW ( "Test", "Exactly one model query observation", "Pass", COUNTROWS ( modelRows ) = 1 && NOT ISBLANK ( modelStamp ) ),
+        ROW ( "Test", "Exactly one fact source observation", "Pass", COUNTROWS ( factRows ) = 1 ),
+        ROW ( "Test", "Fact observation matches source", "Pass", NOT ISBLANK ( actual ) && NOT ISBLANK ( reported ) && actual == reported ),
+        ROW ( "Test", "Fact observation is not after model query stamp", "Pass", NOT ISBLANK ( actual ) && NOT ISBLANK ( modelStamp ) && actual <= modelStamp )
+    )

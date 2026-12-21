@@ -1,0 +1,55 @@
+createOrReplace
+
+	table 'Portfolio Time'
+
+		calculationGroup
+			precedence: 10
+
+			calculationItem Current = SELECTEDMEASURE()
+				ordinal: 0
+
+			calculationItem MTD =
+				IF ( ISSELECTEDMEASURE ( [Actual Revenue], [Budget Revenue] ), CALCULATE ( SELECTEDMEASURE (), DATESMTD ( 'Date'[Date] ) ), SELECTEDMEASURE () )
+				ordinal: 1
+
+			calculationItem QTD =
+				IF ( ISSELECTEDMEASURE ( [Actual Revenue], [Budget Revenue] ), CALCULATE ( SELECTEDMEASURE (), DATESQTD ( 'Date'[Date] ) ), SELECTEDMEASURE () )
+				ordinal: 2
+
+			calculationItem YTD =
+				IF ( ISSELECTEDMEASURE ( [Actual Revenue], [Budget Revenue] ), CALCULATE ( SELECTEDMEASURE (), DATESYTD ( 'Date'[Date] ) ), SELECTEDMEASURE () )
+				ordinal: 3
+
+			calculationItem 'Full Year' =
+				VAR selectedYear = SELECTEDVALUE ( 'Date'[Year] )
+				RETURN IF ( ISSELECTEDMEASURE ( [Actual Revenue], [Budget Revenue] ),
+					IF ( NOT ISBLANK ( selectedYear ), CALCULATE ( SELECTEDMEASURE (), REMOVEFILTERS ( 'Date' ), 'Date'[Year] = selectedYear ) ), SELECTEDMEASURE () )
+				ordinal: 4
+
+			calculationItem 'Trailing 12 Full Months' =
+				VAR lastDate = MAX ( 'Date'[Date] )
+				RETURN IF ( ISSELECTEDMEASURE ( [Actual Revenue], [Budget Revenue] ),
+					IF ( NOT ISBLANK ( lastDate ) && lastDate = EOMONTH ( lastDate, 0 ),
+						CALCULATE ( SELECTEDMEASURE (), REMOVEFILTERS ( 'Date' ), DATESBETWEEN ( 'Date'[Date], EOMONTH ( lastDate, -12 ) + 1, lastDate ) ) ), SELECTEDMEASURE () )
+				ordinal: 5
+
+			calculationItem 'Prior Year' =
+				IF ( ISSELECTEDMEASURE ( [Actual Revenue], [Budget Revenue] ), CALCULATE ( SELECTEDMEASURE (), SAMEPERIODLASTYEAR ( 'Date'[Date] ) ), SELECTEDMEASURE () )
+				ordinal: 6
+
+			calculationItem PYTD =
+				IF ( ISSELECTEDMEASURE ( [Actual Revenue], [Budget Revenue] ),
+					CALCULATE ( CALCULATE ( SELECTEDMEASURE (), DATESYTD ( 'Date'[Date] ) ), SAMEPERIODLASTYEAR ( 'Date'[Date] ) ), SELECTEDMEASURE () )
+				ordinal: 7
+
+		column Window
+			dataType: string
+			sourceColumn: Name
+			summarizeBy: none
+			sortByColumn: Ordinal
+
+		column Ordinal
+			dataType: int64
+			isHidden
+			sourceColumn: Ordinal
+			summarizeBy: none
