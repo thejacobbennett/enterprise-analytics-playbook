@@ -1,6 +1,6 @@
 # Tabular Editor C# automation library
 
-*Jacob Bennett — Enterprise Analytics Playbook*
+*Jacob Bennett · [Bulldog Analytics](https://bulldog-analytics.com/) · Enterprise Analytics Playbook*
 
 Each `.cs` is an independent advanced script intended for Tabular Editor 2/3 with the TOM Wrapper scripting API. Check version and permission first; the files are source examples, not compiled or engine-tested in this environment. Read-only scripts output locally; mutation scripts default to `apply = false` and do not save or deploy. Use a disposable model, review the exact output, set `apply = true` only when approved, rerun, inspect diff, validate and save manually. Keep backups/version control. Explicit selection or configured names avoids hardcoded business models.
 

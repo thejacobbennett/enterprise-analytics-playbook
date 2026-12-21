@@ -1,6 +1,6 @@
 # Analytics Engineering & Semantic Architecture
 
-*Jacob Bennett — Enterprise Analytics Playbook*
+*Jacob Bennett · [Bulldog Analytics](https://bulldog-analytics.com/) · Enterprise Analytics Playbook*
 
 ## The role of analytics engineering
 

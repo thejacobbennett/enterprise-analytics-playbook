@@ -49,11 +49,11 @@ def render_flow(source, target):
         edges.append((a, b, kind, label))
     dot = ["digraph flow {",
            f'graph [rankdir={direction}, bgcolor="#FFFFFF", pad="0.25", nodesep="0.35", ranksep="0.42", splines=polyline, fontname="Arial"];',
-           'node [fontname="Arial", fontsize=13, margin="0.17,0.12", color="#7A9BAC", fontcolor="#193952", penwidth=1.2, style="rounded,filled", fillcolor="#E9F4F2", shape=box];',
-           'edge [fontname="Arial", fontsize=10, color="#668096", fontcolor="#344B60", arrowsize=0.7, penwidth=1.15];']
+           'node [fontname="Arial", fontsize=13, margin="0.17,0.12", color="#AD7880", fontcolor="#3E282B", penwidth=1.2, style="rounded,filled", fillcolor="#F5E9EA", shape=box];',
+           'edge [fontname="Arial", fontsize=10, color="#80686B", fontcolor="#534346", arrowsize=0.7, penwidth=1.15];']
     for n, (label, decision) in nodes.items():
         label = "\n".join(textwrap.wrap(label, width=32, break_long_words=False, break_on_hyphens=False))
-        attr = ', shape=diamond, style=filled, fillcolor="#FFF3D8", color="#BDA264"' if decision else ""
+        attr = ', shape=diamond, style=filled, fillcolor="#FFF3D8", color="#BD9557"' if decision else ""
         dot.append(f'{q(n)} [label={q(label)}{attr}];')
     for a,b,kind,label in edges:
         attrs=[]

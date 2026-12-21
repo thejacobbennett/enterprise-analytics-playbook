@@ -1,6 +1,6 @@
 # Engineering Standards
 
-*Jacob Bennett — Enterprise Analytics Playbook*
+*Jacob Bennett · [Bulldog Analytics](https://bulldog-analytics.com/) · Enterprise Analytics Playbook*
 
 Developer-facing standards and operating procedures; distinguish mandatory controls from preferred practices and documented exceptions.
 

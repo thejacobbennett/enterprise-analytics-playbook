@@ -1,6 +1,6 @@
 # Semantic model documentation toolkit
 
-*Jacob Bennett — Enterprise Analytics Playbook*
+*Jacob Bennett · [Bulldog Analytics](https://bulldog-analytics.com/) · Enterprise Analytics Playbook*
 
 Generate reusable developer/admin inventories while providing a curated business-facing dictionary. Do not indiscriminately publish underlying expressions, connection strings, roles, hidden objects, or confidential definitions. Hiding a calculated documentation table does not secure it. Treat self-documentation as data with an audience and owner.
 

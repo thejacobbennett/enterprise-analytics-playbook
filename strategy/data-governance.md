@@ -1,6 +1,6 @@
 # Enterprise Data Governance & Stewardship
 
-*Jacob Bennett — Enterprise Analytics Playbook*
+*Jacob Bennett · [Bulldog Analytics](https://bulldog-analytics.com/) · Enterprise Analytics Playbook*
 
 > **Governance should make trustworthy data easier to find, understand, use and extend. It should not make the creation of value an exception to the rules.**
 

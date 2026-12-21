@@ -1,6 +1,6 @@
 # Validation and release scope
 
-*Jacob Bennett — Enterprise Analytics Playbook*
+*Jacob Bennett · [Bulldog Analytics](https://bulldog-analytics.com/) · Enterprise Analytics Playbook*
 
 This is an independent professional playbook and engineering reference by Jacob Bennett. The code examples are independently authored source assets inspired by common enterprise patterns. They do not contain source-model artifacts or employer-specific metrics. The reference data are invented. The public repository contains generalized examples only. No employer-specific documentation, raw source files, or proprietary production data are included. No open-source license is granted at this time.
 

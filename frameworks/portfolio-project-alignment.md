@@ -1,6 +1,6 @@
 # Portfolio Project Alignment
 
-*Jacob Bennett — Enterprise Analytics Playbook*
+*Jacob Bennett · [Bulldog Analytics](https://bulldog-analytics.com/) · Enterprise Analytics Playbook*
 
 The technical projects accompanying this playbook can demonstrate practical applications of its principles.
 

@@ -1,6 +1,6 @@
 # Governance, security and Power BI administration
 
-*Jacob Bennett — Enterprise Analytics Playbook*
+*Jacob Bennett · [Bulldog Analytics](https://bulldog-analytics.com/) · Enterprise Analytics Playbook*
 
 This is the technical administration companion to [Enterprise Data Governance & Stewardship](../strategy/data-governance.md), which defines the enterprise-level decision rights, roles, standards and controls this runbook helps implement.
 

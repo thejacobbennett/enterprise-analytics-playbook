@@ -1,8 +1,10 @@
 # Enterprise Analytics Playbook
 
+<img src="site/brand/bulldog-mark.png" alt="Bulldog Analytics" width="88" align="right">
+
 *Enterprise strategy, architecture and analytics engineering*
 
-**Jacob Bennett** · [GitHub profile](https://github.com/thejacobbennett)
+**Jacob Bennett** · [Bulldog Analytics](https://bulldog-analytics.com/) · [GitHub profile](https://github.com/thejacobbennett)
 
 **[Open the live playbook](https://thejacobbennett.github.io/enterprise-analytics-playbook/)** — Browse the chapters, search the library, and explore diagrams in a dedicated reading experience.
 

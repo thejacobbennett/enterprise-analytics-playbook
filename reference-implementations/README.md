@@ -1,6 +1,6 @@
 # Reference Implementations
 
-*Jacob Bennett — Enterprise Analytics Playbook*
+*Jacob Bennett · [Bulldog Analytics](https://bulldog-analytics.com/) · Enterprise Analytics Playbook*
 
 Independent examples to demonstrate implementation.
 

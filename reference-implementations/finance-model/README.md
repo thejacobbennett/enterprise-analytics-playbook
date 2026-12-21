@@ -1,6 +1,6 @@
 # Synthetic finance semantic model lab
 
-*Jacob Bennett — Enterprise Analytics Playbook*
+*Jacob Bennett · [Bulldog Analytics](https://bulldog-analytics.com/) · Enterprise Analytics Playbook*
 
 This reproducible reference fixture demonstrates the relationship between scenario measures, fiscal/time transformations, comparison logic, snapshot logic and a governed report experience. It is not an export of an employer model, a complete PBIP project or an accounting system. All data are deterministic invented values in a single illustrative currency. The lab deliberately uses a calendar year, not a company's actual fiscal calendar.
 

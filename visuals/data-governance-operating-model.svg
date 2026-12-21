@@ -2,7 +2,7 @@
 <title id="title">Data governance | From decision rights to operational trust</title>
 <desc id="desc">Enterprise governance and domain stewardship define coordinated decision rights and business requirements. Engineering and platform teams implement integrated data, semantic, and access controls. Operating evidence informs improvements to standards, ownership, and product priorities.</desc>
 <defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L7 3 L0 6" fill="none" stroke="#667D93" stroke-width="1.4" stroke-linejoin="round"/></marker></defs>
-<rect width="1000" height="710" rx="16" fill="#F5F7FA" stroke="#D6DFE8"/><rect width="1000" height="8" rx="3" fill="#147D79"/>
+<rect width="1000" height="710" rx="16" fill="#F5F7FA" stroke="#D6DFE8"/><rect width="1000" height="8" rx="3" fill="#803842"/>
 <text x="28" y="40" fill="#14263A" font-size="26" font-weight="700">Data governance | From decision rights to operational trust</text><text x="28" y="68" fill="#53677A" font-size="15">Coordinate what must be shared; implement and sustain it where accountability belongs.</text>
 <g stroke="#667D93" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"><path d="M256 225 V261"/><path d="M736 225 V261"/><path d="M256 454 V486"/><path d="M474 566 H524"/><path d="M956 566 H979 V171 H958" stroke-dasharray="6 6"/></g>
 <rect x="32" y="100" width="448" height="125" rx="12" fill="#E7F3F1" stroke="#6CACAA" stroke-width="1.5"/><rect x="516" y="100" width="440" height="125" rx="12" fill="#E7EDF7" stroke="#829EC3" stroke-width="1.5"/>
@@ -17,5 +17,5 @@
 <g fill="#14263A" font-size="19" font-weight="700"><text x="50" y="516">Evidence of trust</text><text x="543" y="516">Feedback and improvement</text></g>
 <g fill="#53677A" font-size="15"><text x="50" y="544">Ownership, test results and catalog records</text><text x="50" y="567">Service, access and release evidence</text><text x="50" y="590">Known limitations and exceptions</text><text x="543" y="544">Stewardship, issues and business feedback</text><text x="543" y="567">Improve standards and prioritize remediation</text><text x="543" y="590">Review decision rights and product evolution</text></g>
 <rect x="32" y="637" width="924" height="38" rx="8" fill="#193952"/><text x="50" y="661" fill="#FFFFFF" font-size="15" font-weight="700">Governance guides decisions. Engineering delivers controls. Business owners sustain meaning and value.</text>
-<text x="28" y="694" fill="#53677A" font-size="11" font-weight="700">JACOB BENNETT  /  ENTERPRISE ANALYTICS PLAYBOOK</text><text x="972" y="694" fill="#53677A" text-anchor="end" font-size="11">Illustrative operating model</text>
+<text x="28" y="694" fill="#803842" font-size="11" font-weight="700">BULLDOG ANALYTICS  /  JACOB BENNETT  /  ENTERPRISE ANALYTICS PLAYBOOK</text><text x="972" y="694" fill="#53677A" text-anchor="end" font-size="11">Illustrative operating model</text>
 </svg>

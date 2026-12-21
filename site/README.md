@@ -1,9 +1,10 @@
 # Live playbook reader
 
-*Jacob Bennett — Enterprise Analytics Playbook*
+*Jacob Bennett · [Bulldog Analytics](https://bulldog-analytics.com/) · Enterprise Analytics Playbook*
 
 The repository's Markdown documents and original illustrations are the source of truth. `index.html` provides a responsive documentation reader. It loads Markdown directly from the same GitHub Pages origin, so edits to existing chapters appear when Pages republishes.
 
+- `brand/bulldog-mark.png`: original Bulldog Analytics paw-and-bar-chart mark supplied by Jacob Bennett, used for the reader's header, favicon and repository branding.
 - `style.css`, `app.js`: reader, navigation, search, table of contents, themes, diagram viewer and accessible controls.
 - `manifest.json`: generated document titles, navigation and pre-rendered workflow mappings.
 - `diagrams/`: Graphviz renderings of the simple Markdown Mermaid flows, avoiding any runtime external rendering service. GitHub itself still uses the original editable Mermaid blocks.

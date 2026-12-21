@@ -6,120 +6,120 @@
 
 <g id="node1" class="node">
 <title>U</title>
-<path fill="#e9f4f2" stroke="#7a9bac" stroke-width="1.2" d="M273.5,-630C273.5,-630 178.5,-630 178.5,-630 172.5,-630 166.5,-624 166.5,-618 166.5,-618 166.5,-606 166.5,-606 166.5,-600 172.5,-594 178.5,-594 178.5,-594 273.5,-594 273.5,-594 279.5,-594 285.5,-600 285.5,-606 285.5,-606 285.5,-618 285.5,-618 285.5,-624 279.5,-630 273.5,-630"/>
-<text text-anchor="middle" x="226" y="-608.6" font-family="Arial" font-size="13.00" fill="#193952">Authorized user</text>
+<path fill="#f5e9ea" stroke="#ad7880" stroke-width="1.2" d="M273.5,-630C273.5,-630 178.5,-630 178.5,-630 172.5,-630 166.5,-624 166.5,-618 166.5,-618 166.5,-606 166.5,-606 166.5,-600 172.5,-594 178.5,-594 178.5,-594 273.5,-594 273.5,-594 279.5,-594 285.5,-600 285.5,-606 285.5,-606 285.5,-618 285.5,-618 285.5,-624 279.5,-630 273.5,-630"/>
+<text text-anchor="middle" x="226" y="-608.6" font-family="Arial" font-size="13.00" fill="#3E282B">Authorized user</text>
 </g>
 
 <g id="node2" class="node">
 <title>A</title>
-<path fill="#e9f4f2" stroke="#7a9bac" stroke-width="1.2" d="M289.5,-563C289.5,-563 162.5,-563 162.5,-563 156.5,-563 150.5,-557 150.5,-551 150.5,-551 150.5,-539 150.5,-539 150.5,-533 156.5,-527 162.5,-527 162.5,-527 289.5,-527 289.5,-527 295.5,-527 301.5,-533 301.5,-539 301.5,-539 301.5,-551 301.5,-551 301.5,-557 295.5,-563 289.5,-563"/>
-<text text-anchor="middle" x="226" y="-541.6" font-family="Arial" font-size="13.00" fill="#193952">Analytical application</text>
+<path fill="#f5e9ea" stroke="#ad7880" stroke-width="1.2" d="M289.5,-563C289.5,-563 162.5,-563 162.5,-563 156.5,-563 150.5,-557 150.5,-551 150.5,-551 150.5,-539 150.5,-539 150.5,-533 156.5,-527 162.5,-527 162.5,-527 289.5,-527 289.5,-527 295.5,-527 301.5,-533 301.5,-539 301.5,-539 301.5,-551 301.5,-551 301.5,-557 295.5,-563 289.5,-563"/>
+<text text-anchor="middle" x="226" y="-541.6" font-family="Arial" font-size="13.00" fill="#3E282B">Analytical application</text>
 </g>
 
 <g id="edge1" class="edge">
 <title>U&#45;&gt;A</title>
-<path fill="none" stroke="#668096" stroke-width="1.15" d="M226,-593.92C226,-586.81 226,-578.42 226,-570.66"/>
-<polygon fill="#668096" stroke="#668096" stroke-width="1.15" points="228.45,-570.19 226,-563.19 223.55,-570.19 228.45,-570.19"/>
+<path fill="none" stroke="#80686B" stroke-width="1.15" d="M226,-593.92C226,-586.81 226,-578.42 226,-570.66"/>
+<polygon fill="#80686B" stroke="#80686B" stroke-width="1.15" points="228.45,-570.19 226,-563.19 223.55,-570.19 228.45,-570.19"/>
 </g>
 
 <g id="node3" class="node">
 <title>R</title>
-<path fill="#e9f4f2" stroke="#7a9bac" stroke-width="1.2" d="M206,-113C206,-113 12,-113 12,-113 6,-113 0,-107 0,-101 0,-101 0,-89 0,-89 0,-83 6,-77 12,-77 12,-77 206,-77 206,-77 212,-77 218,-83 218,-89 218,-89 218,-101 218,-101 218,-107 212,-113 206,-113"/>
-<text text-anchor="middle" x="109" y="-91.6" font-family="Arial" font-size="13.00" fill="#193952">Read via governed model or API</text>
+<path fill="#f5e9ea" stroke="#ad7880" stroke-width="1.2" d="M206,-113C206,-113 12,-113 12,-113 6,-113 0,-107 0,-101 0,-101 0,-89 0,-89 0,-83 6,-77 12,-77 12,-77 206,-77 206,-77 212,-77 218,-83 218,-89 218,-89 218,-101 218,-101 218,-107 212,-113 206,-113"/>
+<text text-anchor="middle" x="109" y="-91.6" font-family="Arial" font-size="13.00" fill="#3E282B">Read via governed model or API</text>
 </g>
 
 <g id="edge2" class="edge">
 <title>A&#45;&gt;R</title>
-<path fill="none" stroke="#668096" stroke-width="1.15" d="M187.97,-526.94C157.22,-513.15 119,-496 119,-496 119,-496 94,-479 94,-479 94,-479 94,-479 94,-161 94,-161 99.16,-138.66 103.42,-120.17"/>
-<polygon fill="#668096" stroke="#668096" stroke-width="1.15" points="105.87,-120.45 105.06,-113.08 101.1,-119.35 105.87,-120.45"/>
+<path fill="none" stroke="#80686B" stroke-width="1.15" d="M187.97,-526.94C157.22,-513.15 119,-496 119,-496 119,-496 94,-479 94,-479 94,-479 94,-479 94,-161 94,-161 99.16,-138.66 103.42,-120.17"/>
+<polygon fill="#80686B" stroke="#80686B" stroke-width="1.15" points="105.87,-120.45 105.06,-113.08 101.1,-119.35 105.87,-120.45"/>
 </g>
 
 <g id="node5" class="node">
 <title>W</title>
-<path fill="#e9f4f2" stroke="#7a9bac" stroke-width="1.2" d="M308,-496C308,-496 144,-496 144,-496 138,-496 132,-490 132,-484 132,-484 132,-472 132,-472 132,-466 138,-460 144,-460 144,-460 308,-460 308,-460 314,-460 320,-466 320,-472 320,-472 320,-484 320,-484 320,-490 314,-496 308,-496"/>
-<text text-anchor="middle" x="226" y="-474.6" font-family="Arial" font-size="13.00" fill="#193952">Identity&#45;aware write service</text>
+<path fill="#f5e9ea" stroke="#ad7880" stroke-width="1.2" d="M308,-496C308,-496 144,-496 144,-496 138,-496 132,-490 132,-484 132,-484 132,-472 132,-472 132,-466 138,-460 144,-460 144,-460 308,-460 308,-460 314,-460 320,-466 320,-472 320,-472 320,-484 320,-484 320,-490 314,-496 308,-496"/>
+<text text-anchor="middle" x="226" y="-474.6" font-family="Arial" font-size="13.00" fill="#3E282B">Identity&#45;aware write service</text>
 </g>
 
 <g id="edge4" class="edge">
 <title>A&#45;&gt;W</title>
-<path fill="none" stroke="#668096" stroke-width="1.15" d="M226,-526.92C226,-519.81 226,-511.42 226,-503.66"/>
-<polygon fill="#668096" stroke="#668096" stroke-width="1.15" points="228.45,-503.19 226,-496.19 223.55,-503.19 228.45,-503.19"/>
+<path fill="none" stroke="#80686B" stroke-width="1.15" d="M226,-526.92C226,-519.81 226,-511.42 226,-503.66"/>
+<polygon fill="#80686B" stroke="#80686B" stroke-width="1.15" points="228.45,-503.19 226,-496.19 223.55,-503.19 228.45,-503.19"/>
 </g>
 
 <g id="node4" class="node">
 <title>D</title>
-<path fill="#e9f4f2" stroke="#7a9bac" stroke-width="1.2" d="M203,-46C203,-46 15,-46 15,-46 9,-46 3,-40 3,-34 3,-34 3,-12 3,-12 3,-6 9,0 15,0 15,0 203,0 203,0 209,0 215,-6 215,-12 215,-12 215,-34 215,-34 215,-40 209,-46 203,-46"/>
-<text text-anchor="middle" x="109" y="-26.6" font-family="Arial" font-size="13.00" fill="#193952">Approved actuals and business</text>
-<text text-anchor="middle" x="109" y="-12.6" font-family="Arial" font-size="13.00" fill="#193952">measures</text>
+<path fill="#f5e9ea" stroke="#ad7880" stroke-width="1.2" d="M203,-46C203,-46 15,-46 15,-46 9,-46 3,-40 3,-34 3,-34 3,-12 3,-12 3,-6 9,0 15,0 15,0 203,0 203,0 209,0 215,-6 215,-12 215,-12 215,-34 215,-34 215,-40 209,-46 203,-46"/>
+<text text-anchor="middle" x="109" y="-26.6" font-family="Arial" font-size="13.00" fill="#3E282B">Approved actuals and business</text>
+<text text-anchor="middle" x="109" y="-12.6" font-family="Arial" font-size="13.00" fill="#3E282B">measures</text>
 </g>
 
 <g id="edge3" class="edge">
 <title>R&#45;&gt;D</title>
-<path fill="none" stroke="#668096" stroke-width="1.15" d="M109,-76.7C109,-69.63 109,-61.26 109,-53.29"/>
-<polygon fill="#668096" stroke="#668096" stroke-width="1.15" points="111.45,-53.13 109,-46.13 106.55,-53.13 111.45,-53.13"/>
+<path fill="none" stroke="#80686B" stroke-width="1.15" d="M109,-76.7C109,-69.63 109,-61.26 109,-53.29"/>
+<polygon fill="#80686B" stroke="#80686B" stroke-width="1.15" points="111.45,-53.13 109,-46.13 106.55,-53.13 111.45,-53.13"/>
 </g>
 
 <g id="node6" class="node">
 <title>V</title>
-<polygon fill="#fff3d8" stroke="#bda264" stroke-width="1.2" points="344,-429 132,-397 344,-365 556,-397 344,-429"/>
-<text text-anchor="middle" x="344" y="-393.6" font-family="Arial" font-size="13.00" fill="#193952">Validate input and authorization</text>
+<polygon fill="#fff3d8" stroke="#bd9557" stroke-width="1.2" points="344,-429 132,-397 344,-365 556,-397 344,-429"/>
+<text text-anchor="middle" x="344" y="-393.6" font-family="Arial" font-size="13.00" fill="#3E282B">Validate input and authorization</text>
 </g>
 
 <g id="edge5" class="edge">
 <title>W&#45;&gt;V</title>
-<path fill="none" stroke="#668096" stroke-width="1.15" d="M251.6,-459.86C265.73,-450.4 283.67,-438.39 299.97,-427.48"/>
-<polygon fill="#668096" stroke="#668096" stroke-width="1.15" points="301.44,-429.44 305.89,-423.51 298.71,-425.37 301.44,-429.44"/>
+<path fill="none" stroke="#80686B" stroke-width="1.15" d="M251.6,-459.86C265.73,-450.4 283.67,-438.39 299.97,-427.48"/>
+<polygon fill="#80686B" stroke="#80686B" stroke-width="1.15" points="301.44,-429.44 305.89,-423.51 298.71,-425.37 301.44,-429.44"/>
 </g>
 
 <g id="edge6" class="edge">
 <title>V&#45;&gt;A</title>
-<path fill="none" stroke="#668096" stroke-width="1.15" d="M340.27,-428.47C336.75,-457.24 332,-496 332,-496 332,-496 299.27,-510.82 270.19,-523.99"/>
-<polygon fill="#668096" stroke="#668096" stroke-width="1.15" points="269.04,-521.82 263.67,-526.94 271.06,-526.29 269.04,-521.82"/>
-<text text-anchor="middle" x="357" y="-475.5" font-family="Arial" font-size="10.00" fill="#344b60">Rejected</text>
+<path fill="none" stroke="#80686B" stroke-width="1.15" d="M340.27,-428.47C336.75,-457.24 332,-496 332,-496 332,-496 299.27,-510.82 270.19,-523.99"/>
+<polygon fill="#80686B" stroke="#80686B" stroke-width="1.15" points="269.04,-521.82 263.67,-526.94 271.06,-526.29 269.04,-521.82"/>
+<text text-anchor="middle" x="357" y="-475.5" font-family="Arial" font-size="10.00" fill="#534346">Rejected</text>
 </g>
 
 <g id="node7" class="node">
 <title>P</title>
-<path fill="#e9f4f2" stroke="#7a9bac" stroke-width="1.2" d="M383,-324C383,-324 197,-324 197,-324 191,-324 185,-318 185,-312 185,-312 185,-290 185,-290 185,-284 191,-278 197,-278 197,-278 383,-278 383,-278 389,-278 395,-284 395,-290 395,-290 395,-312 395,-312 395,-318 389,-324 383,-324"/>
-<text text-anchor="middle" x="290" y="-304.6" font-family="Arial" font-size="13.00" fill="#193952">Versioned planning or scenario</text>
-<text text-anchor="middle" x="290" y="-290.6" font-family="Arial" font-size="13.00" fill="#193952">store</text>
+<path fill="#f5e9ea" stroke="#ad7880" stroke-width="1.2" d="M383,-324C383,-324 197,-324 197,-324 191,-324 185,-318 185,-312 185,-312 185,-290 185,-290 185,-284 191,-278 197,-278 197,-278 383,-278 383,-278 389,-278 395,-284 395,-290 395,-290 395,-312 395,-312 395,-318 389,-324 383,-324"/>
+<text text-anchor="middle" x="290" y="-304.6" font-family="Arial" font-size="13.00" fill="#3E282B">Versioned planning or scenario</text>
+<text text-anchor="middle" x="290" y="-290.6" font-family="Arial" font-size="13.00" fill="#3E282B">store</text>
 </g>
 
 <g id="edge7" class="edge">
 <title>V&#45;&gt;P</title>
-<path fill="none" stroke="#668096" stroke-width="1.15" d="M327.5,-367.29C320.81,-355.62 313.08,-342.18 306.39,-330.54"/>
-<polygon fill="#668096" stroke="#668096" stroke-width="1.15" points="308.41,-329.13 302.8,-324.28 304.16,-331.57 308.41,-329.13"/>
-<text text-anchor="middle" x="338" y="-342" font-family="Arial" font-size="10.00" fill="#344b60">Accepted</text>
+<path fill="none" stroke="#80686B" stroke-width="1.15" d="M327.5,-367.29C320.81,-355.62 313.08,-342.18 306.39,-330.54"/>
+<polygon fill="#80686B" stroke="#80686B" stroke-width="1.15" points="308.41,-329.13 302.8,-324.28 304.16,-331.57 308.41,-329.13"/>
+<text text-anchor="middle" x="338" y="-342" font-family="Arial" font-size="10.00" fill="#534346">Accepted</text>
 </g>
 
 <g id="node8" class="node">
 <title>G</title>
-<path fill="#e9f4f2" stroke="#7a9bac" stroke-width="1.2" d="M337.5,-247C337.5,-247 224.5,-247 224.5,-247 218.5,-247 212.5,-241 212.5,-235 212.5,-235 212.5,-223 212.5,-223 212.5,-217 218.5,-211 224.5,-211 224.5,-211 337.5,-211 337.5,-211 343.5,-211 349.5,-217 349.5,-223 349.5,-223 349.5,-235 349.5,-235 349.5,-241 343.5,-247 337.5,-247"/>
-<text text-anchor="middle" x="281" y="-225.6" font-family="Arial" font-size="13.00" fill="#193952">Approval and audit</text>
+<path fill="#f5e9ea" stroke="#ad7880" stroke-width="1.2" d="M337.5,-247C337.5,-247 224.5,-247 224.5,-247 218.5,-247 212.5,-241 212.5,-235 212.5,-235 212.5,-223 212.5,-223 212.5,-217 218.5,-211 224.5,-211 224.5,-211 337.5,-211 337.5,-211 343.5,-211 349.5,-217 349.5,-223 349.5,-223 349.5,-235 349.5,-235 349.5,-241 343.5,-247 337.5,-247"/>
+<text text-anchor="middle" x="281" y="-225.6" font-family="Arial" font-size="13.00" fill="#3E282B">Approval and audit</text>
 </g>
 
 <g id="edge8" class="edge">
 <title>P&#45;&gt;G</title>
-<path fill="none" stroke="#668096" stroke-width="1.15" d="M287.15,-277.85C286.19,-270.4 285.12,-262.05 284.14,-254.43"/>
-<polygon fill="#668096" stroke="#668096" stroke-width="1.15" points="286.52,-253.75 283.2,-247.12 281.66,-254.38 286.52,-253.75"/>
+<path fill="none" stroke="#80686B" stroke-width="1.15" d="M287.15,-277.85C286.19,-270.4 285.12,-262.05 284.14,-254.43"/>
+<polygon fill="#80686B" stroke="#80686B" stroke-width="1.15" points="286.52,-253.75 283.2,-247.12 281.66,-254.38 286.52,-253.75"/>
 </g>
 
 <g id="node9" class="node">
 <title>O</title>
-<path fill="#e9f4f2" stroke="#7a9bac" stroke-width="1.2" d="M316.5,-180C316.5,-180 161.5,-180 161.5,-180 155.5,-180 149.5,-174 149.5,-168 149.5,-168 149.5,-156 149.5,-156 149.5,-150 155.5,-144 161.5,-144 161.5,-144 316.5,-144 316.5,-144 322.5,-144 328.5,-150 328.5,-156 328.5,-156 328.5,-168 328.5,-168 328.5,-174 322.5,-180 316.5,-180"/>
-<text text-anchor="middle" x="239" y="-158.6" font-family="Arial" font-size="13.00" fill="#193952">Approved plan or forecast</text>
+<path fill="#f5e9ea" stroke="#ad7880" stroke-width="1.2" d="M316.5,-180C316.5,-180 161.5,-180 161.5,-180 155.5,-180 149.5,-174 149.5,-168 149.5,-168 149.5,-156 149.5,-156 149.5,-150 155.5,-144 161.5,-144 161.5,-144 316.5,-144 316.5,-144 322.5,-144 328.5,-150 328.5,-156 328.5,-156 328.5,-168 328.5,-168 328.5,-174 322.5,-180 316.5,-180"/>
+<text text-anchor="middle" x="239" y="-158.6" font-family="Arial" font-size="13.00" fill="#3E282B">Approved plan or forecast</text>
 </g>
 
 <g id="edge9" class="edge">
 <title>G&#45;&gt;O</title>
-<path fill="none" stroke="#668096" stroke-width="1.15" d="M269.96,-210.92C265.08,-203.37 259.27,-194.37 254,-186.22"/>
-<polygon fill="#668096" stroke="#668096" stroke-width="1.15" points="255.96,-184.74 250.11,-180.19 251.85,-187.4 255.96,-184.74"/>
+<path fill="none" stroke="#80686B" stroke-width="1.15" d="M269.96,-210.92C265.08,-203.37 259.27,-194.37 254,-186.22"/>
+<polygon fill="#80686B" stroke="#80686B" stroke-width="1.15" points="255.96,-184.74 250.11,-180.19 251.85,-187.4 255.96,-184.74"/>
 </g>
 
 <g id="edge10" class="edge">
 <title>O&#45;&gt;R</title>
-<path fill="none" stroke="#668096" stroke-width="1.15" d="M204.84,-143.92C187.96,-135.48 167.46,-125.23 149.76,-116.38"/>
-<polygon fill="#668096" stroke="#668096" stroke-width="1.15" points="150.74,-114.13 143.38,-113.19 148.54,-118.51 150.74,-114.13"/>
+<path fill="none" stroke="#80686B" stroke-width="1.15" d="M204.84,-143.92C187.96,-135.48 167.46,-125.23 149.76,-116.38"/>
+<polygon fill="#80686B" stroke="#80686B" stroke-width="1.15" points="150.74,-114.13 143.38,-113.19 148.54,-118.51 150.74,-114.13"/>
 </g>
 </g>
 </svg>

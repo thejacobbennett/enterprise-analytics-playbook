@@ -1,6 +1,6 @@
 # Analytics Product Development & DevOps
 
-*Jacob Bennett — Enterprise Analytics Playbook*
+*Jacob Bennett · [Bulldog Analytics](https://bulldog-analytics.com/) · Enterprise Analytics Playbook*
 
 ## Analytics as a product discipline
 

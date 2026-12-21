@@ -1,6 +1,6 @@
 # Managed Self-Service BI & Business Enablement
 
-*Jacob Bennett — Enterprise Analytics Playbook*
+*Jacob Bennett · [Bulldog Analytics](https://bulldog-analytics.com/) · Enterprise Analytics Playbook*
 
 ## Defining self-service
 

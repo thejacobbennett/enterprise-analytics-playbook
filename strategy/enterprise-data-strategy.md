@@ -1,6 +1,6 @@
 # Enterprise Data Strategy
 
-*Jacob Bennett — Enterprise Analytics Playbook*
+*Jacob Bennett · [Bulldog Analytics](https://bulldog-analytics.com/) · Enterprise Analytics Playbook*
 
 ## Strategic vision
 

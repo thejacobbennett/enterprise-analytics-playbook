@@ -1,6 +1,6 @@
 # Enterprise finance semantic architecture
 
-*Jacob Bennett — Enterprise Analytics Playbook*
+*Jacob Bennett · [Bulldog Analytics](https://bulldog-analytics.com/) · Enterprise Analytics Playbook*
 
 The illustrative finance architecture separates raw accounting facts, financial classification and business measures from period, scenario, comparison and display layers. The examples in this portfolio are synthetic and intentionally omit organizational account mappings, transaction identifiers and source rules.
 

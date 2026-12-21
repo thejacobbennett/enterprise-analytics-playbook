@@ -6,92 +6,92 @@
 
 <g id="node1" class="node">
 <title>A</title>
-<path fill="#e9f4f2" stroke="#7a9bac" stroke-width="1.2" d="M374,-449C374,-449 222,-449 222,-449 216,-449 210,-443 210,-437 210,-437 210,-415 210,-415 210,-409 216,-403 222,-403 222,-403 374,-403 374,-403 380,-403 386,-409 386,-415 386,-415 386,-437 386,-437 386,-443 380,-449 374,-449"/>
-<text text-anchor="middle" x="298" y="-429.6" font-family="Arial" font-size="13.00" fill="#193952">Business opportunity and</text>
-<text text-anchor="middle" x="298" y="-415.6" font-family="Arial" font-size="13.00" fill="#193952">technical discovery</text>
+<path fill="#f5e9ea" stroke="#ad7880" stroke-width="1.2" d="M374,-449C374,-449 222,-449 222,-449 216,-449 210,-443 210,-437 210,-437 210,-415 210,-415 210,-409 216,-403 222,-403 222,-403 374,-403 374,-403 380,-403 386,-409 386,-415 386,-415 386,-437 386,-437 386,-443 380,-449 374,-449"/>
+<text text-anchor="middle" x="298" y="-429.6" font-family="Arial" font-size="13.00" fill="#3E282B">Business opportunity and</text>
+<text text-anchor="middle" x="298" y="-415.6" font-family="Arial" font-size="13.00" fill="#3E282B">technical discovery</text>
 </g>
 
 <g id="node2" class="node">
 <title>B</title>
-<path fill="#e9f4f2" stroke="#7a9bac" stroke-width="1.2" d="M395,-372C395,-372 201,-372 201,-372 195,-372 189,-366 189,-360 189,-360 189,-348 189,-348 189,-342 195,-336 201,-336 201,-336 395,-336 395,-336 401,-336 407,-342 407,-348 407,-348 407,-360 407,-360 407,-366 401,-372 395,-372"/>
-<text text-anchor="middle" x="298" y="-350.6" font-family="Arial" font-size="13.00" fill="#193952">Paired reference implementation</text>
+<path fill="#f5e9ea" stroke="#ad7880" stroke-width="1.2" d="M395,-372C395,-372 201,-372 201,-372 195,-372 189,-366 189,-360 189,-360 189,-348 189,-348 189,-342 195,-336 201,-336 201,-336 395,-336 395,-336 401,-336 407,-342 407,-348 407,-348 407,-360 407,-360 407,-366 401,-372 395,-372"/>
+<text text-anchor="middle" x="298" y="-350.6" font-family="Arial" font-size="13.00" fill="#3E282B">Paired reference implementation</text>
 </g>
 
 <g id="edge1" class="edge">
 <title>A&#45;&gt;B</title>
-<path fill="none" stroke="#668096" stroke-width="1.15" d="M298,-402.85C298,-395.4 298,-387.05 298,-379.43"/>
-<polygon fill="#668096" stroke="#668096" stroke-width="1.15" points="300.45,-379.12 298,-372.12 295.55,-379.12 300.45,-379.12"/>
+<path fill="none" stroke="#80686B" stroke-width="1.15" d="M298,-402.85C298,-395.4 298,-387.05 298,-379.43"/>
+<polygon fill="#80686B" stroke="#80686B" stroke-width="1.15" points="300.45,-379.12 298,-372.12 295.55,-379.12 300.45,-379.12"/>
 </g>
 
 <g id="node3" class="node">
 <title>C</title>
-<path fill="#e9f4f2" stroke="#7a9bac" stroke-width="1.2" d="M381,-305C381,-305 215,-305 215,-305 209,-305 203,-299 203,-293 203,-293 203,-271 203,-271 203,-265 209,-259 215,-259 215,-259 381,-259 381,-259 387,-259 393,-265 393,-271 393,-271 393,-293 393,-293 393,-299 387,-305 381,-305"/>
-<text text-anchor="middle" x="298" y="-285.6" font-family="Arial" font-size="13.00" fill="#193952">Reconcile, test security and</text>
-<text text-anchor="middle" x="298" y="-271.6" font-family="Arial" font-size="13.00" fill="#193952">benchmark</text>
+<path fill="#f5e9ea" stroke="#ad7880" stroke-width="1.2" d="M381,-305C381,-305 215,-305 215,-305 209,-305 203,-299 203,-293 203,-293 203,-271 203,-271 203,-265 209,-259 215,-259 215,-259 381,-259 381,-259 387,-259 393,-265 393,-271 393,-271 393,-293 393,-293 393,-299 387,-305 381,-305"/>
+<text text-anchor="middle" x="298" y="-285.6" font-family="Arial" font-size="13.00" fill="#3E282B">Reconcile, test security and</text>
+<text text-anchor="middle" x="298" y="-271.6" font-family="Arial" font-size="13.00" fill="#3E282B">benchmark</text>
 </g>
 
 <g id="edge2" class="edge">
 <title>B&#45;&gt;C</title>
-<path fill="none" stroke="#668096" stroke-width="1.15" d="M298,-335.7C298,-328.63 298,-320.26 298,-312.29"/>
-<polygon fill="#668096" stroke="#668096" stroke-width="1.15" points="300.45,-312.13 298,-305.13 295.55,-312.13 300.45,-312.13"/>
+<path fill="none" stroke="#80686B" stroke-width="1.15" d="M298,-335.7C298,-328.63 298,-320.26 298,-312.29"/>
+<polygon fill="#80686B" stroke="#80686B" stroke-width="1.15" points="300.45,-312.13 298,-305.13 295.55,-312.13 300.45,-312.13"/>
 </g>
 
 <g id="node4" class="node">
 <title>D</title>
-<polygon fill="#fff3d8" stroke="#bda264" stroke-width="1.2" points="186,-228 0,-196 186,-164 372,-196 186,-228"/>
-<text text-anchor="middle" x="186" y="-192.6" font-family="Arial" font-size="13.00" fill="#193952">Readiness gates satisfied?</text>
+<polygon fill="#fff3d8" stroke="#bd9557" stroke-width="1.2" points="186,-228 0,-196 186,-164 372,-196 186,-228"/>
+<text text-anchor="middle" x="186" y="-192.6" font-family="Arial" font-size="13.00" fill="#3E282B">Readiness gates satisfied?</text>
 </g>
 
 <g id="edge3" class="edge">
 <title>C&#45;&gt;D</title>
-<path fill="none" stroke="#668096" stroke-width="1.15" d="M268.57,-258.93C255.53,-249.15 239.98,-237.49 225.92,-226.94"/>
-<polygon fill="#668096" stroke="#668096" stroke-width="1.15" points="227.06,-224.73 219.99,-222.49 224.12,-228.65 227.06,-224.73"/>
+<path fill="none" stroke="#80686B" stroke-width="1.15" d="M268.57,-258.93C255.53,-249.15 239.98,-237.49 225.92,-226.94"/>
+<polygon fill="#80686B" stroke="#80686B" stroke-width="1.15" points="227.06,-224.73 219.99,-222.49 224.12,-228.65 227.06,-224.73"/>
 </g>
 
 <g id="node5" class="node">
 <title>E</title>
-<path fill="#e9f4f2" stroke="#7a9bac" stroke-width="1.2" d="M493.5,-118C493.5,-118 322.5,-118 322.5,-118 316.5,-118 310.5,-112 310.5,-106 310.5,-106 310.5,-94 310.5,-94 310.5,-88 316.5,-82 322.5,-82 322.5,-82 493.5,-82 493.5,-82 499.5,-82 505.5,-88 505.5,-94 505.5,-94 505.5,-106 505.5,-106 505.5,-112 499.5,-118 493.5,-118"/>
-<text text-anchor="middle" x="408" y="-96.6" font-family="Arial" font-size="13.00" fill="#193952">Resolve gaps and revalidate</text>
+<path fill="#f5e9ea" stroke="#ad7880" stroke-width="1.2" d="M493.5,-118C493.5,-118 322.5,-118 322.5,-118 316.5,-118 310.5,-112 310.5,-106 310.5,-106 310.5,-94 310.5,-94 310.5,-88 316.5,-82 322.5,-82 322.5,-82 493.5,-82 493.5,-82 499.5,-82 505.5,-88 505.5,-94 505.5,-94 505.5,-106 505.5,-106 505.5,-112 499.5,-118 493.5,-118"/>
+<text text-anchor="middle" x="408" y="-96.6" font-family="Arial" font-size="13.00" fill="#3E282B">Resolve gaps and revalidate</text>
 </g>
 
 <g id="edge4" class="edge">
 <title>D&#45;&gt;E</title>
-<path fill="none" stroke="#668096" stroke-width="1.15" d="M238.33,-172.84C275.62,-157.05 325.31,-136.01 361.27,-120.79"/>
-<polygon fill="#668096" stroke="#668096" stroke-width="1.15" points="362.32,-123 367.81,-118.02 360.41,-118.49 362.32,-123"/>
-<text text-anchor="middle" x="322.5" y="-141" font-family="Arial" font-size="10.00" fill="#344b60">No</text>
+<path fill="none" stroke="#80686B" stroke-width="1.15" d="M238.33,-172.84C275.62,-157.05 325.31,-136.01 361.27,-120.79"/>
+<polygon fill="#80686B" stroke="#80686B" stroke-width="1.15" points="362.32,-123 367.81,-118.02 360.41,-118.49 362.32,-123"/>
+<text text-anchor="middle" x="322.5" y="-141" font-family="Arial" font-size="10.00" fill="#534346">No</text>
 </g>
 
 <g id="node6" class="node">
 <title>F</title>
-<path fill="#e9f4f2" stroke="#7a9bac" stroke-width="1.2" d="M271.5,-123C271.5,-123 100.5,-123 100.5,-123 94.5,-123 88.5,-117 88.5,-111 88.5,-111 88.5,-89 88.5,-89 88.5,-83 94.5,-77 100.5,-77 100.5,-77 271.5,-77 271.5,-77 277.5,-77 283.5,-83 283.5,-89 283.5,-89 283.5,-111 283.5,-111 283.5,-117 277.5,-123 271.5,-123"/>
-<text text-anchor="middle" x="186" y="-103.6" font-family="Arial" font-size="13.00" fill="#193952">Document, train and transfer</text>
-<text text-anchor="middle" x="186" y="-89.6" font-family="Arial" font-size="13.00" fill="#193952">ownership</text>
+<path fill="#f5e9ea" stroke="#ad7880" stroke-width="1.2" d="M271.5,-123C271.5,-123 100.5,-123 100.5,-123 94.5,-123 88.5,-117 88.5,-111 88.5,-111 88.5,-89 88.5,-89 88.5,-83 94.5,-77 100.5,-77 100.5,-77 271.5,-77 271.5,-77 277.5,-77 283.5,-83 283.5,-89 283.5,-89 283.5,-111 283.5,-111 283.5,-117 277.5,-123 271.5,-123"/>
+<text text-anchor="middle" x="186" y="-103.6" font-family="Arial" font-size="13.00" fill="#3E282B">Document, train and transfer</text>
+<text text-anchor="middle" x="186" y="-89.6" font-family="Arial" font-size="13.00" fill="#3E282B">ownership</text>
 </g>
 
 <g id="edge6" class="edge">
 <title>D&#45;&gt;F</title>
-<path fill="none" stroke="#668096" stroke-width="1.15" d="M186,-163.96C186,-153.1 186,-140.94 186,-130.23"/>
-<polygon fill="#668096" stroke="#668096" stroke-width="1.15" points="188.45,-130.08 186,-123.08 183.55,-130.08 188.45,-130.08"/>
-<text text-anchor="middle" x="194.5" y="-141" font-family="Arial" font-size="10.00" fill="#344b60">Yes</text>
+<path fill="none" stroke="#80686B" stroke-width="1.15" d="M186,-163.96C186,-153.1 186,-140.94 186,-130.23"/>
+<polygon fill="#80686B" stroke="#80686B" stroke-width="1.15" points="188.45,-130.08 186,-123.08 183.55,-130.08 188.45,-130.08"/>
+<text text-anchor="middle" x="194.5" y="-141" font-family="Arial" font-size="10.00" fill="#534346">Yes</text>
 </g>
 
 <g id="edge5" class="edge">
 <title>E&#45;&gt;C</title>
-<path fill="none" stroke="#668096" stroke-width="1.15" d="M404.76,-118.13C398.21,-152.79 384,-228 384,-228 384,-228 361.89,-241.62 340.09,-255.06"/>
-<polygon fill="#668096" stroke="#668096" stroke-width="1.15" points="338.65,-253.07 333.97,-258.83 341.22,-257.24 338.65,-253.07"/>
+<path fill="none" stroke="#80686B" stroke-width="1.15" d="M404.76,-118.13C398.21,-152.79 384,-228 384,-228 384,-228 361.89,-241.62 340.09,-255.06"/>
+<polygon fill="#80686B" stroke="#80686B" stroke-width="1.15" points="338.65,-253.07 333.97,-258.83 341.22,-257.24 338.65,-253.07"/>
 </g>
 
 <g id="node7" class="node">
 <title>G</title>
-<path fill="#e9f4f2" stroke="#7a9bac" stroke-width="1.2" d="M278,-46C278,-46 94,-46 94,-46 88,-46 82,-40 82,-34 82,-34 82,-12 82,-12 82,-6 88,0 94,0 94,0 278,0 278,0 284,0 290,-6 290,-12 290,-12 290,-34 290,-34 290,-40 284,-46 278,-46"/>
-<text text-anchor="middle" x="186" y="-26.6" font-family="Arial" font-size="13.00" fill="#193952">Repeat and adapt with internal</text>
-<text text-anchor="middle" x="186" y="-12.6" font-family="Arial" font-size="13.00" fill="#193952">teams</text>
+<path fill="#f5e9ea" stroke="#ad7880" stroke-width="1.2" d="M278,-46C278,-46 94,-46 94,-46 88,-46 82,-40 82,-34 82,-34 82,-12 82,-12 82,-6 88,0 94,0 94,0 278,0 278,0 284,0 290,-6 290,-12 290,-12 290,-34 290,-34 290,-40 284,-46 278,-46"/>
+<text text-anchor="middle" x="186" y="-26.6" font-family="Arial" font-size="13.00" fill="#3E282B">Repeat and adapt with internal</text>
+<text text-anchor="middle" x="186" y="-12.6" font-family="Arial" font-size="13.00" fill="#3E282B">teams</text>
 </g>
 
 <g id="edge7" class="edge">
 <title>F&#45;&gt;G</title>
-<path fill="none" stroke="#668096" stroke-width="1.15" d="M186,-76.9C186,-69.49 186,-61.11 186,-53.24"/>
-<polygon fill="#668096" stroke="#668096" stroke-width="1.15" points="188.45,-53.2 186,-46.2 183.55,-53.2 188.45,-53.2"/>
+<path fill="none" stroke="#80686B" stroke-width="1.15" d="M186,-76.9C186,-69.49 186,-61.11 186,-53.24"/>
+<polygon fill="#80686B" stroke="#80686B" stroke-width="1.15" points="188.45,-53.2 186,-46.2 183.55,-53.2 188.45,-53.2"/>
 </g>
 </g>
 </svg>

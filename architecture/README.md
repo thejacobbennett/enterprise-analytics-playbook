@@ -1,6 +1,6 @@
 # Architecture
 
-*Jacob Bennett — Enterprise Analytics Playbook*
+*Jacob Bennett · [Bulldog Analytics](https://bulldog-analytics.com/) · Enterprise Analytics Playbook*
 
 Architecture patterns and model design for reusable analytics.
 

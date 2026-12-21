@@ -1,6 +1,6 @@
 # Central Analytics & Center of Excellence
 
-*Jacob Bennett — Enterprise Analytics Playbook*
+*Jacob Bennett · [Bulldog Analytics](https://bulldog-analytics.com/) · Enterprise Analytics Playbook*
 
 ## Operating philosophy
 

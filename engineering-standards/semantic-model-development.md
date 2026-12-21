@@ -1,6 +1,6 @@
 # Semantic model development standard
 
-*Jacob Bennett — Enterprise Analytics Playbook*
+*Jacob Bennett · [Bulldog Analytics](https://bulldog-analytics.com/) · Enterprise Analytics Playbook*
 
 **Purpose:** design domain-oriented, trusted models that support multiple consumers rather than one report. The standard applies to enterprise-certified assets and is scaled proportionately for departmental solutions.
 

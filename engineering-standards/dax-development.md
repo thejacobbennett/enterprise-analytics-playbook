@@ -1,6 +1,6 @@
 # DAX engineering and reusable calculation standards
 
-*Jacob Bennett — Enterprise Analytics Playbook*
+*Jacob Bennett · [Bulldog Analytics](https://bulldog-analytics.com/) · Enterprise Analytics Playbook*
 
 ## Measure architecture
 

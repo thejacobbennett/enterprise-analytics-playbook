@@ -122,6 +122,8 @@ function figure(src,label){
   const img=el('img');img.src=src;img.alt=label;img.loading='lazy';const cap=el('span','expand-label','↗  Expand diagram');button.append(img,cap);return button;
 }
 function format(container,doc){
+  const signature = container.querySelector('h1 + p');
+  if(signature?.textContent.includes('Jacob Bennett · Bulldog Analytics · Enterprise Analytics Playbook'))signature.classList.add('chapter-byline');
   const seen=new Map();for(const h of container.querySelectorAll('h1,h2,h3,h4,h5,h6')){
     const slug=headingSlug(h.textContent);const n=seen.get(slug)||0;seen.set(slug,n+1);h.id=slug+(n?'-'+n:'');
   }
@@ -140,7 +142,7 @@ function format(container,doc){
 }
 function home(){
   const content=$('content');content.replaceChildren();
-  const hero=el('section','home-intro');hero.append(el('div','byline','Jacob Bennett'),el('h1','','Enterprise Analytics Playbook'),el('p','lead','Enterprise strategy, architecture, engineering standards and reusable technical patterns for trusted analytics, qualified business autonomy and governed AI.'));
+  const hero=el('section','home-intro');hero.append(el('div','byline','Jacob Bennett · Bulldog Analytics'),el('h1','','Enterprise Analytics Playbook'),el('p','lead','Enterprise strategy, architecture, engineering standards and reusable technical patterns for trusted analytics, qualified business autonomy and governed AI.'));
   const actions=el('div','home-actions');actions.append(link('strategy/analytics-philosophy.md','Start reading →','primary-action'));
   const s=el('button','secondary-action','Search the library');s.addEventListener('click',showSearch);actions.append(s);hero.append(actions);hero.append(figure(fileURL('visuals/playbook-overview.svg'),'Enterprise analytics: from data to decisions'));content.append(hero);
   const h=el('h2','','Explore the playbook');h.id='explore-the-playbook';content.append(h);const cards=el('div','section-cards');
@@ -176,7 +178,7 @@ async function render(path, anchor='', push=false){
   if(push){history.pushState(null,'',routeURL(path,anchor));}
   closeNav();
   if(current?.path===path&&anchor){scrollToAnchor(anchor);return;}
-  const id=++token;current=docs.get(path);groupOpen.set(current.group,true);nav();breadcrumbs(current);document.title=(path==='README.md'?'Enterprise Analytics Playbook':current.title+' · Enterprise Analytics Playbook')+' · Jacob Bennett';
+  const id=++token;current=docs.get(path);groupOpen.set(current.group,true);nav();breadcrumbs(current);document.title=(path==='README.md'?'Enterprise Analytics Playbook':current.title+' · Enterprise Analytics Playbook')+' · Jacob Bennett | Bulldog Analytics';
   $('toc').hidden=true;$('page-nav').replaceChildren();window.scrollTo(0,0);
   if(path==='README.md'){home();if(anchor)scrollToAnchor(anchor);return;}
   $('content').replaceChildren(el('p','status','Loading chapter…'));

@@ -1,6 +1,6 @@
 # Visual guide
 
-*Jacob Bennett — Enterprise Analytics Playbook*
+*Jacob Bennett · [Bulldog Analytics](https://bulldog-analytics.com/) · Enterprise Analytics Playbook*
 
 Use this guide to explore the architecture, operating model, design patterns, and engineering procedures visually. The illustrations are original, generic references; they contain no employer branding, production data, or company metrics. SVGs can be viewed independently, while Mermaid diagrams are maintained as editable Markdown in the corresponding documents.
 
