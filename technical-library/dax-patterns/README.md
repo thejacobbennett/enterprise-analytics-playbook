@@ -1,5 +1,7 @@
 # DAX pattern library
 
+*Jacob Bennett — Enterprise Analytics Playbook*
+
 Run these independent DAX queries in DAX Query View against the [synthetic finance model](../../reference-implementations/finance-model/README.md). Each uses DEFINE MEASURE for query-local experiments; only save desired definitions after review. Base definitions are not a production accounting policy. The fixture uses a complete daily calendar, monthly ledger and balance snapshots, a simple scenario dimension, and a calendar-year fiscal contract. Use a different calendar and approved mapping for other models.
 
 | File | Pattern | Key validation |

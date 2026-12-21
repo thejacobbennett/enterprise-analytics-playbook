@@ -1,5 +1,7 @@
 # Model quality rule specification
 
+*Jacob Bennett — Enterprise Analytics Playbook*
+
 | Rule | Scope | Severity | Exception or required evidence |
 |---|---|---|---|
 | Visible measure lacks business description | Measures | Review | Approved documentation elsewhere or add description |

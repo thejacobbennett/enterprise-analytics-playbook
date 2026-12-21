@@ -1,5 +1,7 @@
 # Governance, security and Power BI administration
 
+*Jacob Bennett — Enterprise Analytics Playbook*
+
 ## Ownership and workspaces
 
 Create named owners for platform, data domain, semantic model and reports. Workspaces are collaboration and lifecycle boundaries, not substitutes for model security. Production assets should have durable team ownership, defined support and appropriate capacity allocation rather than dependence on a personal workspace.

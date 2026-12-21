@@ -1,5 +1,7 @@
 # Power Query functions
 
+*Jacob Bennett — Enterprise Analytics Playbook*
+
 Create each as a blank query with the indicated name; the files are function definitions, not loadable facts. Examples are model-independent. Do not assume folding after a custom function. `FxRequireColumns` is a fail-fast shape validation, not typing or grain verification. `FxRefreshUtc` is a model-query evaluation observation, not proof of source freshness. `FxCalendar` is a calendar-year dimension; extend only with approved fiscal definitions.
 
 - [FxRequireColumns.pq](FxRequireColumns.pq): call `FxRequireColumns(Source, {"Date", "Amount"})`.

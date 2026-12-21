@@ -1,5 +1,7 @@
 # Architecture
 
+*Jacob Bennett — Enterprise Analytics Playbook*
+
 Architecture patterns and model design for reusable analytics.
 
 ## Contents

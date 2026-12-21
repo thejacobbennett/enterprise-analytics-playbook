@@ -1,5 +1,7 @@
 # Semantic model development standard
 
+*Jacob Bennett — Enterprise Analytics Playbook*
+
 **Purpose:** design domain-oriented, trusted models that support multiple consumers rather than one report. The standard applies to enterprise-certified assets and is scaled proportionately for departmental solutions.
 
 ## Decide where logic belongs

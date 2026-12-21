@@ -1,5 +1,7 @@
 # Enterprise AI & Agentic Development
 
+*Jacob Bennett — Enterprise Analytics Playbook*
+
 ## AI strategy philosophy
 
 Artificial intelligence should extend an organization's ability to leverage its data, analytical capabilities, and business knowledge. AI adoption should not be treated as a replacement for sound architecture, business expertise, security, or data governance.

@@ -1,5 +1,7 @@
 # Report and analytical experience standards
 
+*Jacob Bennett — Enterprise Analytics Playbook*
+
 **Purpose:** create coherent, actionable analytics across centrally and business-developed content without imposing one identical report for every business need.
 
 | Enterprise standard | Business-specific flexibility |

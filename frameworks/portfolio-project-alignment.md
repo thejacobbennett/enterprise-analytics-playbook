@@ -1,5 +1,7 @@
 # Portfolio Project Alignment
 
+*Jacob Bennett — Enterprise Analytics Playbook*
+
 The technical projects accompanying this playbook can demonstrate practical applications of its principles.
 
 | Demonstration project | Professional capabilities illustrated |

@@ -1,3 +1,4 @@
+// Jacob Bennett - Enterprise Analytics Playbook
 // Configure exact existing measures and a destination table. No overwrite on collisions.
 // Generates only comparisons, not the source measures. Use reviewed variance convention.
 bool apply = false;

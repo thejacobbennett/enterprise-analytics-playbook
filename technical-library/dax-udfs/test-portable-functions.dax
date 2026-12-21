@@ -1,3 +1,4 @@
+// Jacob Bennett - Enterprise Analytics Playbook
 DEFINE
     /// Magnitude-based percentage variance; blank if either value or valid denominator missing.
     FUNCTION Portfolio.Math.VariancePct = ( a : NUMERIC, b : NUMERIC ) =>

@@ -1,5 +1,7 @@
 # Source control, automated validation and release procedures
 
+*Jacob Bennett — Enterprise Analytics Playbook*
+
 PBIP is a project structure; TMDL represents the semantic model and PBIR represents report artifacts. Treat metadata, source code, documentation and test queries as maintainable engineering assets. Prefer text-based diff and review; exclude caches, private data, credentials and generated diagnostics. Confirm current format and product support before editing.
 
 ## Development flow

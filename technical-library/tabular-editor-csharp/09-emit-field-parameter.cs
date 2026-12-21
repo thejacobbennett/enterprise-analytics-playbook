@@ -1,3 +1,4 @@
+// Jacob Bennett - Enterprise Analytics Playbook
 // Read-only. Select approved visible fields. Generate supported three-element tuples for an EXISTING native field parameter.
 // Never add supplemental columns to this expression; keep metadata in a separate catalog.
 var rows = new List<string>();

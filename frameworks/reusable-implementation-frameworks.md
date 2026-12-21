@@ -1,5 +1,7 @@
 # Reusable Implementation Frameworks
 
+*Jacob Bennett — Enterprise Analytics Playbook*
+
 ## Project discovery
 
 - Business problem, decision context, and current process

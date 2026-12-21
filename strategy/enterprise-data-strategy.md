@@ -1,5 +1,7 @@
 # Enterprise Data Strategy
 
+*Jacob Bennett — Enterprise Analytics Playbook*
+
 ## Strategic vision
 
 An enterprise data strategy should connect organizational objectives to the data, technical, functional, and human capabilities necessary to achieve them. A strategy is incomplete if it describes the desired future state without addressing execution requirements.

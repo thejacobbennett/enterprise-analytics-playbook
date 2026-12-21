@@ -1,5 +1,7 @@
 # Analytics Engineering & Semantic Architecture
 
+*Jacob Bennett — Enterprise Analytics Playbook*
+
 ## The role of analytics engineering
 
 Analytics engineering bridges enterprise data integration and business-facing analytical experiences. Its purpose is to transform technically available data into understandable, reusable, governed analytical capabilities.

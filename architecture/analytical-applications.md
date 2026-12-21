@@ -1,5 +1,7 @@
 # Analytical application reference architecture
 
+*Jacob Bennett — Enterprise Analytics Playbook*
+
 A report is appropriate when users primarily consume, explore and communicate insight. A purpose-built analytical application can be appropriate when users must submit plans, validate transactions, manage workflows, annotate decisions or perform controlled writeback.
 
 ## Design

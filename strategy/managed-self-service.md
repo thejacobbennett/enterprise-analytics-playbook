@@ -1,5 +1,7 @@
 # Managed Self-Service BI & Business Enablement
 
+*Jacob Bennett — Enterprise Analytics Playbook*
+
 ## Defining self-service
 
 Self-service analytics is the degree to which a business user can independently progress from a question to a trusted answer. Self-service does not necessarily require report development, semantic modeling, or access to raw data.

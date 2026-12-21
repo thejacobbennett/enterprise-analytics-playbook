@@ -1,3 +1,4 @@
+// Jacob Bennett - Enterprise Analytics Playbook
 (Observation as text) as table =>
 let
     Recorded = DateTimeZone.FixedUtcNow(),

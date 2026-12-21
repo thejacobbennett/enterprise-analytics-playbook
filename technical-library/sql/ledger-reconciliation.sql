@@ -1,3 +1,4 @@
+-- Jacob Bennett - Enterprise Analytics Playbook
 -- Duplicate dimension keys (expected no rows)
 SELECT AccountKey, COUNT(*) AS KeyCount FROM Account GROUP BY AccountKey HAVING COUNT(*) > 1;
 -- Unmapped ledger amounts (expected no rows in base fixture)

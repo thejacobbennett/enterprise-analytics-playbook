@@ -1,5 +1,7 @@
 # Portfolio demonstration roadmap
 
+*Jacob Bennett — Enterprise Analytics Playbook*
+
 | Project | Demonstrates | Current scope |
 |---|---|---|
 | Synthetic finance semantic model | Scenario, date, balance, ratio, reconciliation and reusable logic | CSV fixture, DAX queries, expected outputs, setup instructions; no built PBIP |

@@ -1,3 +1,4 @@
+// Jacob Bennett - Enterprise Analytics Playbook
 // A sort relationship is valid only if every displayed label maps to exactly one sort value.
 // Review actual data and avoid cycles before apply. Explicit named table and column pairs.
 bool apply = false;

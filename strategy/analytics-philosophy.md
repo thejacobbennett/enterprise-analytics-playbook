@@ -1,5 +1,7 @@
 # Enterprise Analytics Philosophy
 
+*Jacob Bennett — Enterprise Analytics Playbook*
+
 ## Mission
 
 Improve an organization's sustainable ability to make informed decisions by establishing trusted data, developing reusable analytical capabilities, and equipping people to independently leverage those capabilities.

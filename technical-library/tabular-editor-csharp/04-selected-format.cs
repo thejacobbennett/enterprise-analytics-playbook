@@ -1,3 +1,4 @@
+// Jacob Bennett - Enterprise Analytics Playbook
 // Select homogeneous numeric measures OR confirmed date-only columns.
 // Configure format strings deliberately; no guessing datetime from name.
 bool apply = false;

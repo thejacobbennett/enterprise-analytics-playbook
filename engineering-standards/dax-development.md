@@ -1,5 +1,7 @@
 # DAX engineering and reusable calculation standards
 
+*Jacob Bennett — Enterprise Analytics Playbook*
+
 ## Measure architecture
 
 Organize calculations as a dependency graph, not a bag of independent formulas. A source-level amount or quantity feeds base measures; an approved classification layer determines business measures; scenario and period logic transforms those measures; comparisons and ratios consume numeric results; display helpers consume those results without changing them.

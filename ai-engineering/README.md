@@ -1,5 +1,7 @@
 # Ai Engineering
 
+*Jacob Bennett — Enterprise Analytics Playbook*
+
 Governed AI and responsible development practices.
 
 ## Contents

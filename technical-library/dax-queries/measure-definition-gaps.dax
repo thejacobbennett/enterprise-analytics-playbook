@@ -1,3 +1,4 @@
+// Jacob Bennett - Enterprise Analytics Playbook
 EVALUATE
 SELECTCOLUMNS (
     FILTER ( INFO.VIEW.MEASURES(), NOT [IsHidden] && ( ISBLANK ( [Description] ) || [Description] = "" ) ),

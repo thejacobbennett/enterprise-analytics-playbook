@@ -1,3 +1,4 @@
+// Jacob Bennett - Enterprise Analytics Playbook
 // Requires INFO.VIEW support and suitable model permissions. Review the whole design first.
 // A calculated metadata table can expose information to consumers; hiding is NOT security.
 // Opt-in only after approving documentation audience. Never remove or replace an existing table.

@@ -1,5 +1,7 @@
 # Analytics Product Development & DevOps
 
+*Jacob Bennett — Enterprise Analytics Playbook*
+
 ## Analytics as a product discipline
 
 Analytical solutions should be treated as maintained business products rather than disposable reports or one-time technical deliverables. A product-oriented approach establishes defined business purpose, intended users, appropriate architecture, clear ownership, reliability expectations, feedback mechanisms, and continuous improvement.

@@ -1,5 +1,7 @@
 # Engine validation checklist
 
+*Jacob Bennett — Enterprise Analytics Playbook*
+
 The included Python validator checks synthetic data and expected mathematical results only. DAX, TMDL, M and Tabular Editor scripts must be tested in the actual target engine/editor; this workspace cannot run them.
 
 | Test | Procedure | Expected |

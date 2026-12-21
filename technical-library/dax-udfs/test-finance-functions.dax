@@ -1,3 +1,4 @@
+// Jacob Bennett - Enterprise Analytics Playbook
 // Install finance-contract-functions.tmdl in the synthetic lab after compatibility review.
 DEFINE
     MEASURE Ledger[Base Amount] = SUM ( Ledger[Amount] )

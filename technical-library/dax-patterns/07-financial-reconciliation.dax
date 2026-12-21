@@ -1,3 +1,4 @@
+// Jacob Bennett - Enterprise Analytics Playbook
 // Synthetic cash movements are modeled as a separate field on monthly balance rows for the lab.
 // Real implementations need transaction-based classifications, noncash/FX reconciliation and functional approval.
 DEFINE

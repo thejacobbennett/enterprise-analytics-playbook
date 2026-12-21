@@ -1,6 +1,8 @@
 # Validation and release scope
 
-This is a modular, ready-to-review portfolio snapshot. The code examples are independently authored source assets inspired by common enterprise patterns. They do not contain source-model artifacts or employer-specific metrics. The reference data are invented. Before sharing publicly, confirm that all material satisfies your employer obligations and choose an appropriate license. No GitHub publication has been performed.
+*Jacob Bennett — Enterprise Analytics Playbook*
+
+This is an independent professional playbook and engineering reference by Jacob Bennett. The code examples are independently authored source assets inspired by common enterprise patterns. They do not contain source-model artifacts or employer-specific metrics. The reference data are invented. The public repository contains generalized examples only. No employer-specific documentation, raw source files, or proprietary production data are included. No open-source license is granted at this time.
 
 ## What was validated locally
 

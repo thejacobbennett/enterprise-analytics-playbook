@@ -1,3 +1,4 @@
+// Jacob Bennett - Enterprise Analytics Playbook
 // Daily Date table, contiguous, marked as date table; ledger posts at month end.
 // Anchor = last date in current selection. Use single year/month grouping in this query.
 // This reference calendar begins January; adapt start/period index for fiscal calendars.

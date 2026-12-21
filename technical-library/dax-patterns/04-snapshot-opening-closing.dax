@@ -1,3 +1,4 @@
+// Jacob Bennett - Enterprise Analytics Playbook
 // Snapshot table contains one row per Entity/Date. Only exact approved boundaries are used.
 // Opening = prior month-end relative to first selected date; closing = last selected month-end.
 // Multi-select must be contiguous for a window interpretation; do not carry forward silently.

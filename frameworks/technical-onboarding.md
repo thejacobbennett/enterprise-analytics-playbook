@@ -1,5 +1,7 @@
 # Technical onboarding and readiness checklist
 
+*Jacob Bennett — Enterprise Analytics Playbook*
+
 Use this checklist before granting a business developer independent access to maintain a departmental or shared analytical asset. Scale depth to the asset's risk and reach.
 
 - [ ] Explain the business question, source/data owner, model grain and relevant approved definitions.

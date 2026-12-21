@@ -1,5 +1,7 @@
 # Technical Library
 
+*Jacob Bennett — Enterprise Analytics Playbook*
+
 Reusable source-level examples with requirements and verification steps.
 
 ## Contents

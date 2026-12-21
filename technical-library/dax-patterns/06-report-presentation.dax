@@ -1,3 +1,4 @@
+// Jacob Bennett - Enterprise Analytics Playbook
 // Text and colors are presentation helpers, not numeric metrics or accounting definitions.
 DEFINE
     MEASURE Ledger[Actual Cost] = CALCULATE ( SUM ( Ledger[Amount] ), Account[Category] = "Cost", 'Scenario'[Scenario] = "Actual" )

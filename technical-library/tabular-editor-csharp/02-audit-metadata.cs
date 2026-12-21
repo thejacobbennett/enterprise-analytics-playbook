@@ -1,3 +1,4 @@
+// Jacob Bennett - Enterprise Analytics Playbook
 // Read-only; flags candidates rather than asserting naming implies key semantics.
 var log = new System.Text.StringBuilder();
 foreach (var m in Model.AllMeasures.Where(x => !x.IsHidden && !x.Table.IsHidden))

@@ -1,5 +1,7 @@
 # Reference Implementations
 
+*Jacob Bennett — Enterprise Analytics Playbook*
+
 Independent examples to demonstrate implementation.
 
 ## Contents

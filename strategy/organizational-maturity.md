@@ -1,5 +1,7 @@
 # Organizational Maturity & Business Value
 
+*Jacob Bennett — Enterprise Analytics Playbook*
+
 ## Analytics maturity
 
 Organizational maturity should be assessed across individual capabilities rather than assigning the entire organization a single maturity level.

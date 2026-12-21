@@ -1,3 +1,4 @@
+// Jacob Bennett - Enterprise Analytics Playbook
 // Install both UDF libraries in the synthetic lab first. Query-local measure definition.
 DEFINE
     MEASURE Ledger[Actual Revenue] = CALCULATE ( SUM ( Ledger[Amount] ), Account[Category] = "Revenue", 'Scenario'[Scenario] = "Actual" )

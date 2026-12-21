@@ -1,5 +1,7 @@
 # Performance engineering and tool selection
 
+*Jacob Bennett — Enterprise Analytics Playbook*
+
 Troubleshoot the bottleneck before optimizing. A slow report may be dominated by visual rendering, DAX, source query latency, relationship design, capacity pressure or data volume. Measure representative behavior independently and preserve correctness.
 
 ## Diagnostic procedure

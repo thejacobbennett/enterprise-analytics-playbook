@@ -1,5 +1,7 @@
 # Engineering Standards
 
+*Jacob Bennett — Enterprise Analytics Playbook*
+
 Developer-facing standards and operating procedures; distinguish mandatory controls from preferred practices and documented exceptions.
 
 ## Contents

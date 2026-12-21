@@ -1,5 +1,7 @@
 # Governed AI-assisted development workflow
 
+*Jacob Bennett — Enterprise Analytics Playbook*
+
 Use AI to accelerate discovery, explanation, implementation, test generation and documentation. Do not treat generated expressions or architecture recommendations as verified business definitions. Human developers remain accountable for correctness, security and deployment.
 
 ## Suggested workflow

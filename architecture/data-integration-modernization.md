@@ -1,5 +1,7 @@
 # Enterprise Data Integration & Modernization
 
+*Jacob Bennett — Enterprise Analytics Playbook*
+
 ## Enterprise integration philosophy
 
 Enterprise integration is not merely the movement of data into a shared location. It is the establishment of meaningful, traceable relationships between information originating from different business processes, source systems, operating companies, and organizational functions.

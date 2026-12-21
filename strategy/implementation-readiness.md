@@ -1,5 +1,7 @@
 # Enterprise Implementation Readiness
 
+*Jacob Bennett — Enterprise Analytics Playbook*
+
 ## From strategy to implementation
 
 A conceptual enterprise architecture may describe an attractive destination while obscuring the complexity of achieving it. Implementation readiness requires validating the actual systems, data, technical features, business requirements, and organizational capabilities involved.

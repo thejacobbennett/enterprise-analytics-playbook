@@ -1,3 +1,4 @@
+// Jacob Bennett - Enterprise Analytics Playbook
 (StartDate as date, EndDate as date) as table =>
 let
     Days = if EndDate < StartDate then error "End date precedes start date" else Duration.Days(EndDate - StartDate) + 1,

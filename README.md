@@ -1,12 +1,14 @@
-# Enterprise Analytics Strategy & Engineering
+# Enterprise Analytics Playbook
 
-**Jacob Bennett**
+*Enterprise strategy, architecture and analytics engineering*
+
+**Jacob Bennett** · [GitHub profile](https://github.com/thejacobbennett)
 
 A professional strategy, engineering standards and reusable technical resource library for trusted enterprise analytics, scalable semantic models, business autonomy and governed AI.
 
 My approach is grounded in experience across finance, business operations, analytics engineering, development, platform administration and technical leadership. I believe organizations should centralize capabilities that benefit from enterprise scale while distributing development where business proximity and demonstrated technical expertise create greater value.
 
-## Explore the portfolio
+## Explore the playbook
 
 | Area | What you will find |
 |---|---|
@@ -28,4 +30,4 @@ My approach is grounded in experience across finance, business operations, analy
 
 Start with the synthetic finance lab, then run read-only diagnostics and small query tests before using any mutation scripts. Some technologies are version-dependent. The repository includes source-level examples and expected results; it is not a claim that all snippets have been executed against Power BI/Fabric. See [validation and scope](VALIDATION.md).
 
-All examples use synthetic or generic business scenarios. This is an independent professional reference, not a description of any employer's systems, performance, or proprietary business rules. Technical examples require adaptation and approval before use in production. No license is supplied; decide on a license and rights clearance before public distribution.
+All examples use synthetic or generic business scenarios. This is an independent professional reference, not a description of any employer's systems, performance, or proprietary business rules. Technical examples require adaptation and approval before use in production. This is my independent professional reference. Product and tool references are included for technical context and do not imply affiliation or endorsement. No open-source license is granted at this time; third-party reference materials retain their own attribution and terms.

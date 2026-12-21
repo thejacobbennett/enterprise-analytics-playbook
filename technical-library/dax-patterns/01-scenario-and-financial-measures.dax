@@ -1,3 +1,4 @@
+// Jacob Bennett - Enterprise Analytics Playbook
 // Portfolio fixture: cost and revenue are recorded as positive magnitudes.
 // Ledger[Amount] is in one synthetic currency. Scenario/Account dimensions filter Ledger.
 DEFINE

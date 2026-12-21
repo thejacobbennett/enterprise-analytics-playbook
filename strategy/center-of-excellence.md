@@ -1,5 +1,7 @@
 # Central Analytics & Center of Excellence
 
+*Jacob Bennett — Enterprise Analytics Playbook*
+
 ## Operating philosophy
 
 A central analytics organization should establish enterprise technical excellence, develop strategic shared capabilities, and enable business-led analytics. Central ownership should be determined by the nature and reach of the solution, rather than an assumption that all analytical development belongs centrally.

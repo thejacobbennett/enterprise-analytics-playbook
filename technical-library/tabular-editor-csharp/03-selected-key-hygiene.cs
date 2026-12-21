@@ -1,3 +1,4 @@
+// Jacob Bennett - Enterprise Analytics Playbook
 // Select only confirmed technical key columns after verifying downstream dependencies.
 // Dry-run by default. No save, deletion or automatic naming heuristic.
 bool apply = false;

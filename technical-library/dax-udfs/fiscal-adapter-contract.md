@@ -1,5 +1,7 @@
 # Fiscal period and scenario adapter
 
+*Jacob Bennett — Enterprise Analytics Playbook*
+
 The model-bound `Portfolio.Fiscal` functions are separate from the calendar-date example. Use a fiscal period dimension with one row per period, unique ordered `PeriodIndex` (including adjustments), integer `FiscalYear` and `FiscalQuarter`, `IsAdjustment` Boolean, and approved opening/closing period mapping. A regular transaction fact should be related by its period identifier; an approved snapshot fact must retain distinct period versions and use the selected version only. Document exactly what the period index represents; do not calculate prior-year comparable periods by subtracting an assumed number of periods.
 
 A caller captures selection context before invoking the function, for example:

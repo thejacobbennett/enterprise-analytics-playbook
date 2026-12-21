@@ -1,5 +1,7 @@
 # Strategy
 
+*Jacob Bennett — Enterprise Analytics Playbook*
+
 Enterprise operating philosophy, organizational design and execution priorities.
 
 ## Contents

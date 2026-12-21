@@ -1,3 +1,4 @@
+// Jacob Bennett - Enterprise Analytics Playbook
 // Strict TSV format: Type<TAB>Table<TAB>Object<TAB>Description. No embedded tabs/newlines.
 // Review definitions with business owners. Validate every row and reject duplicates before editing.
 bool apply = false;

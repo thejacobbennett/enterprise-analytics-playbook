@@ -1,5 +1,7 @@
 # Frameworks
 
+*Jacob Bennett — Enterprise Analytics Playbook*
+
 Practical reference templates and implementation checklists.
 
 ## Contents

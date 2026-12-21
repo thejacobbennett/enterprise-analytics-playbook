@@ -1,5 +1,7 @@
 # Reusable library component contract
 
+*Jacob Bennett — Enterprise Analytics Playbook*
+
 For each proposed reusable asset, capture:
 
 - Name, category, version, owner, review date and support scope.

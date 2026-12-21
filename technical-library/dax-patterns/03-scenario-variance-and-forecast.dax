@@ -1,3 +1,4 @@
+// Jacob Bennett - Enterprise Analytics Playbook
 // Explicit magnitude-based variance denominator; missing actual is not zero.
 // Fixture uses one illustrative global last actual month; production close scope may vary.
 DEFINE

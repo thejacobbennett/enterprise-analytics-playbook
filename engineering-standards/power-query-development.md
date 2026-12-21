@@ -1,5 +1,7 @@
 # Power Query and source preparation
 
+*Jacob Bennett — Enterprise Analytics Playbook*
+
 Use transformation logic at the most appropriate reusable layer. Persist commonly used business transformations upstream when multiple consumers require exactly the same interpretation. Use Power Query for source-specific shaping and model preparation.
 
 ## Procedure

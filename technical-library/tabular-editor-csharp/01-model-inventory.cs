@@ -1,3 +1,4 @@
+// Jacob Bennett - Enterprise Analytics Playbook
 // Read-only; report local metadata, not DAX expressions or connection strings.
 var log = new System.Text.StringBuilder();
 log.AppendLine("Table | Columns | Measures | Hidden | Missing table description");

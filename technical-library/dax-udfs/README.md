@@ -1,5 +1,7 @@
 # DAX user-defined function library
 
+*Jacob Bennett — Enterprise Analytics Playbook*
+
 UDFs are model objects in supported Power BI versions. Microsoft's documentation identifies compatibility level 1702 or higher. Functions can be authored in DAX Query View and TMDL view and maintained in PBIP `functions.tmdl`. This library deliberately ships **TMDL view scripts**, not a replacement for any model definition file. See [official UDF documentation](https://learn.microsoft.com/en-us/dax/best-practices/dax-user-defined-functions) and [FUNCTION parameter types](https://learn.microsoft.com/en-us/dax/function-statement-dax).
 
 ## Architecture and portability
