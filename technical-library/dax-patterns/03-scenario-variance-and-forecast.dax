@@ -1,0 +1,14 @@
+// Explicit magnitude-based variance denominator; missing actual is not zero.
+// Fixture uses one illustrative global last actual month; production close scope may vary.
+DEFINE
+    MEASURE Ledger[Actual Revenue] = CALCULATE ( SUM ( Ledger[Amount] ), Account[Category] = "Revenue", 'Scenario'[Scenario] = "Actual" )
+    MEASURE Ledger[Budget Revenue] = CALCULATE ( SUM ( Ledger[Amount] ), Account[Category] = "Revenue", 'Scenario'[Scenario] = "Budget" )
+    MEASURE Ledger[Forecast Revenue] = CALCULATE ( SUM ( Ledger[Amount] ), Account[Category] = "Revenue", 'Scenario'[Scenario] = "Forecast" )
+    MEASURE Ledger[Revenue Variance] = IF ( NOT ISBLANK ( [Actual Revenue] ) && NOT ISBLANK ( [Budget Revenue] ), [Actual Revenue] - [Budget Revenue] )
+    MEASURE Ledger[Revenue Variance Pct] = DIVIDE ( [Revenue Variance], ABS ( [Budget Revenue] ) )
+    MEASURE Ledger[Revenue Outlook] =
+        VAR Cutoff = DATE ( 2025, 6, 30 ) // synthetic fixture only
+        RETURN SUMX ( VALUES ( 'Date'[MonthEnd] ), IF ( 'Date'[MonthEnd] <= Cutoff, [Actual Revenue], [Forecast Revenue] ) )
+EVALUATE
+SUMMARIZECOLUMNS ( 'Date'[Year], 'Date'[MonthNumber], "Actual", [Actual Revenue], "Budget", [Budget Revenue], "Variance", [Revenue Variance], "Variance Pct", [Revenue Variance Pct], "Outlook", [Revenue Outlook] )
+ORDER BY 'Date'[Year], 'Date'[MonthNumber]

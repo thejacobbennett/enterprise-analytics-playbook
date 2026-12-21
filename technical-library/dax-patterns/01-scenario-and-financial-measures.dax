@@ -1,0 +1,19 @@
+// Portfolio fixture: cost and revenue are recorded as positive magnitudes.
+// Ledger[Amount] is in one synthetic currency. Scenario/Account dimensions filter Ledger.
+DEFINE
+    MEASURE Ledger[Base Amount] = SUM ( Ledger[Amount] )
+    MEASURE Ledger[Actual Amount] = CALCULATE ( [Base Amount], 'Scenario'[Scenario] = "Actual" )
+    MEASURE Ledger[Budget Amount] = CALCULATE ( [Base Amount], 'Scenario'[Scenario] = "Budget" )
+    MEASURE Ledger[Actual Revenue] = CALCULATE ( [Actual Amount], Account[Category] = "Revenue" )
+    MEASURE Ledger[Actual Cost] = CALCULATE ( [Actual Amount], Account[Category] = "Cost" )
+    MEASURE Ledger[Actual Gross Profit] = [Actual Revenue] - [Actual Cost]
+    MEASURE Ledger[Budget Revenue] = CALCULATE ( [Budget Amount], Account[Category] = "Revenue" )
+    MEASURE Ledger[Budget Cost] = CALCULATE ( [Budget Amount], Account[Category] = "Cost" )
+    MEASURE Ledger[Budget Gross Profit] = [Budget Revenue] - [Budget Cost]
+EVALUATE
+SUMMARIZECOLUMNS (
+    'Date'[Year], 'Date'[MonthNumber],
+    "Actual Revenue", [Actual Revenue], "Actual Cost", [Actual Cost],
+    "Actual Gross Profit", [Actual Gross Profit], "Budget Gross Profit", [Budget Gross Profit]
+)
+ORDER BY 'Date'[Year], 'Date'[MonthNumber]

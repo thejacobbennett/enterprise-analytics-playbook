@@ -1,0 +1,20 @@
+createOrReplace
+	/// Regular-period window. Contract: FiscalPeriod has unique ordered PeriodIndex, FiscalYear, FiscalQuarter and IsAdjustment. Adjustment periods excluded intentionally.
+	function 'Portfolio.Fiscal.RegularWindow' =
+		( valueExpr : SCALAR NUMERIC EXPR, firstIndex : INT64, lastIndex : INT64 ) =>
+			IF ( ISBLANK ( firstIndex ) || ISBLANK ( lastIndex ) || firstIndex > lastIndex, BLANK (), CALCULATE ( valueExpr, REMOVEFILTERS ( FiscalPeriod ), FiscalPeriod[PeriodIndex] >= firstIndex, FiscalPeriod[PeriodIndex] <= lastIndex, FiscalPeriod[IsAdjustment] = FALSE () ) )
+
+	/// Fiscal year-to-date through explicit regular period index.
+	function 'Portfolio.Fiscal.YTD' =
+		( valueExpr : SCALAR NUMERIC EXPR, fiscalYearValue : INT64, anchorIndex : INT64 ) =>
+			IF ( ISBLANK ( fiscalYearValue ) || ISBLANK ( anchorIndex ), BLANK (), CALCULATE ( valueExpr, REMOVEFILTERS ( FiscalPeriod ), FiscalPeriod[FiscalYear] = fiscalYearValue, FiscalPeriod[PeriodIndex] <= anchorIndex, FiscalPeriod[IsAdjustment] = FALSE () ) )
+
+	/// Fiscal quarter-to-date through explicit regular period index.
+	function 'Portfolio.Fiscal.QTD' =
+		( valueExpr : SCALAR NUMERIC EXPR, fiscalYearValue : INT64, fiscalQuarterValue : INT64, anchorIndex : INT64 ) =>
+			IF ( ISBLANK ( fiscalYearValue ) || ISBLANK ( fiscalQuarterValue ) || ISBLANK ( anchorIndex ), BLANK (), CALCULATE ( valueExpr, REMOVEFILTERS ( FiscalPeriod ), FiscalPeriod[FiscalYear] = fiscalYearValue, FiscalPeriod[FiscalQuarter] = fiscalQuarterValue, FiscalPeriod[PeriodIndex] <= anchorIndex, FiscalPeriod[IsAdjustment] = FALSE () ) )
+
+	/// One explicitly selected approved snapshot period. Caller chooses the correct replacement/regular closing period; missing stays blank.
+	function 'Portfolio.Fiscal.AtPeriod' =
+		( balanceExpr : SCALAR NUMERIC EXPR, approvedIndex : INT64 ) =>
+			IF ( ISBLANK ( approvedIndex ), BLANK (), CALCULATE ( balanceExpr, REMOVEFILTERS ( FiscalPeriod ), FiscalPeriod[PeriodIndex] = approvedIndex ) )

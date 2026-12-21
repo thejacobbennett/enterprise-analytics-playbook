@@ -1,2 +1,31 @@
-# enterprise-analytics-portfolio
-Enterprise analytics strategy, semantic modeling standards, reusable DAX UDFs, Tabular Editor automation, and governed AI reference implementations.
+# Enterprise Analytics Strategy & Engineering
+
+**Jacob Bennett**
+
+A professional strategy, engineering standards and reusable technical resource library for trusted enterprise analytics, scalable semantic models, business autonomy and governed AI.
+
+My approach is grounded in experience across finance, business operations, analytics engineering, development, platform administration and technical leadership. I believe organizations should centralize capabilities that benefit from enterprise scale while distributing development where business proximity and demonstrated technical expertise create greater value.
+
+## Explore the portfolio
+
+| Area | What you will find |
+|---|---|
+| [Strategy and leadership](strategy/README.md) | Operating philosophy, enterprise data strategy, centers of excellence, self-service and execution readiness |
+| [Architecture](architecture/README.md) | Semantic architecture, cross-system integration, master data and analytical applications |
+| [Engineering standards](engineering-standards/README.md) | Development standards, model quality, DAX, reporting, governance, DevOps and operational procedures |
+| [Technical library](technical-library/README.md) | DAX patterns, UDFs, C# automation, Power Query, SQL, TMDL and validation examples |
+| [AI engineering](ai-engineering/README.md) | Governed AI, semantic context and responsible agentic development |
+| [Reference implementations](reference-implementations/README.md) | Synthetic finance model, documentation toolkit and proposed project demonstrations |
+| [Implementation frameworks](frameworks/README.md) | Reusable discovery, readiness, data-product and portfolio templates |
+
+## Start here
+
+- **Analytics leaders:** [Analytics philosophy](strategy/analytics-philosophy.md), [Center of excellence](strategy/center-of-excellence.md), [Managed self-service](strategy/managed-self-service.md).
+- **Technical architects:** [Semantic model architecture](architecture/semantic-model-architecture.md), [Semantic model development](engineering-standards/semantic-model-development.md), [Development operations](engineering-standards/product-development-devops.md).
+- **Developers:** [DAX library](technical-library/dax-patterns/README.md), [DAX UDFs](technical-library/dax-udfs/README.md), [Tabular Editor automation](technical-library/tabular-editor-csharp/README.md), [Synthetic finance lab](reference-implementations/finance-model/README.md).
+
+## How to use the technical assets
+
+Start with the synthetic finance lab, then run read-only diagnostics and small query tests before using any mutation scripts. Some technologies are version-dependent. The repository includes source-level examples and expected results; it is not a claim that all snippets have been executed against Power BI/Fabric. See [validation and scope](VALIDATION.md).
+
+All examples use synthetic or generic business scenarios. This is an independent professional reference, not a description of any employer's systems, performance, or proprietary business rules. Technical examples require adaptation and approval before use in production. No license is supplied; decide on a license and rights clearance before public distribution.

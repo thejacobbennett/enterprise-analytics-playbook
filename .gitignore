@@ -1,0 +1,10 @@
+# Local model caches and credentials
+.pbi/
+**/.pbi/
+*.pbix
+*.pbit
+.env
+.env.*
+*.local.json
+__pycache__/
+*.pyc

@@ -1,0 +1,3 @@
+Type	Table	Object	Description
+Measure	Ledger	Actual Revenue	Revenue for the Actual scenario, using positive source magnitudes.
+Column	Ledger	Amount	Synthetic monthly amount in the fixture reporting currency.

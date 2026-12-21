@@ -1,0 +1,11 @@
+// Install both UDF libraries in the synthetic lab first. Query-local measure definition.
+DEFINE
+    MEASURE Ledger[Actual Revenue] = CALCULATE ( SUM ( Ledger[Amount] ), Account[Category] = "Revenue", 'Scenario'[Scenario] = "Actual" )
+    MEASURE Ledger[UDF YTD] = Portfolio.Time.CalendarYTD ( [Actual Revenue], MAX ( 'Date'[Date] ) )
+    MEASURE Ledger[Reference YTD] = VAR Anchor = MAX ( 'Date'[Date] ) RETURN CALCULATE ( [Actual Revenue], REMOVEFILTERS ( 'Date' ), DATESBETWEEN ( 'Date'[Date], DATE ( YEAR ( Anchor ), 1, 1 ), Anchor ) )
+    MEASURE Ledger[UDF Rolling] = Portfolio.Time.RollingMonths ( [Actual Revenue], MAX ( 'Date'[Date] ), 12 )
+    MEASURE BalanceSnapshot[Cash Amount] = SUM ( BalanceSnapshot[Cash] )
+    MEASURE BalanceSnapshot[Boundary Cash] = Portfolio.Time.AtDate ( [Cash Amount], EOMONTH ( MAX ( 'Date'[Date] ), 0 ) )
+EVALUATE
+SUMMARIZECOLUMNS ( 'Date'[Year], 'Date'[MonthNumber], "Revenue", [Actual Revenue], "UDF YTD", [UDF YTD], "Reference YTD", [Reference YTD], "Rolling", [UDF Rolling], "Boundary Cash", [Boundary Cash] )
+ORDER BY 'Date'[Year], 'Date'[MonthNumber]

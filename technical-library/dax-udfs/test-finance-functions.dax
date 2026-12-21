@@ -1,0 +1,10 @@
+// Install finance-contract-functions.tmdl in the synthetic lab after compatibility review.
+DEFINE
+    MEASURE Ledger[Base Amount] = SUM ( Ledger[Amount] )
+    MEASURE Ledger[Actual Amount] = CALCULATE ( [Base Amount], 'Scenario'[Scenario] = "Actual" )
+    MEASURE Ledger[Budget Amount] = CALCULATE ( [Base Amount], 'Scenario'[Scenario] = "Budget" )
+    MEASURE Ledger[Actual GP] = Portfolio.Finance.GrossProfit ( [Actual Amount] )
+    MEASURE Ledger[Budget GP] = Portfolio.Finance.GrossProfit ( [Budget Amount] )
+EVALUATE
+SUMMARIZECOLUMNS ( 'Date'[Year], 'Date'[MonthNumber], "Actual GP", [Actual GP], "Budget GP", [Budget GP] )
+ORDER BY 'Date'[Year], 'Date'[MonthNumber]

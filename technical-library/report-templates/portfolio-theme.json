@@ -1,0 +1,14 @@
+{
+  "name": "Portfolio Analytics - Slate",
+  "dataColors": [
+    "#285C87",
+    "#147D64",
+    "#C07B37",
+    "#6D5A9A",
+    "#A23C45",
+    "#527281"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#1E293B",
+  "tableAccent": "#285C87"
+}

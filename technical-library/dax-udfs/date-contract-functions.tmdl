@@ -1,0 +1,25 @@
+createOrReplace
+	/// Date-bound: reevaluate numeric measure over explicit inclusive window.
+	function 'Portfolio.Time.Window' =
+		( valueExpr : SCALAR NUMERIC EXPR, fromDate : DATETIME, throughDate : DATETIME ) =>
+			IF ( ISBLANK ( fromDate ) || ISBLANK ( throughDate ) || fromDate > throughDate, BLANK (), CALCULATE ( valueExpr, REMOVEFILTERS ( 'Date' ), DATESBETWEEN ( 'Date'[Date], fromDate, throughDate ) ) )
+
+	/// Date-bound: exact snapshot boundary; no carry-forward.
+	function 'Portfolio.Time.AtDate' =
+		( valueExpr : SCALAR NUMERIC EXPR, boundary : DATETIME ) =>
+			IF ( ISBLANK ( boundary ), BLANK (), CALCULATE ( valueExpr, REMOVEFILTERS ( 'Date' ), 'Date'[Date] = boundary ) )
+
+	/// Date-bound: calendar YTD; not arbitrary fiscal YTD.
+	function 'Portfolio.Time.CalendarYTD' =
+		( valueExpr : SCALAR NUMERIC EXPR, anchor : DATETIME ) =>
+			IF ( ISBLANK ( anchor ), BLANK (), Portfolio.Time.Window ( valueExpr, DATE ( YEAR ( anchor ), 1, 1 ), anchor ) )
+
+	/// Date-bound: complete calendar months through anchor month; use approved closed-month anchor.
+	function 'Portfolio.Time.RollingMonths' =
+		( valueExpr : SCALAR NUMERIC EXPR, anchor : DATETIME, months : INT64 ) =>
+			IF ( ISBLANK ( anchor ) || months < 1, BLANK (), Portfolio.Time.Window ( valueExpr, EOMONTH ( anchor, -months ) + 1, EOMONTH ( anchor, 0 ) ) )
+
+	/// Date-bound: calendar date shift, not fiscal-week alignment; define leap-day policy.
+	function 'Portfolio.Time.PriorYearWindow' =
+		( valueExpr : SCALAR NUMERIC EXPR, fromDate : DATETIME, throughDate : DATETIME ) =>
+			IF ( ISBLANK ( fromDate ) || ISBLANK ( throughDate ) || fromDate > throughDate, BLANK (), Portfolio.Time.Window ( valueExpr, EDATE ( fromDate, -12 ), EDATE ( throughDate, -12 ) ) )

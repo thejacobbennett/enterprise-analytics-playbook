@@ -1,0 +1,45 @@
+DEFINE
+    /// Magnitude-based percentage variance; blank if either value or valid denominator missing.
+    FUNCTION Portfolio.Math.VariancePct = ( a : NUMERIC, b : NUMERIC ) =>
+        IF ( ISBLANK ( a ) || ISBLANK ( b ), BLANK (), DIVIDE ( a - b, ABS ( b ) ) )
+    /// Blank-aware arithmetic difference.
+    FUNCTION Portfolio.Math.VarianceAmount = ( a : NUMERIC, b : NUMERIC ) =>
+        IF ( ISBLANK ( a ) || ISBLANK ( b ), BLANK (), a - b )
+    /// Margin percentage assuming cost is a positive magnitude.
+    FUNCTION Portfolio.Math.MarginPct = ( revenue : NUMERIC, cost : NUMERIC ) =>
+        IF ( ISBLANK ( revenue ) || ISBLANK ( cost ), BLANK (), DIVIDE ( revenue - cost, revenue ) )
+    /// Amount per compatible unit.
+    FUNCTION Portfolio.Math.PerUnit = ( amount : NUMERIC, units : NUMERIC ) =>
+        IF ( ISBLANK ( amount ) || ISBLANK ( units ), BLANK (), DIVIDE ( amount, units ) )
+    /// Calculate a ratio using additive components; not an average of ratios.
+    FUNCTION Portfolio.Math.RatioFromTotals = ( numerator : NUMERIC, denominator : NUMERIC ) =>
+        IF ( ISBLANK ( numerator ) || ISBLANK ( denominator ), BLANK (), DIVIDE ( numerator, denominator ) )
+    /// Explicit favorable direction; tolerance is expressed in the same unit as delta.
+    FUNCTION Portfolio.Display.VarianceStatus = ( delta : NUMERIC, higherIsBetter : BOOLEAN, tolerance : NUMERIC = 0 ) =>
+        SWITCH ( TRUE (), ISBLANK ( delta ), "No comparison", ABS ( delta ) <= ABS ( tolerance ), "On target", ( delta > 0 && higherIsBetter ) || ( delta < 0 && NOT higherIsBetter ), "Favorable", "Unfavorable" )
+    /// Illustrative colors; pair with accessible text labels.
+    FUNCTION Portfolio.Display.VarianceColor = ( delta : NUMERIC, higherIsBetter : BOOLEAN, tolerance : NUMERIC = 0 ) =>
+        SWITCH ( Portfolio.Display.VarianceStatus ( delta, higherIsBetter, tolerance ), "Favorable", "#147D64", "Unfavorable", "#A23C45", "#767676" )
+    /// Text-only KPI label; do not use in arithmetic.
+    FUNCTION Portfolio.Display.VarianceLabel = ( a : NUMERIC, b : NUMERIC, higherIsBetter : BOOLEAN ) =>
+        VAR delta = Portfolio.Math.VarianceAmount ( a, b )
+        VAR pct = Portfolio.Math.VariancePct ( a, b )
+        RETURN IF ( ISBLANK ( delta ), "No comparison", FORMAT ( delta, "+#,0.00;-#,0.00;0.00", "en-US" ) & IF ( NOT ISBLANK ( pct ), " | " & FORMAT ( pct, "+0.0%;-0.0%;0%", "en-US" ) ) & " | " & Portfolio.Display.VarianceStatus ( delta, higherIsBetter ) )
+    /// Display only; never replace raw financial values or checks.
+    FUNCTION Portfolio.Display.SuppressRoundedZero = ( amount : NUMERIC, precision : INT64 ) =>
+        IF ( ISBLANK ( amount ), BLANK (), IF ( ROUND ( amount, precision ) = 0, BLANK (), amount ) )
+    /// One minus absolute relative error; may be negative; not universal weighted accuracy.
+    FUNCTION Portfolio.Math.ForecastAccuracy = ( actualValue : NUMERIC, forecastValue : NUMERIC ) =>
+        IF ( ISBLANK ( actualValue ) || ISBLANK ( forecastValue ) || actualValue = 0, BLANK (), 1 - DIVIDE ( ABS ( actualValue - forecastValue ), ABS ( actualValue ) ) )
+EVALUATE
+UNION (
+    ROW ( "Test", "Positive comparator", "Actual", Portfolio.Math.VariancePct ( 120, 100 ), "Expected", 0.2 ),
+    ROW ( "Test", "Negative comparator", "Actual", Portfolio.Math.VariancePct ( -80, -100 ), "Expected", 0.2 ),
+    ROW ( "Test", "Zero comparator", "Actual", Portfolio.Math.VariancePct ( 120, 0 ), "Expected", BLANK () ),
+    ROW ( "Test", "Missing actual", "Actual", Portfolio.Math.VariancePct ( BLANK (), 100 ), "Expected", BLANK () ),
+    ROW ( "Test", "Margin", "Actual", Portfolio.Math.MarginPct ( 100, 60 ), "Expected", 0.4 ),
+    ROW ( "Test", "Per unit", "Actual", Portfolio.Math.PerUnit ( 100, 4 ), "Expected", 25 ),
+    ROW ( "Test", "Forecast accuracy", "Actual", Portfolio.Math.ForecastAccuracy ( 100, 90 ), "Expected", 0.9 )
+)
+EVALUATE
+ROW ( "Cost favorable", Portfolio.Display.VarianceStatus ( -20, FALSE () ), "Revenue unfavorable", Portfolio.Display.VarianceStatus ( -20, TRUE () ), "Neutral within tolerance", Portfolio.Display.VarianceStatus ( 0.02, TRUE (), 0.05 ), "Missing", Portfolio.Display.VarianceStatus ( BLANK (), TRUE () ), "Blank suppression", Portfolio.Display.SuppressRoundedZero ( 0.001, 2 ) )

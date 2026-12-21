@@ -1,0 +1,10 @@
+// Quantity is stored only on Revenue rows in this fixture. Do not double count cost rows.
+DEFINE
+    MEASURE Ledger[Actual Revenue] = CALCULATE ( SUM ( Ledger[Amount] ), Account[Category] = "Revenue", 'Scenario'[Scenario] = "Actual" )
+    MEASURE Ledger[Actual Cost] = CALCULATE ( SUM ( Ledger[Amount] ), Account[Category] = "Cost", 'Scenario'[Scenario] = "Actual" )
+    MEASURE Ledger[Actual Units] = CALCULATE ( SUM ( Ledger[Quantity] ), Account[Category] = "Revenue", 'Scenario'[Scenario] = "Actual" )
+    MEASURE Ledger[Gross Margin Pct] = DIVIDE ( [Actual Revenue] - [Actual Cost], [Actual Revenue] )
+    MEASURE Ledger[Revenue Per Unit] = DIVIDE ( [Actual Revenue], [Actual Units] )
+    MEASURE Ledger[Cost Per Unit] = DIVIDE ( [Actual Cost], [Actual Units] )
+EVALUATE
+SUMMARIZECOLUMNS ( 'Date'[Year], Entity[Entity], "Margin Pct", [Gross Margin Pct], "Revenue/Unit", [Revenue Per Unit], "Cost/Unit", [Cost Per Unit] )

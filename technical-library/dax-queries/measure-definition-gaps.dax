@@ -1,0 +1,6 @@
+EVALUATE
+SELECTCOLUMNS (
+    FILTER ( INFO.VIEW.MEASURES(), NOT [IsHidden] && ( ISBLANK ( [Description] ) || [Description] = "" ) ),
+    "Measure", [Name], "Table", [Table]
+)
+ORDER BY [Table], [Measure]

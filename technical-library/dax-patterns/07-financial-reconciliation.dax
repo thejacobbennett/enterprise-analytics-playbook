@@ -1,0 +1,10 @@
+// Synthetic cash movements are modeled as a separate field on monthly balance rows for the lab.
+// Real implementations need transaction-based classifications, noncash/FX reconciliation and functional approval.
+DEFINE
+    MEASURE Ledger[Unmapped Amount] = CALCULATE ( SUM ( Ledger[Amount] ), Account[Category] = BLANK () )
+    MEASURE BalanceSnapshot[Closing] = VAR Boundary = EOMONTH ( MAX ( 'Date'[Date] ), 0 ) RETURN CALCULATE ( SUM ( BalanceSnapshot[Cash] ), REMOVEFILTERS ( 'Date' ), 'Date'[Date] = Boundary )
+    MEASURE BalanceSnapshot[Opening] = VAR Boundary = EOMONTH ( MIN ( 'Date'[Date] ), -1 ) RETURN CALCULATE ( SUM ( BalanceSnapshot[Cash] ), REMOVEFILTERS ( 'Date' ), 'Date'[Date] = Boundary )
+    MEASURE BalanceSnapshot[Cash Movement] = SUM ( BalanceSnapshot[CashMovement] )
+    MEASURE BalanceSnapshot[Cash Reconciliation Gap] = IF ( NOT ISBLANK ( [Opening] ) && NOT ISBLANK ( [Closing] ) && NOT ISBLANK ( [Cash Movement] ), [Closing] - [Opening] - [Cash Movement] )
+EVALUATE
+SUMMARIZECOLUMNS ( 'Date'[Year], 'Date'[MonthNumber], "Unmapped Amount", [Unmapped Amount], "Cash Gap", [Cash Reconciliation Gap] )

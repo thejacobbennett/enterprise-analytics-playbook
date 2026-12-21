@@ -1,0 +1,7 @@
+// Share and rank across selected accessible entities only; dense rank, blanks excluded.
+DEFINE
+    MEASURE Ledger[Actual Revenue] = CALCULATE ( SUM ( Ledger[Amount] ), Account[Category] = "Revenue", 'Scenario'[Scenario] = "Actual" )
+    MEASURE Ledger[Revenue Share] = DIVIDE ( [Actual Revenue], CALCULATE ( [Actual Revenue], ALLSELECTED ( Entity[Entity] ) ) )
+    MEASURE Ledger[Entity Rank] = IF ( NOT ISBLANK ( [Actual Revenue] ), RANKX ( FILTER ( ALLSELECTED ( Entity[Entity] ), NOT ISBLANK ( [Actual Revenue] ) ), [Actual Revenue], , DESC, DENSE ) )
+EVALUATE
+SUMMARIZECOLUMNS ( 'Date'[Year], Entity[Entity], "Revenue", [Actual Revenue], "Share", [Revenue Share], "Rank", [Entity Rank] )

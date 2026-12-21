@@ -1,0 +1,14 @@
+// Snapshot table contains one row per Entity/Date. Only exact approved boundaries are used.
+// Opening = prior month-end relative to first selected date; closing = last selected month-end.
+// Multi-select must be contiguous for a window interpretation; do not carry forward silently.
+DEFINE
+    MEASURE BalanceSnapshot[Cash Closing] =
+        VAR Boundary = EOMONTH ( MAX ( 'Date'[Date] ), 0 )
+        RETURN CALCULATE ( SUM ( BalanceSnapshot[Cash] ), REMOVEFILTERS ( 'Date' ), 'Date'[Date] = Boundary )
+    MEASURE BalanceSnapshot[Cash Opening] =
+        VAR Boundary = EOMONTH ( MIN ( 'Date'[Date] ), -1 )
+        RETURN CALCULATE ( SUM ( BalanceSnapshot[Cash] ), REMOVEFILTERS ( 'Date' ), 'Date'[Date] = Boundary )
+    MEASURE BalanceSnapshot[Cash Change] = IF ( NOT ISBLANK ( [Cash Closing] ) && NOT ISBLANK ( [Cash Opening] ), [Cash Closing] - [Cash Opening] )
+EVALUATE
+SUMMARIZECOLUMNS ( 'Date'[Year], 'Date'[MonthNumber], "Opening", [Cash Opening], "Closing", [Cash Closing], "Change", [Cash Change] )
+ORDER BY 'Date'[Year], 'Date'[MonthNumber]

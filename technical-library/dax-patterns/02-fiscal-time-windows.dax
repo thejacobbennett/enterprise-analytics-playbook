@@ -1,0 +1,22 @@
+// Daily Date table, contiguous, marked as date table; ledger posts at month end.
+// Anchor = last date in current selection. Use single year/month grouping in this query.
+// This reference calendar begins January; adapt start/period index for fiscal calendars.
+DEFINE
+    MEASURE Ledger[Actual Revenue] = CALCULATE ( SUM ( Ledger[Amount] ), Account[Category] = "Revenue", 'Scenario'[Scenario] = "Actual" )
+    MEASURE Ledger[Revenue YTD] =
+        VAR Anchor = MAX ( 'Date'[Date] )
+        RETURN IF ( NOT ISBLANK ( Anchor ), CALCULATE ( [Actual Revenue], REMOVEFILTERS ( 'Date' ), DATESBETWEEN ( 'Date'[Date], DATE ( YEAR ( Anchor ), 1, 1 ), Anchor ) ) )
+    MEASURE Ledger[Revenue QTD] =
+        VAR Anchor = MAX ( 'Date'[Date] )
+        VAR QuarterStart = DATE ( YEAR ( Anchor ), 3 * INT ( ( MONTH ( Anchor ) - 1 ) / 3 ) + 1, 1 )
+        RETURN IF ( NOT ISBLANK ( Anchor ), CALCULATE ( [Actual Revenue], REMOVEFILTERS ( 'Date' ), DATESBETWEEN ( 'Date'[Date], QuarterStart, Anchor ) ) )
+    MEASURE Ledger[Revenue Rolling 12] =
+        VAR Anchor = EOMONTH ( MAX ( 'Date'[Date] ), 0 )
+        RETURN CALCULATE ( [Actual Revenue], REMOVEFILTERS ( 'Date' ), DATESBETWEEN ( 'Date'[Date], EOMONTH ( Anchor, -12 ) + 1, Anchor ) )
+    MEASURE Ledger[Revenue Prior Year Month] =
+        VAR Anchor = MAX ( 'Date'[Date] )
+        VAR PriorMonthEnd = EOMONTH ( Anchor, -12 )
+        RETURN CALCULATE ( [Actual Revenue], REMOVEFILTERS ( 'Date' ), DATESBETWEEN ( 'Date'[Date], EOMONTH ( PriorMonthEnd, -1 ) + 1, PriorMonthEnd ) )
+EVALUATE
+SUMMARIZECOLUMNS ( 'Date'[Year], 'Date'[MonthNumber], "Revenue", [Actual Revenue], "YTD", [Revenue YTD], "QTD", [Revenue QTD], "Rolling 12", [Revenue Rolling 12], "Prior Year Month", [Revenue Prior Year Month] )
+ORDER BY 'Date'[Year], 'Date'[MonthNumber]

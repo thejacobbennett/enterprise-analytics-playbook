@@ -1,0 +1,17 @@
+createOrReplace
+	/// Full account-category total for a supplied scenario measure. Intentionally removes account context, not entity/date/security context. Account[Category] is the approved adapter.
+	function 'Portfolio.Finance.CategoryTotal' =
+		( scenarioExpr : SCALAR NUMERIC EXPR, categoryName : STRING ) =>
+			CALCULATE ( scenarioExpr, REMOVEFILTERS ( Account ), Account[Category] = categoryName )
+
+	/// Category intersection for detail rows. Retains existing account selections rather than returning a full-category total.
+	function 'Portfolio.Finance.CategoryWithinSelection' =
+		( scenarioExpr : SCALAR NUMERIC EXPR, categoryName : STRING ) =>
+			CALCULATE ( scenarioExpr, KEEPFILTERS ( Account[Category] = categoryName ) )
+
+	/// Synthetic revenue minus positive cost magnitude; both category totals must be available.
+	function 'Portfolio.Finance.GrossProfit' =
+		( scenarioExpr : SCALAR NUMERIC EXPR ) =>
+			VAR revenue = Portfolio.Finance.CategoryTotal ( scenarioExpr, "Revenue" )
+			VAR cost = Portfolio.Finance.CategoryTotal ( scenarioExpr, "Cost" )
+			RETURN IF ( ISBLANK ( revenue ) || ISBLANK ( cost ), BLANK (), revenue - cost )

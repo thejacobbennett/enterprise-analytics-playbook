@@ -1,0 +1,13 @@
+// Text and colors are presentation helpers, not numeric metrics or accounting definitions.
+DEFINE
+    MEASURE Ledger[Actual Cost] = CALCULATE ( SUM ( Ledger[Amount] ), Account[Category] = "Cost", 'Scenario'[Scenario] = "Actual" )
+    MEASURE Ledger[Budget Cost] = CALCULATE ( SUM ( Ledger[Amount] ), Account[Category] = "Cost", 'Scenario'[Scenario] = "Budget" )
+    MEASURE Ledger[Cost Variance] = IF ( NOT ISBLANK ( [Actual Cost] ) && NOT ISBLANK ( [Budget Cost] ), [Actual Cost] - [Budget Cost] )
+    MEASURE Ledger[Cost Variance Status] = SWITCH ( TRUE (), ISBLANK ( [Cost Variance] ), "No comparison", [Cost Variance] < 0, "Favorable", [Cost Variance] > 0, "Unfavorable", "On target" )
+    MEASURE Ledger[Cost Variance Color] = SWITCH ( [Cost Variance Status], "Favorable", "#147D64", "Unfavorable", "#A23C45", "#767676" )
+    MEASURE Ledger[Cost Variance Label] = IF ( ISBLANK ( [Cost Variance] ), "No comparison", FORMAT ( [Cost Variance], "+#,0;-#,0;0", "en-US" ) & " | " & [Cost Variance Status] )
+    MEASURE Ledger[Selected Entity Label] =
+        VAR CountSelected = COUNTROWS ( VALUES ( Entity[Entity] ) )
+        RETURN IF ( NOT ISFILTERED ( Entity[Entity] ), "All accessible entities", IF ( CountSelected > 4, FORMAT ( CountSelected, "0" ) & " entities", CONCATENATEX ( VALUES ( Entity[Entity] ), Entity[Entity], ", ", Entity[Entity], ASC ) ) )
+EVALUATE
+SUMMARIZECOLUMNS ( 'Date'[Year], 'Date'[MonthNumber], "Variance", [Cost Variance], "Label", [Cost Variance Label], "Color", [Cost Variance Color], "Filter context", [Selected Entity Label] )
