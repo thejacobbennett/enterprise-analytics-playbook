@@ -2,7 +2,7 @@
 
 *Jacob Bennett · [Bulldog Analytics](https://bulldog-analytics.com/) · Enterprise Analytics Playbook*
 
-The illustrative finance architecture separates raw accounting facts, financial classification and business measures from period, scenario, comparison and display layers. The examples in this portfolio are synthetic and intentionally omit organizational account mappings, transaction identifiers and source rules.
+The illustrative finance architecture distinguishes raw accounting facts, financial classification, reusable business measures, time and scenario logic, comparisons, and display responsibilities. These are not a mandatory calculation sequence. The examples in this portfolio are synthetic and intentionally omit organizational account mappings, transaction identifiers and source rules.
 
 ## Conceptual model
 
@@ -17,17 +17,6 @@ The illustrative finance architecture separates raw accounting facts, financial 
 | Balance snapshot | One account/entity/currency snapshot per authorized closing boundary; snapshot and transaction facts kept distinct |
 
 ## Measure architecture
-
-```mermaid
-flowchart TD
-    L["Ledger facts at defined grain"] --> B["Base scenario measures"]
-    B --> M["Governed account classifications"]
-    M --> T["Period or scenario transformation"]
-    T --> C["Numeric comparisons and ratios"]
-    S["Balance snapshots at closing boundary"] --> Q["Opening and closing balance logic"]
-    Q --> C
-    C --> P["Statement presentation and formatting"]
-```
 
 Transaction flows and semi-additive snapshots remain separate until a calculation explicitly combines compatible outcomes. Presentation does not alter the numeric results.
 

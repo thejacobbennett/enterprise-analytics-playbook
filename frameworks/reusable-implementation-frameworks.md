@@ -53,18 +53,7 @@ The [enterprise governance framework](../strategy/data-governance.md#reusable-go
 
 ## Analytical asset lifecycle
 
-```mermaid
-flowchart LR
-    A[Discover] --> B[Develop]
-    B --> C[Validate]
-    C --> D[Deploy]
-    D --> E[Maintain]
-    E --> F[Enhance]
-    F --> C
-    E --> G[Retire]
-```
-
-Maintain an inventory of significant analytical assets with their owners, purpose, source and downstream dependencies, security classification, criticality, refresh expectations, certification status, usage, support, lifecycle status, and known limitations.
+Maintain assets from discovery and delivery through ongoing support, controlled enhancement and retirement; revalidate material changes. Keep an inventory of significant analytical assets with their owners, purpose, source and downstream dependencies, security classification, criticality, refresh expectations, certification status, usage, support, lifecycle status, and known limitations.
 
 ---
 

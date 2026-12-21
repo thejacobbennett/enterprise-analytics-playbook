@@ -20,15 +20,7 @@ Organizational maturity should be assessed across individual capabilities rather
 
 ## Directional maturity model
 
-```mermaid
-flowchart TD
-    A["Fragmented / repeated local work"] --> B["Centralized / emerging standards"]
-    B --> C["Foundational / shared models and products"]
-    C --> D["Enabled / qualified business autonomy"]
-    D --> E["Integrated / analytics, applications and AI"]
-```
-
-This depicts a possible progression for a capability, not a score or fixed sequence for an entire organization.
+These stages describe a possible progression for an individual capability, not a score or fixed sequence for an entire organization.
 
 | Stage | Characteristics |
 |---|---|

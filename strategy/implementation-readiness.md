@@ -24,20 +24,9 @@ Technical discovery should establish these requirements before committing to imp
 
 ## Reference implementation strategy
 
-```mermaid
-flowchart TD
-    A["Business opportunity and technical discovery"] --> B["Paired reference implementation"]
-    B --> C["Reconcile, test security and benchmark"]
-    C --> D{"Readiness gates satisfied?"}
-    D -->|No| E["Resolve gaps and revalidate"]
-    E --> C
-    D -->|Yes| F["Document, train and transfer ownership"]
-    F --> G["Repeat and adapt with internal teams"]
-```
-
 Rather than implementing every capability simultaneously, organizations should develop repeatable reference patterns. A reference implementation should demonstrate representative data ingestion, integration and transformation, dimensional structures, semantic modeling, security, analytical consumption, controlled deployment, monitoring, recovery, troubleshooting, and documentation.
 
-The objective is to establish a validated pattern that internal teams can independently repeat and adapt.
+Reconcile results, test security and benchmark a representative workload before accepting the pattern. Resolve validation gaps before transferring ownership. The objective is to establish a validated pattern that internal teams can independently repeat and adapt.
 
 ## Semantic model and platform migration
 

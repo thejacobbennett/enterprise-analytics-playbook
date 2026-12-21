@@ -58,12 +58,7 @@
       "path": "strategy/analytics-philosophy.md",
       "title": "Enterprise Analytics Philosophy",
       "group": "strategy",
-      "diagrams": [
-        {
-          "source": "flowchart TD\n    A[\"Trusted data\"] --> B[\"Reusable analytical foundations\"]\n    B --> C[\"Technical excellence\"]\n    C --> D[\"Business enablement\"]\n    D --> E[\"Enterprise intelligence\"]\n    E --> F[\"Decisions and business value\"]\n    F -->|Learning and investment| A",
-          "file": "site/diagrams/strategy-analytics-philosophy-1.svg"
-        }
-      ]
+      "diagrams": []
     },
     {
       "path": "strategy/center-of-excellence.md",
@@ -110,12 +105,7 @@
       "path": "strategy/implementation-readiness.md",
       "title": "Enterprise Implementation Readiness",
       "group": "strategy",
-      "diagrams": [
-        {
-          "source": "flowchart TD\n    A[\"Business opportunity and technical discovery\"] --> B[\"Paired reference implementation\"]\n    B --> C[\"Reconcile, test security and benchmark\"]\n    C --> D{\"Readiness gates satisfied?\"}\n    D -->|No| E[\"Resolve gaps and revalidate\"]\n    E --> C\n    D -->|Yes| F[\"Document, train and transfer ownership\"]\n    F --> G[\"Repeat and adapt with internal teams\"]",
-          "file": "site/diagrams/strategy-implementation-readiness-1.svg"
-        }
-      ]
+      "diagrams": []
     },
     {
       "path": "strategy/managed-self-service.md",
@@ -132,12 +122,7 @@
       "path": "strategy/organizational-maturity.md",
       "title": "Organizational Maturity & Business Value",
       "group": "strategy",
-      "diagrams": [
-        {
-          "source": "flowchart TD\n    A[\"Fragmented / repeated local work\"] --> B[\"Centralized / emerging standards\"]\n    B --> C[\"Foundational / shared models and products\"]\n    C --> D[\"Enabled / qualified business autonomy\"]\n    D --> E[\"Integrated / analytics, applications and AI\"]",
-          "file": "site/diagrams/strategy-organizational-maturity-1.svg"
-        }
-      ]
+      "diagrams": []
     },
     {
       "path": "architecture/README.md",
@@ -171,12 +156,7 @@
       "path": "architecture/financial-semantic-architecture.md",
       "title": "Enterprise finance semantic architecture",
       "group": "architecture",
-      "diagrams": [
-        {
-          "source": "flowchart TD\n    L[\"Ledger facts at defined grain\"] --> B[\"Base scenario measures\"]\n    B --> M[\"Governed account classifications\"]\n    M --> T[\"Period or scenario transformation\"]\n    T --> C[\"Numeric comparisons and ratios\"]\n    S[\"Balance snapshots at closing boundary\"] --> Q[\"Opening and closing balance logic\"]\n    Q --> C\n    C --> P[\"Statement presentation and formatting\"]",
-          "file": "site/diagrams/architecture-financial-semantic-architecture-1.svg"
-        }
-      ]
+      "diagrams": []
     },
     {
       "path": "architecture/semantic-model-architecture.md",
@@ -194,16 +174,7 @@
       "path": "engineering-standards/dax-development.md",
       "title": "DAX engineering and reusable calculation standards",
       "group": "engineering-standards",
-      "diagrams": [
-        {
-          "source": "flowchart TD\n    A[\"Fact amount or quantity\"] --> B[\"Base measures\"]\n    B --> C[\"Approved business definitions\"]\n    C --> D[\"Time or scenario context\"]\n    D --> E[\"Variances, ratios and rates\"]\n    E --> F[\"Text, color and format helpers\"]",
-          "file": "site/diagrams/engineering-standards-dax-development-1.svg"
-        },
-        {
-          "source": "flowchart TD\n    A[\"Need reusable business logic?\"] --> B{\"Shared approved measure?\"}\n    B -->|Yes| S[\"Shared semantic model\"]\n    B -->|No| C{\"Need a callable function with parameters?\"}\n    C -->|Yes| D[\"DAX UDF with explicit contract\"]\n    C -->|No| E{\"Apply common transformation across measures?\"}\n    E -->|Yes| F[\"Calculation group with precedence and exclusions\"]\n    E -->|No| G[\"Curated explicit measures / script to scaffold if useful\"]",
-          "file": "site/diagrams/engineering-standards-dax-development-2.svg"
-        }
-      ]
+      "diagrams": []
     },
     {
       "path": "engineering-standards/governance-administration.md",
@@ -227,12 +198,7 @@
       "path": "engineering-standards/product-development-devops.md",
       "title": "Analytics Product Development & DevOps",
       "group": "engineering-standards",
-      "diagrams": [
-        {
-          "source": "flowchart TD\n    A[\"Engage and discover\"] --> B[\"Design and build\"]\n    B --> C[\"Reconcile and validate\"]\n    C -->|Changes needed| B\n    C -->|Accepted| D[\"Release and enable users\"]\n    D --> E[\"Monitor and support\"]\n    E -->|Enhance| A\n    E -->|Retire when justified| F[\"Controlled retirement\"]",
-          "file": "site/diagrams/engineering-standards-product-development-devops-1.svg"
-        }
-      ]
+      "diagrams": []
     },
     {
       "path": "engineering-standards/report-development.md",
@@ -244,12 +210,7 @@
       "path": "engineering-standards/semantic-model-development.md",
       "title": "Semantic model development standard",
       "group": "engineering-standards",
-      "diagrams": [
-        {
-          "source": "flowchart TD\n    A[\"Decisions, users and security boundaries\"] --> B[\"Define fact grain and dimensions\"]\n    B --> C[\"Confirm keys, relationships and filtering\"]\n    C --> D[\"Choose storage and connectivity\"]\n    D --> E[\"Build reusable measures and metadata\"]\n    E --> F[\"Reconcile totals and test exceptional context\"]\n    F --> G[\"Security and performance review\"]\n    G --> H{\"Ready for consumers?\"}\n    H -->|Revise| B\n    H -->|Yes| I[\"Publish and steward model\"]",
-          "file": "site/diagrams/engineering-standards-semantic-model-development-1.svg"
-        }
-      ]
+      "diagrams": []
     },
     {
       "path": "engineering-standards/source-control-and-release.md",
@@ -290,12 +251,7 @@
       "path": "technical-library/dax-udfs/README.md",
       "title": "DAX user-defined function library",
       "group": "technical-library",
-      "diagrams": [
-        {
-          "source": "flowchart TD\n    A[\"Portable Math functions\"] --> B[\"Portable Display helpers\"]\n    C[\"Date table contract\"] --> D[\"Date-bound Time functions\"]\n    E[\"Account category and scenario contracts\"] --> F[\"Model-bound Finance functions\"]\n    G[\"Ordered fiscal period contract\"] --> H[\"Separate Fiscal adapter\"]\n    A -.-> T[\"Test on isolated compatible model\"]\n    B -.-> T\n    D -.-> T\n    F -.-> T\n    H -.-> T\n    T --> R[\"Review and version approved components\"]",
-          "file": "site/diagrams/technical-library-dax-udfs-README-1.svg"
-        }
-      ]
+      "diagrams": []
     },
     {
       "path": "technical-library/power-query-m/README.md",
@@ -401,12 +357,7 @@
       "path": "ai-engineering/governed-engineering-workflow.md",
       "title": "Governed AI-assisted development workflow",
       "group": "ai-engineering",
-      "diagrams": [
-        {
-          "source": "flowchart TD\n    A[\"Approved minimized context\"] --> B[\"Agent proposes plan and assumptions\"]\n    B --> C{\"Human approves scope?\"}\n    C -->|Clarify| B\n    C -->|Yes| D[\"Generate scoped patch and tests\"]\n    D --> E[\"Human diff review and engine validation\"]\n    E --> F{\"Business and security checks passed?\"}\n    F -->|No| D\n    F -->|Yes| G[\"Authorize release through normal controls\"]\n    G --> H[\"Monitor and record limitations\"]",
-          "file": "site/diagrams/ai-engineering-governed-engineering-workflow-1.svg"
-        }
-      ]
+      "diagrams": []
     },
     {
       "path": "reference-implementations/README.md",
@@ -460,12 +411,7 @@
       "path": "frameworks/reusable-implementation-frameworks.md",
       "title": "Reusable Implementation Frameworks",
       "group": "frameworks",
-      "diagrams": [
-        {
-          "source": "flowchart LR\n    A[Discover] --> B[Develop]\n    B --> C[Validate]\n    C --> D[Deploy]\n    D --> E[Maintain]\n    E --> F[Enhance]\n    F --> C\n    E --> G[Retire]",
-          "file": "site/diagrams/frameworks-reusable-implementation-frameworks-1.svg"
-        }
-      ]
+      "diagrams": []
     },
     {
       "path": "frameworks/technical-onboarding.md",

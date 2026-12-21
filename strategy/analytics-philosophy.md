@@ -26,16 +26,6 @@ Improve an organization's sustainable ability to make informed decisions by esta
 
 **Trusted data → Reusable analytical foundations → Technical excellence → Business enablement → Enterprise intelligence → Business value.**
 
-```mermaid
-flowchart TD
-    A["Trusted data"] --> B["Reusable analytical foundations"]
-    B --> C["Technical excellence"]
-    C --> D["Business enablement"]
-    D --> E["Enterprise intelligence"]
-    E --> F["Decisions and business value"]
-    F -->|Learning and investment| A
-```
-
 Trust encourages reuse. Reuse accelerates delivery. Effective engineering practices and enablement support adoption. Demonstrated value justifies further investment in the foundation.
 
 ## Defining successful enterprise analytics

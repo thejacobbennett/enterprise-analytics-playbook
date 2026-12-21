@@ -17,19 +17,6 @@ Use shared models where common meaning and security matter. A model can span adj
 
 ## Model design procedure
 
-```mermaid
-flowchart TD
-    A["Decisions, users and security boundaries"] --> B["Define fact grain and dimensions"]
-    B --> C["Confirm keys, relationships and filtering"]
-    C --> D["Choose storage and connectivity"]
-    D --> E["Build reusable measures and metadata"]
-    E --> F["Reconcile totals and test exceptional context"]
-    F --> G["Security and performance review"]
-    G --> H{"Ready for consumers?"}
-    H -->|Revise| B
-    H -->|Yes| I["Publish and steward model"]
-```
-
 See the [hub-and-spoke and inverted-L examples](../architecture/semantic-model-architecture.md#star-schema-layouts) for alternate ways to organize model diagrams. For complex multi-fact model views, prefer the inverted-L convention: facts down the left, non-date dimensions across the top and date dimensions across the bottom. Arrange the view for readability; choose the actual relationship design according to business grain, semantics and tested filtering.
 
 1. Identify primary decisions, intended consumers, source owner, data freshness expectations and authorization boundaries.

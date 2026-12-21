@@ -6,19 +6,6 @@ Use AI to accelerate discovery, explanation, implementation, test generation and
 
 ## Suggested workflow
 
-```mermaid
-flowchart TD
-    A["Approved minimized context"] --> B["Agent proposes plan and assumptions"]
-    B --> C{"Human approves scope?"}
-    C -->|Clarify| B
-    C -->|Yes| D["Generate scoped patch and tests"]
-    D --> E["Human diff review and engine validation"]
-    E --> F{"Business and security checks passed?"}
-    F -->|No| D
-    F -->|Yes| G["Authorize release through normal controls"]
-    G --> H["Monitor and record limitations"]
-```
-
 1. Provide a minimized, approved context package: desired business outcome, authorized schema contract, conventions and constraints. Use synthetic data in public examples; do not upload sensitive metadata or credentials to unapproved services.
 2. Ask for a plan, dependencies, assumptions and proposed changes before implementation. Require clarification for unknown accounting, security or business logic.
 3. Generate scoped code, preferably reviewed in source control. Request test cases covering edge conditions and a migration/rollback path. For agent tools, grant least-privilege scoped access; prevent unreviewed production writes.

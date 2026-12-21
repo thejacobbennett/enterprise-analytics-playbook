@@ -6,21 +6,7 @@ UDFs are model objects in supported Power BI versions. Microsoft's documentation
 
 ## Architecture and portability
 
-```mermaid
-flowchart TD
-    A["Portable Math functions"] --> B["Portable Display helpers"]
-    C["Date table contract"] --> D["Date-bound Time functions"]
-    E["Account category and scenario contracts"] --> F["Model-bound Finance functions"]
-    G["Ordered fiscal period contract"] --> H["Separate Fiscal adapter"]
-    A -.-> T["Test on isolated compatible model"]
-    B -.-> T
-    D -.-> T
-    F -.-> T
-    H -.-> T
-    T --> R["Review and version approved components"]
-```
-
-The contract arrows show prerequisites, not a claim that every function depends on every other function. Install only families required by the target model; the fiscal adapter is separate from the daily-date lab.
+The contracts below identify prerequisites for each family. Install only families required by the target model; the fiscal adapter is separate from the daily-date lab.
 
 | Family | Contract | Install scope |
 |---|---|---|
