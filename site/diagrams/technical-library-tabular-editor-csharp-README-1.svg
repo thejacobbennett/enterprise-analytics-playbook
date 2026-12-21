@@ -1,0 +1,148 @@
+<svg width="659pt" height="752pt"
+ viewBox="0.00 0.00 659.00 752.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 734)">
+<title>flow</title>
+<polygon fill="#ffffff" stroke="transparent" points="-18,18 -18,-734 641,-734 641,18 -18,18"/>
+
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#e9f4f2" stroke="#7a9bac" stroke-width="1.2" d="M251.5,-716C251.5,-716 76.5,-716 76.5,-716 70.5,-716 64.5,-710 64.5,-704 64.5,-704 64.5,-682 64.5,-682 64.5,-676 70.5,-670 76.5,-670 76.5,-670 251.5,-670 251.5,-670 257.5,-670 263.5,-676 263.5,-682 263.5,-682 263.5,-704 263.5,-704 263.5,-710 257.5,-716 251.5,-716"/>
+<text text-anchor="middle" x="164" y="-696.6" font-family="Arial" font-size="13.00" fill="#193952">Select compatible disposable</text>
+<text text-anchor="middle" x="164" y="-682.6" font-family="Arial" font-size="13.00" fill="#193952">model and script</text>
+</g>
+
+<g id="node2" class="node">
+<title>B</title>
+<polygon fill="#fff3d8" stroke="#bda264" stroke-width="1.2" points="164,-639 0,-607 164,-575 328,-607 164,-639"/>
+<text text-anchor="middle" x="164" y="-603.6" font-family="Arial" font-size="13.00" fill="#193952">Read&#45;only or mutation?</text>
+</g>
+
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#668096" stroke-width="1.15" d="M164,-669.93C164,-662.71 164,-654.47 164,-646.4"/>
+<polygon fill="#668096" stroke="#668096" stroke-width="1.15" points="166.45,-646.08 164,-639.08 161.55,-646.08 166.45,-646.08"/>
+</g>
+
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#e9f4f2" stroke="#7a9bac" stroke-width="1.2" d="M196,-534C196,-534 58,-534 58,-534 52,-534 46,-528 46,-522 46,-522 46,-510 46,-510 46,-504 52,-498 58,-498 58,-498 196,-498 196,-498 202,-498 208,-504 208,-510 208,-510 208,-522 208,-522 208,-528 202,-534 196,-534"/>
+<text text-anchor="middle" x="127" y="-512.6" font-family="Arial" font-size="13.00" fill="#193952">Run diagnostics locally</text>
+</g>
+
+<g id="edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#668096" stroke-width="1.15" d="M151.88,-576.86C147.03,-565.19 141.51,-551.91 136.91,-540.83"/>
+<polygon fill="#668096" stroke="#668096" stroke-width="1.15" points="139.12,-539.77 134.17,-534.25 134.6,-541.65 139.12,-539.77"/>
+<text text-anchor="middle" x="167.5" y="-552" font-family="Arial" font-size="10.00" fill="#344b60">Read&#45;only</text>
+</g>
+
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#e9f4f2" stroke="#7a9bac" stroke-width="1.2" d="M378.5,-534C378.5,-534 245.5,-534 245.5,-534 239.5,-534 233.5,-528 233.5,-522 233.5,-522 233.5,-510 233.5,-510 233.5,-504 239.5,-498 245.5,-498 245.5,-498 378.5,-498 378.5,-498 384.5,-498 390.5,-504 390.5,-510 390.5,-510 390.5,-522 390.5,-522 390.5,-528 384.5,-534 378.5,-534"/>
+<text text-anchor="middle" x="312" y="-512.6" font-family="Arial" font-size="13.00" fill="#193952">Run with apply = false</text>
+</g>
+
+<g id="edge3" class="edge">
+<title>B&#45;&gt;D</title>
+<path fill="none" stroke="#668096" stroke-width="1.15" d="M203.27,-582.38C226.29,-568.54 255.09,-551.22 277.27,-537.88"/>
+<polygon fill="#668096" stroke="#668096" stroke-width="1.15" points="278.61,-539.94 283.34,-534.23 276.08,-535.74 278.61,-539.94"/>
+<text text-anchor="middle" x="275" y="-552" font-family="Arial" font-size="10.00" fill="#344b60">Mutation</text>
+</g>
+
+<g id="node5" class="node">
+<title>E</title>
+<path fill="#e9f4f2" stroke="#7a9bac" stroke-width="1.2" d="M402.5,-467C402.5,-467 221.5,-467 221.5,-467 215.5,-467 209.5,-461 209.5,-455 209.5,-455 209.5,-433 209.5,-433 209.5,-427 215.5,-421 221.5,-421 221.5,-421 402.5,-421 402.5,-421 408.5,-421 414.5,-427 414.5,-433 414.5,-433 414.5,-455 414.5,-455 414.5,-461 408.5,-467 402.5,-467"/>
+<text text-anchor="middle" x="312" y="-447.6" font-family="Arial" font-size="13.00" fill="#193952">Review exact proposed object</text>
+<text text-anchor="middle" x="312" y="-433.6" font-family="Arial" font-size="13.00" fill="#193952">changes</text>
+</g>
+
+<g id="edge4" class="edge">
+<title>D&#45;&gt;E</title>
+<path fill="none" stroke="#668096" stroke-width="1.15" d="M312,-497.7C312,-490.63 312,-482.26 312,-474.29"/>
+<polygon fill="#668096" stroke="#668096" stroke-width="1.15" points="314.45,-474.13 312,-467.13 309.55,-474.13 314.45,-474.13"/>
+</g>
+
+<g id="node6" class="node">
+<title>F</title>
+<polygon fill="#fff3d8" stroke="#bda264" stroke-width="1.2" points="312,-390 130,-358 312,-326 494,-358 312,-390"/>
+<text text-anchor="middle" x="312" y="-354.6" font-family="Arial" font-size="13.00" fill="#193952">Approved and backed up?</text>
+</g>
+
+<g id="edge5" class="edge">
+<title>E&#45;&gt;F</title>
+<path fill="none" stroke="#668096" stroke-width="1.15" d="M312,-420.93C312,-413.71 312,-405.47 312,-397.4"/>
+<polygon fill="#668096" stroke="#668096" stroke-width="1.15" points="314.45,-397.08 312,-390.08 309.55,-397.08 314.45,-397.08"/>
+</g>
+
+<g id="node7" class="node">
+<title>G</title>
+<path fill="#e9f4f2" stroke="#7a9bac" stroke-width="1.2" d="M373.5,-41C373.5,-41 208.5,-41 208.5,-41 202.5,-41 196.5,-35 196.5,-29 196.5,-29 196.5,-17 196.5,-17 196.5,-11 202.5,-5 208.5,-5 208.5,-5 373.5,-5 373.5,-5 379.5,-5 385.5,-11 385.5,-17 385.5,-17 385.5,-29 385.5,-29 385.5,-35 379.5,-41 373.5,-41"/>
+<text text-anchor="middle" x="291" y="-19.6" font-family="Arial" font-size="13.00" fill="#193952">Stop or revise configuration</text>
+</g>
+
+<g id="edge6" class="edge">
+<title>F&#45;&gt;G</title>
+<path fill="none" stroke="#668096" stroke-width="1.15" d="M304.89,-326.87C298.8,-301.05 291,-268 291,-268 291,-268 291,-268 291,-118 291,-118 291,-76.19 291,-48.33"/>
+<polygon fill="#668096" stroke="#668096" stroke-width="1.15" points="293.45,-48.24 291,-41.24 288.55,-48.24 293.45,-48.24"/>
+<text text-anchor="middle" x="297.5" y="-197.5" font-family="Arial" font-size="10.00" fill="#344b60">No</text>
+</g>
+
+<g id="node8" class="node">
+<title>H</title>
+<path fill="#e9f4f2" stroke="#7a9bac" stroke-width="1.2" d="M505.5,-285C505.5,-285 348.5,-285 348.5,-285 342.5,-285 336.5,-279 336.5,-273 336.5,-273 336.5,-261 336.5,-261 336.5,-255 342.5,-249 348.5,-249 348.5,-249 505.5,-249 505.5,-249 511.5,-249 517.5,-255 517.5,-261 517.5,-261 517.5,-273 517.5,-273 517.5,-279 511.5,-285 505.5,-285"/>
+<text text-anchor="middle" x="427" y="-263.6" font-family="Arial" font-size="13.00" fill="#193952">Set apply = true and rerun</text>
+</g>
+
+<g id="edge7" class="edge">
+<title>F&#45;&gt;H</title>
+<path fill="none" stroke="#668096" stroke-width="1.15" d="M344.65,-331.73C361.8,-318.46 382.6,-302.36 399.01,-289.66"/>
+<polygon fill="#668096" stroke="#668096" stroke-width="1.15" points="400.8,-291.37 404.84,-285.15 397.8,-287.5 400.8,-291.37"/>
+<text text-anchor="middle" x="391.5" y="-303" font-family="Arial" font-size="10.00" fill="#344b60">Yes</text>
+</g>
+
+<g id="node9" class="node">
+<title>I</title>
+<path fill="#e9f4f2" stroke="#7a9bac" stroke-width="1.2" d="M543.5,-218C543.5,-218 356.5,-218 356.5,-218 350.5,-218 344.5,-212 344.5,-206 344.5,-206 344.5,-194 344.5,-194 344.5,-188 350.5,-182 356.5,-182 356.5,-182 543.5,-182 543.5,-182 549.5,-182 555.5,-188 555.5,-194 555.5,-194 555.5,-206 555.5,-206 555.5,-212 549.5,-218 543.5,-218"/>
+<text text-anchor="middle" x="450" y="-196.6" font-family="Arial" font-size="13.00" fill="#193952">Inspect diff and engine validate</text>
+</g>
+
+<g id="edge8" class="edge">
+<title>H&#45;&gt;I</title>
+<path fill="none" stroke="#668096" stroke-width="1.15" d="M433.04,-248.92C435.61,-241.66 438.65,-233.07 441.44,-225.18"/>
+<polygon fill="#668096" stroke="#668096" stroke-width="1.15" points="443.89,-225.61 443.92,-218.19 439.27,-223.97 443.89,-225.61"/>
+</g>
+
+<g id="node10" class="node">
+<title>J</title>
+<polygon fill="#fff3d8" stroke="#bda264" stroke-width="1.2" points="466,-151 329,-119 466,-87 603,-119 466,-151"/>
+<text text-anchor="middle" x="466" y="-115.6" font-family="Arial" font-size="13.00" fill="#193952">Validation passed?</text>
+</g>
+
+<g id="edge9" class="edge">
+<title>I&#45;&gt;J</title>
+<path fill="none" stroke="#668096" stroke-width="1.15" d="M453.47,-181.86C454.97,-174.48 456.77,-165.55 458.55,-156.8"/>
+<polygon fill="#668096" stroke="#668096" stroke-width="1.15" points="460.96,-157.2 459.95,-149.86 456.16,-156.23 460.96,-157.2"/>
+</g>
+
+<g id="edge10" class="edge">
+<title>J&#45;&gt;G</title>
+<path fill="none" stroke="#668096" stroke-width="1.15" d="M425.41,-96.2C396.41,-80.62 357.63,-59.79 329.19,-44.51"/>
+<polygon fill="#668096" stroke="#668096" stroke-width="1.15" points="330.25,-42.3 322.92,-41.15 327.93,-46.62 330.25,-42.3"/>
+<text text-anchor="middle" x="384.5" y="-64" font-family="Arial" font-size="10.00" fill="#344b60">No</text>
+</g>
+
+<g id="node11" class="node">
+<title>K</title>
+<path fill="#e9f4f2" stroke="#7a9bac" stroke-width="1.2" d="M611,-46C611,-46 423,-46 423,-46 417,-46 411,-40 411,-34 411,-34 411,-12 411,-12 411,-6 417,0 423,0 423,0 611,0 611,0 617,0 623,-6 623,-12 623,-12 623,-34 623,-34 623,-40 617,-46 611,-46"/>
+<text text-anchor="middle" x="517" y="-26.6" font-family="Arial" font-size="13.00" fill="#193952">Save manually, commit and use</text>
+<text text-anchor="middle" x="517" y="-12.6" font-family="Arial" font-size="13.00" fill="#193952">release process</text>
+</g>
+
+<g id="edge11" class="edge">
+<title>J&#45;&gt;K</title>
+<path fill="none" stroke="#668096" stroke-width="1.15" d="M481.03,-90.31C487.47,-78.42 495,-64.55 501.5,-52.58"/>
+<polygon fill="#668096" stroke="#668096" stroke-width="1.15" points="503.8,-53.46 504.99,-46.14 499.49,-51.13 503.8,-53.46"/>
+<text text-anchor="middle" x="504.5" y="-64" font-family="Arial" font-size="10.00" fill="#344b60">Yes</text>
+</g>
+</g>
+</svg>

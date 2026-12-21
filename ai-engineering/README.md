@@ -1,4 +1,4 @@
-# Ai Engineering
+# AI Engineering
 
 *Jacob Bennett — Enterprise Analytics Playbook*
 

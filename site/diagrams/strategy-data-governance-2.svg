@@ -1,0 +1,134 @@
+<svg width="590pt" height="784pt"
+ viewBox="0.00 0.00 590.00 784.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 766)">
+<title>flow</title>
+<polygon fill="#ffffff" stroke="transparent" points="-18,18 -18,-766 572,-766 572,18 -18,18"/>
+
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#e9f4f2" stroke="#7a9bac" stroke-width="1.2" d="M454.5,-748C454.5,-748 273.5,-748 273.5,-748 267.5,-748 261.5,-742 261.5,-736 261.5,-736 261.5,-714 261.5,-714 261.5,-708 267.5,-702 273.5,-702 273.5,-702 454.5,-702 454.5,-702 460.5,-702 466.5,-708 466.5,-714 466.5,-714 466.5,-736 466.5,-736 466.5,-742 460.5,-748 454.5,-748"/>
+<text text-anchor="middle" x="364" y="-728.6" font-family="Arial" font-size="13.00" fill="#193952">Propose product and intended</text>
+<text text-anchor="middle" x="364" y="-714.6" font-family="Arial" font-size="13.00" fill="#193952">consumers</text>
+</g>
+
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#e9f4f2" stroke="#7a9bac" stroke-width="1.2" d="M459,-671C459,-671 269,-671 269,-671 263,-671 257,-665 257,-659 257,-659 257,-637 257,-637 257,-631 263,-625 269,-625 269,-625 459,-625 459,-625 465,-625 471,-631 471,-637 471,-637 471,-659 471,-659 471,-665 465,-671 459,-671"/>
+<text text-anchor="middle" x="364" y="-651.6" font-family="Arial" font-size="13.00" fill="#193952">Check existing products, assign</text>
+<text text-anchor="middle" x="364" y="-637.6" font-family="Arial" font-size="13.00" fill="#193952">owners and classify risk</text>
+</g>
+
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#668096" stroke-width="1.15" d="M364,-701.9C364,-694.49 364,-686.11 364,-678.24"/>
+<polygon fill="#668096" stroke="#668096" stroke-width="1.15" points="366.45,-678.2 364,-671.2 361.55,-678.2 366.45,-678.2"/>
+</g>
+
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#e9f4f2" stroke="#7a9bac" stroke-width="1.2" d="M454,-594C454,-594 274,-594 274,-594 268,-594 262,-588 262,-582 262,-582 262,-560 262,-560 262,-554 268,-548 274,-548 274,-548 454,-548 454,-548 460,-548 466,-554 466,-560 466,-560 466,-582 466,-582 466,-588 460,-594 454,-594"/>
+<text text-anchor="middle" x="364" y="-574.6" font-family="Arial" font-size="13.00" fill="#193952">Define meaning, grain, source</text>
+<text text-anchor="middle" x="364" y="-560.6" font-family="Arial" font-size="13.00" fill="#193952">and quality contract</text>
+</g>
+
+<g id="edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#668096" stroke-width="1.15" d="M364,-624.9C364,-617.49 364,-609.11 364,-601.24"/>
+<polygon fill="#668096" stroke="#668096" stroke-width="1.15" points="366.45,-601.2 364,-594.2 361.55,-601.2 366.45,-601.2"/>
+</g>
+
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#e9f4f2" stroke="#7a9bac" stroke-width="1.2" d="M313.5,-517C313.5,-517 134.5,-517 134.5,-517 128.5,-517 122.5,-511 122.5,-505 122.5,-505 122.5,-483 122.5,-483 122.5,-477 128.5,-471 134.5,-471 134.5,-471 313.5,-471 313.5,-471 319.5,-471 325.5,-477 325.5,-483 325.5,-483 325.5,-505 325.5,-505 325.5,-511 319.5,-517 313.5,-517"/>
+<text text-anchor="middle" x="224" y="-497.6" font-family="Arial" font-size="13.00" fill="#193952">Implement data, semantic and</text>
+<text text-anchor="middle" x="224" y="-483.6" font-family="Arial" font-size="13.00" fill="#193952">access controls</text>
+</g>
+
+<g id="edge3" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#668096" stroke-width="1.15" d="M322.75,-547.9C306.8,-539.36 288.44,-529.52 271.91,-520.67"/>
+<polygon fill="#668096" stroke="#668096" stroke-width="1.15" points="272.76,-518.34 265.44,-517.2 270.45,-522.66 272.76,-518.34"/>
+</g>
+
+<g id="node5" class="node">
+<title>E</title>
+<path fill="#e9f4f2" stroke="#7a9bac" stroke-width="1.2" d="M313.5,-430C313.5,-430 132.5,-430 132.5,-430 126.5,-430 120.5,-424 120.5,-418 120.5,-418 120.5,-396 120.5,-396 120.5,-390 126.5,-384 132.5,-384 132.5,-384 313.5,-384 313.5,-384 319.5,-384 325.5,-390 325.5,-396 325.5,-396 325.5,-418 325.5,-418 325.5,-424 319.5,-430 313.5,-430"/>
+<text text-anchor="middle" x="223" y="-410.6" font-family="Arial" font-size="13.00" fill="#193952">Reconcile, test, document and</text>
+<text text-anchor="middle" x="223" y="-396.6" font-family="Arial" font-size="13.00" fill="#193952">assess dependencies</text>
+</g>
+
+<g id="edge4" class="edge">
+<title>D&#45;&gt;E</title>
+<path fill="none" stroke="#668096" stroke-width="1.15" d="M223.74,-470.67C223.62,-460.52 223.47,-448.37 223.35,-437.48"/>
+<polygon fill="#668096" stroke="#668096" stroke-width="1.15" points="225.79,-437.15 223.26,-430.18 220.89,-437.21 225.79,-437.15"/>
+</g>
+
+<g id="node6" class="node">
+<title>F</title>
+<polygon fill="#fff3d8" stroke="#bda264" stroke-width="1.2" points="223,-343 0,-297 223,-251 446,-297 223,-343"/>
+<text text-anchor="middle" x="223" y="-300.6" font-family="Arial" font-size="13.00" fill="#193952">Required business, technical and</text>
+<text text-anchor="middle" x="223" y="-286.6" font-family="Arial" font-size="13.00" fill="#193952">risk approvals?</text>
+</g>
+
+<g id="edge5" class="edge">
+<title>E&#45;&gt;F</title>
+<path fill="none" stroke="#668096" stroke-width="1.15" d="M223,-383.88C223,-374.17 223,-362.32 223,-350.56"/>
+<polygon fill="#668096" stroke="#668096" stroke-width="1.15" points="225.45,-350.27 223,-343.27 220.55,-350.27 225.45,-350.27"/>
+</g>
+
+<g id="edge6" class="edge">
+<title>F&#45;&gt;C</title>
+<path fill="none" stroke="#668096" stroke-width="1.15" d="M270.44,-333.48C302.12,-357.17 338,-384 338,-384 338,-384 352.62,-488.59 359.93,-540.91"/>
+<polygon fill="#668096" stroke="#668096" stroke-width="1.15" points="357.52,-541.34 360.92,-547.93 362.37,-540.66 357.52,-541.34"/>
+<text text-anchor="middle" x="370.5" y="-448" font-family="Arial" font-size="10.00" fill="#344b60">Not ready</text>
+</g>
+
+<g id="node7" class="node">
+<title>G</title>
+<path fill="#e9f4f2" stroke="#7a9bac" stroke-width="1.2" d="M404.5,-210C404.5,-210 219.5,-210 219.5,-210 213.5,-210 207.5,-204 207.5,-198 207.5,-198 207.5,-176 207.5,-176 207.5,-170 213.5,-164 219.5,-164 219.5,-164 404.5,-164 404.5,-164 410.5,-164 416.5,-170 416.5,-176 416.5,-176 416.5,-198 416.5,-198 416.5,-204 410.5,-210 404.5,-210"/>
+<text text-anchor="middle" x="312" y="-190.6" font-family="Arial" font-size="13.00" fill="#193952">Publish to authorized audience</text>
+<text text-anchor="middle" x="312" y="-176.6" font-family="Arial" font-size="13.00" fill="#193952">and catalog</text>
+</g>
+
+<g id="edge7" class="edge">
+<title>F&#45;&gt;G</title>
+<path fill="none" stroke="#668096" stroke-width="1.15" d="M254.88,-257.31C266.21,-243.56 278.73,-228.37 289.16,-215.72"/>
+<polygon fill="#668096" stroke="#668096" stroke-width="1.15" points="291.23,-217.06 293.79,-210.1 287.45,-213.94 291.23,-217.06"/>
+<text text-anchor="middle" x="302" y="-228" font-family="Arial" font-size="10.00" fill="#344b60">Approved</text>
+</g>
+
+<g id="node8" class="node">
+<title>H</title>
+<path fill="#e9f4f2" stroke="#7a9bac" stroke-width="1.2" d="M490,-133C490,-133 334,-133 334,-133 328,-133 322,-127 322,-121 322,-121 322,-99 322,-99 322,-93 328,-87 334,-87 334,-87 490,-87 490,-87 496,-87 502,-93 502,-99 502,-99 502,-121 502,-121 502,-127 496,-133 490,-133"/>
+<text text-anchor="middle" x="412" y="-113.6" font-family="Arial" font-size="13.00" fill="#193952">Monitor freshness, quality,</text>
+<text text-anchor="middle" x="412" y="-99.6" font-family="Arial" font-size="13.00" fill="#193952">access and support</text>
+</g>
+
+<g id="edge8" class="edge">
+<title>G&#45;&gt;H</title>
+<path fill="none" stroke="#668096" stroke-width="1.15" d="M341.46,-163.9C352.45,-155.66 365.04,-146.22 376.52,-137.61"/>
+<polygon fill="#668096" stroke="#668096" stroke-width="1.15" points="378.27,-139.36 382.4,-133.2 375.33,-135.44 378.27,-139.36"/>
+</g>
+
+<g id="edge9" class="edge">
+<title>H&#45;&gt;C</title>
+<path fill="none" stroke="#668096" stroke-width="1.15" d="M433.21,-133.1C454.45,-155.22 484,-186 484,-186 484,-495 484,-495 484,-495 484,-495 440.35,-522.28 405.71,-543.93"/>
+<polygon fill="#668096" stroke="#668096" stroke-width="1.15" points="403.99,-542.12 399.35,-547.9 406.59,-546.27 403.99,-542.12"/>
+<text text-anchor="middle" x="519" y="-361" font-family="Arial" font-size="10.00" fill="#344b60">Material change</text>
+</g>
+
+<g id="node9" class="node">
+<title>I</title>
+<path fill="#e9f4f2" stroke="#7a9bac" stroke-width="1.2" d="M511,-46C511,-46 313,-46 313,-46 307,-46 301,-40 301,-34 301,-34 301,-12 301,-12 301,-6 307,0 313,0 313,0 511,0 511,0 517,0 523,-6 523,-12 523,-12 523,-34 523,-34 523,-40 517,-46 511,-46"/>
+<text text-anchor="middle" x="412" y="-26.6" font-family="Arial" font-size="13.00" fill="#193952">Assess dependencies, notify and</text>
+<text text-anchor="middle" x="412" y="-12.6" font-family="Arial" font-size="13.00" fill="#193952">retire</text>
+</g>
+
+<g id="edge10" class="edge">
+<title>H&#45;&gt;I</title>
+<path fill="none" stroke="#668096" stroke-width="1.15" d="M412,-86.67C412,-76.52 412,-64.37 412,-53.48"/>
+<polygon fill="#668096" stroke="#668096" stroke-width="1.15" points="414.45,-53.18 412,-46.18 409.55,-53.18 414.45,-53.18"/>
+<text text-anchor="middle" x="449" y="-64" font-family="Arial" font-size="10.00" fill="#344b60">End of useful life</text>
+</g>
+</g>
+</svg>

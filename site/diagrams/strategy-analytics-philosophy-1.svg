@@ -1,0 +1,80 @@
+<svg width="397pt" height="417pt"
+ viewBox="0.00 0.00 396.50 417.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 399)">
+<title>flow</title>
+<polygon fill="#ffffff" stroke="transparent" points="-18,18 -18,-399 378.5,-399 378.5,18 -18,18"/>
+
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#e9f4f2" stroke="#7a9bac" stroke-width="1.2" d="M218.5,-381C218.5,-381 142.5,-381 142.5,-381 136.5,-381 130.5,-375 130.5,-369 130.5,-369 130.5,-357 130.5,-357 130.5,-351 136.5,-345 142.5,-345 142.5,-345 218.5,-345 218.5,-345 224.5,-345 230.5,-351 230.5,-357 230.5,-357 230.5,-369 230.5,-369 230.5,-375 224.5,-381 218.5,-381"/>
+<text text-anchor="middle" x="180.5" y="-359.6" font-family="Arial" font-size="13.00" fill="#193952">Trusted data</text>
+</g>
+
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#e9f4f2" stroke="#7a9bac" stroke-width="1.2" d="M203,-314C203,-314 12,-314 12,-314 6,-314 0,-308 0,-302 0,-302 0,-290 0,-290 0,-284 6,-278 12,-278 12,-278 203,-278 203,-278 209,-278 215,-284 215,-290 215,-290 215,-302 215,-302 215,-308 209,-314 203,-314"/>
+<text text-anchor="middle" x="107.5" y="-292.6" font-family="Arial" font-size="13.00" fill="#193952">Reusable analytical foundations</text>
+</g>
+
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#668096" stroke-width="1.15" d="M161.32,-344.92C152.42,-337 141.73,-327.48 132.24,-319.03"/>
+<polygon fill="#668096" stroke="#668096" stroke-width="1.15" points="133.66,-317.01 126.81,-314.19 130.4,-320.67 133.66,-317.01"/>
+</g>
+
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#e9f4f2" stroke="#7a9bac" stroke-width="1.2" d="M172.5,-247C172.5,-247 48.5,-247 48.5,-247 42.5,-247 36.5,-241 36.5,-235 36.5,-235 36.5,-223 36.5,-223 36.5,-217 42.5,-211 48.5,-211 48.5,-211 172.5,-211 172.5,-211 178.5,-211 184.5,-217 184.5,-223 184.5,-223 184.5,-235 184.5,-235 184.5,-241 178.5,-247 172.5,-247"/>
+<text text-anchor="middle" x="110.5" y="-225.6" font-family="Arial" font-size="13.00" fill="#193952">Technical excellence</text>
+</g>
+
+<g id="edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#668096" stroke-width="1.15" d="M108.29,-277.92C108.62,-270.81 109,-262.42 109.36,-254.66"/>
+<polygon fill="#668096" stroke="#668096" stroke-width="1.15" points="111.83,-254.3 109.71,-247.19 106.94,-254.07 111.83,-254.3"/>
+</g>
+
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#e9f4f2" stroke="#7a9bac" stroke-width="1.2" d="M186,-170C186,-170 57,-170 57,-170 51,-170 45,-164 45,-158 45,-158 45,-146 45,-146 45,-140 51,-134 57,-134 57,-134 186,-134 186,-134 192,-134 198,-140 198,-146 198,-146 198,-158 198,-158 198,-164 192,-170 186,-170"/>
+<text text-anchor="middle" x="121.5" y="-148.6" font-family="Arial" font-size="13.00" fill="#193952">Business enablement</text>
+</g>
+
+<g id="edge3" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#668096" stroke-width="1.15" d="M113,-210.98C114.46,-200.98 116.34,-188.18 117.96,-177.16"/>
+<polygon fill="#668096" stroke="#668096" stroke-width="1.15" points="120.38,-177.49 118.98,-170.21 115.54,-176.78 120.38,-177.49"/>
+</g>
+
+<g id="node5" class="node">
+<title>E</title>
+<path fill="#e9f4f2" stroke="#7a9bac" stroke-width="1.2" d="M203,-103C203,-103 70,-103 70,-103 64,-103 58,-97 58,-91 58,-91 58,-79 58,-79 58,-73 64,-67 70,-67 70,-67 203,-67 203,-67 209,-67 215,-73 215,-79 215,-79 215,-91 215,-91 215,-97 209,-103 203,-103"/>
+<text text-anchor="middle" x="136.5" y="-81.6" font-family="Arial" font-size="13.00" fill="#193952">Enterprise intelligence</text>
+</g>
+
+<g id="edge4" class="edge">
+<title>D&#45;&gt;E</title>
+<path fill="none" stroke="#668096" stroke-width="1.15" d="M125.44,-133.92C127.12,-126.66 129.1,-118.07 130.92,-110.18"/>
+<polygon fill="#668096" stroke="#668096" stroke-width="1.15" points="133.35,-110.56 132.53,-103.19 128.57,-109.46 133.35,-110.56"/>
+</g>
+
+<g id="node6" class="node">
+<title>F</title>
+<path fill="#e9f4f2" stroke="#7a9bac" stroke-width="1.2" d="M283.5,-36C283.5,-36 105.5,-36 105.5,-36 99.5,-36 93.5,-30 93.5,-24 93.5,-24 93.5,-12 93.5,-12 93.5,-6 99.5,0 105.5,0 105.5,0 283.5,0 283.5,0 289.5,0 295.5,-6 295.5,-12 295.5,-12 295.5,-24 295.5,-24 295.5,-30 289.5,-36 283.5,-36"/>
+<text text-anchor="middle" x="194.5" y="-14.6" font-family="Arial" font-size="13.00" fill="#193952">Decisions and business value</text>
+</g>
+
+<g id="edge5" class="edge">
+<title>E&#45;&gt;F</title>
+<path fill="none" stroke="#668096" stroke-width="1.15" d="M151.74,-66.92C158.61,-59.22 166.83,-50.01 174.21,-41.74"/>
+<polygon fill="#668096" stroke="#668096" stroke-width="1.15" points="176.33,-43.04 179.16,-36.19 172.67,-39.78 176.33,-43.04"/>
+</g>
+
+<g id="edge6" class="edge">
+<title>F&#45;&gt;A</title>
+<path fill="none" stroke="#668096" stroke-width="1.15" d="M210,-36.08C227.48,-55.34 253.5,-84 253.5,-84 253.5,-297 253.5,-297 253.5,-297 253.5,-297 226.14,-321.36 204.92,-340.25"/>
+<polygon fill="#668096" stroke="#668096" stroke-width="1.15" points="203.28,-338.44 199.68,-344.92 206.54,-342.1 203.28,-338.44"/>
+<text text-anchor="middle" x="307" y="-188" font-family="Arial" font-size="10.00" fill="#344b60">Learning and investment</text>
+</g>
+</g>
+</svg>

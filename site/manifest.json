@@ -1,0 +1,453 @@
+{
+  "groups": [
+    {
+      "id": "strategy",
+      "title": "Strategy & leadership",
+      "description": "Enterprise strategy, governance, operating models and business enablement."
+    },
+    {
+      "id": "architecture",
+      "title": "Architecture",
+      "description": "Semantic modeling, enterprise integration and analytical applications."
+    },
+    {
+      "id": "engineering-standards",
+      "title": "Engineering standards",
+      "description": "Development patterns, technical controls and delivery procedures."
+    },
+    {
+      "id": "technical-library",
+      "title": "Technical library",
+      "description": "Reusable DAX, UDFs, TMDL, C#, Power Query and SQL examples."
+    },
+    {
+      "id": "ai-engineering",
+      "title": "AI engineering",
+      "description": "Responsible enterprise AI and human-reviewed agentic development."
+    },
+    {
+      "id": "reference-implementations",
+      "title": "Reference implementations",
+      "description": "Synthetic model labs and practical implementation demonstrations."
+    },
+    {
+      "id": "frameworks",
+      "title": "Implementation frameworks",
+      "description": "Reusable discovery, onboarding and production-readiness templates."
+    },
+    {
+      "id": "resources",
+      "title": "Visuals & validation",
+      "description": "Architecture diagrams, workflow illustrations and validation scope."
+    }
+  ],
+  "documents": [
+    {
+      "path": "README.md",
+      "title": "Enterprise Analytics Playbook",
+      "group": "home",
+      "diagrams": []
+    },
+    {
+      "path": "strategy/README.md",
+      "title": "Strategy",
+      "group": "strategy",
+      "diagrams": []
+    },
+    {
+      "path": "strategy/analytics-philosophy.md",
+      "title": "Enterprise Analytics Philosophy",
+      "group": "strategy",
+      "diagrams": [
+        {
+          "source": "flowchart TD\n    A[\"Trusted data\"] --> B[\"Reusable analytical foundations\"]\n    B --> C[\"Technical excellence\"]\n    C --> D[\"Business enablement\"]\n    D --> E[\"Enterprise intelligence\"]\n    E --> F[\"Decisions and business value\"]\n    F -->|Learning and investment| A",
+          "file": "site/diagrams/strategy-analytics-philosophy-1.svg"
+        }
+      ]
+    },
+    {
+      "path": "strategy/center-of-excellence.md",
+      "title": "Central Analytics & Center of Excellence",
+      "group": "strategy",
+      "diagrams": [
+        {
+          "source": "flowchart TD\n    A[\"Assess scope, reuse, risk and support\"] --> B{\"Enterprise-wide or shared strategic asset?\"}\n    B -->|Yes| C[\"Enterprise-led or joint ownership\"]\n    B -->|No| D{\"Qualified domain team and clear support?\"}\n    D -->|Yes| E[\"Business-led within shared standards\"]\n    D -->|Not yet| F[\"Collaborative or central-led delivery\"]\n    C --> G[\"Agree business and technical owners\"]\n    E --> G\n    F --> G\n    G --> H[\"Review ownership when scope or capability changes\"]",
+          "file": "site/diagrams/strategy-center-of-excellence-1.svg"
+        }
+      ]
+    },
+    {
+      "path": "strategy/enterprise-data-strategy.md",
+      "title": "Enterprise Data Strategy",
+      "group": "strategy",
+      "diagrams": [
+        {
+          "source": "flowchart TD\n    A[\"Operational systems and external sources\"] --> B[\"Bronze / source-aligned preservation\"]\n    B --> C[\"Silver / conformance and quality\"]\n    C --> D[\"Gold / business-ready facts and dimensions\"]\n    D --> E[\"Governed semantic models\"]\n    E --> F[\"Reports and spreadsheets\"]\n    E --> G[\"Planning and applications\"]\n    E --> H[\"Authorized analytical AI\"]\n    I[\"Security, stewardship, lineage and validation\"] -.-> B\n    I -.-> C\n    I -.-> D\n    I -.-> E",
+          "file": "site/diagrams/strategy-enterprise-data-strategy-1.svg"
+        }
+      ]
+    },
+    {
+      "path": "strategy/data-governance.md",
+      "title": "Enterprise Data Governance & Stewardship",
+      "group": "strategy",
+      "diagrams": [
+        {
+          "source": "flowchart TD\n    A[\"Proposed AI use case and accountable owner\"] --> B{\"Purpose, impact and prohibited uses defined?\"}\n    B -->|No| C[\"Clarify or stop\"]\n    B -->|Yes| D[\"Identify authorized data, context and tools\"]\n    D --> E{\"Data meaning, freshness and access validated?\"}\n    E -->|No| F[\"Remediate foundations or narrow scope\"]\n    F --> D\n    E -->|Yes| G[\"Evaluate accuracy, grounding and access boundaries\"]\n    G --> H{\"Risk and evaluation gates passed?\"}\n    H -->|No| I[\"Mitigate, restrict or defer\"]\n    I --> G\n    H -->|Yes| J[\"Approved deployment with monitoring and oversight\"]\n    J -->|Model, data, tool or purpose change| G",
+          "file": "site/diagrams/strategy-data-governance-1.svg"
+        },
+        {
+          "source": "flowchart TD\n    A[\"Propose product and intended consumers\"] --> B[\"Check existing products, assign owners and classify risk\"]\n    B --> C[\"Define meaning, grain, source and quality contract\"]\n    C --> D[\"Implement data, semantic and access controls\"]\n    D --> E[\"Reconcile, test, document and assess dependencies\"]\n    E --> F{\"Required business, technical and risk approvals?\"}\n    F -->|Not ready| C\n    F -->|Approved| G[\"Publish to authorized audience and catalog\"]\n    G --> H[\"Monitor freshness, quality, access and support\"]\n    H -->|Material change| C\n    H -->|End of useful life| I[\"Assess dependencies, notify and retire\"]",
+          "file": "site/diagrams/strategy-data-governance-2.svg"
+        },
+        {
+          "source": "flowchart TD\n    A[\"Automated check or consumer reports issue\"] --> B[\"Steward records impact, scope and evidence\"]\n    B --> C{\"Material risk to decision or sensitive data?\"}\n    C -->|Yes| D[\"Contain, communicate and escalate per incident policy\"]\n    C -->|No| E[\"Prioritize with product owner\"]\n    D --> F[\"Assign functional and technical resolution\"]\n    E --> F\n    F --> G[\"Identify source cause or definition conflict\"]\n    G --> H[\"Approve correction and implement control\"]\n    H --> I{\"Reconciliation and affected consumers validated?\"}\n    I -->|No| F\n    I -->|Yes| J[\"Close, communicate and prevent recurrence\"]",
+          "file": "site/diagrams/strategy-data-governance-3.svg"
+        }
+      ]
+    },
+    {
+      "path": "strategy/implementation-readiness.md",
+      "title": "Enterprise Implementation Readiness",
+      "group": "strategy",
+      "diagrams": [
+        {
+          "source": "flowchart TD\n    A[\"Business opportunity and technical discovery\"] --> B[\"Paired reference implementation\"]\n    B --> C[\"Reconcile, test security and benchmark\"]\n    C --> D{\"Readiness gates satisfied?\"}\n    D -->|No| E[\"Resolve gaps and revalidate\"]\n    E --> C\n    D -->|Yes| F[\"Document, train and transfer ownership\"]\n    F --> G[\"Repeat and adapt with internal teams\"]",
+          "file": "site/diagrams/strategy-implementation-readiness-1.svg"
+        }
+      ]
+    },
+    {
+      "path": "strategy/managed-self-service.md",
+      "title": "Managed Self-Service BI & Business Enablement",
+      "group": "strategy",
+      "diagrams": [
+        {
+          "source": "flowchart TD\n    A[\"Business question or desired capability\"] --> B{\"Trusted answer already available?\"}\n    B -->|Yes| C[\"Discover, access and explore\"]\n    B -->|No| D{\"Can a governed model answer it?\"}\n    D -->|Yes| E[\"New analysis or thin report\"]\n    D -->|No| F{\"Qualified team and local scope?\"}\n    F -->|Yes| G[\"Business-led domain extension\"]\n    F -->|No| H[\"Collaborative or enterprise-led foundation\"]\n    E --> I[\"Publish according to audience and risk\"]\n    G --> I\n    H --> I\n    I --> J[\"Review ownership, quality and support\"]",
+          "file": "site/diagrams/strategy-managed-self-service-1.svg"
+        }
+      ]
+    },
+    {
+      "path": "strategy/organizational-maturity.md",
+      "title": "Organizational Maturity & Business Value",
+      "group": "strategy",
+      "diagrams": [
+        {
+          "source": "flowchart TD\n    A[\"Fragmented / repeated local work\"] --> B[\"Centralized / emerging standards\"]\n    B --> C[\"Foundational / shared models and products\"]\n    C --> D[\"Enabled / qualified business autonomy\"]\n    D --> E[\"Integrated / analytics, applications and AI\"]",
+          "file": "site/diagrams/strategy-organizational-maturity-1.svg"
+        }
+      ]
+    },
+    {
+      "path": "architecture/README.md",
+      "title": "Architecture",
+      "group": "architecture",
+      "diagrams": []
+    },
+    {
+      "path": "architecture/analytical-applications.md",
+      "title": "Analytical application reference architecture",
+      "group": "architecture",
+      "diagrams": [
+        {
+          "source": "flowchart TD\n    U[\"Authorized user\"] --> A[\"Analytical application\"]\n    A --> R[\"Read via governed model or API\"]\n    R --> D[\"Approved actuals and business measures\"]\n    A --> W[\"Identity-aware write service\"]\n    W --> V{\"Validate input and authorization\"}\n    V -->|Rejected| A\n    V -->|Accepted| P[\"Versioned planning or scenario store\"]\n    P --> G[\"Approval and audit\"]\n    G --> O[\"Approved plan or forecast\"]\n    O --> R",
+          "file": "site/diagrams/architecture-analytical-applications-1.svg"
+        }
+      ]
+    },
+    {
+      "path": "architecture/data-integration-modernization.md",
+      "title": "Enterprise Data Integration & Modernization",
+      "group": "architecture",
+      "diagrams": [
+        {
+          "source": "flowchart TD\n    A[\"Source A / local customer ID\"] --> M[\"Standardize, match and resolve identity\"]\n    B[\"Source B / different customer ID\"] --> M\n    C[\"Source C / local customer ID\"] --> M\n    M --> Q{\"Match and hierarchy sufficiently trusted?\"}\n    Q -->|Yes| X[\"Crosswalk with source keys and enterprise ID\"]\n    Q -->|No| R[\"Steward reviews exception\"]\n    R -->|Correct or approve| M\n    R -->|Still unresolved| U[\"Flag and preserve unmatched record\"]\n    X --> D[\"Governed customer dimension\"]\n    D --> E[\"Cross-system facts and semantic models\"]",
+          "file": "site/diagrams/architecture-data-integration-modernization-1.svg"
+        }
+      ]
+    },
+    {
+      "path": "architecture/financial-semantic-architecture.md",
+      "title": "Enterprise finance semantic architecture",
+      "group": "architecture",
+      "diagrams": [
+        {
+          "source": "flowchart TD\n    L[\"Ledger facts at defined grain\"] --> B[\"Base scenario measures\"]\n    B --> M[\"Governed account classifications\"]\n    M --> T[\"Period or scenario transformation\"]\n    T --> C[\"Numeric comparisons and ratios\"]\n    S[\"Balance snapshots at closing boundary\"] --> Q[\"Opening and closing balance logic\"]\n    Q --> C\n    C --> P[\"Statement presentation and formatting\"]",
+          "file": "site/diagrams/architecture-financial-semantic-architecture-1.svg"
+        }
+      ]
+    },
+    {
+      "path": "architecture/semantic-model-architecture.md",
+      "title": "Analytics Engineering & Semantic Architecture",
+      "group": "architecture",
+      "diagrams": []
+    },
+    {
+      "path": "engineering-standards/README.md",
+      "title": "Engineering Standards",
+      "group": "engineering-standards",
+      "diagrams": []
+    },
+    {
+      "path": "engineering-standards/dax-development.md",
+      "title": "DAX engineering and reusable calculation standards",
+      "group": "engineering-standards",
+      "diagrams": [
+        {
+          "source": "flowchart TD\n    A[\"Fact amount or quantity\"] --> B[\"Base measures\"]\n    B --> C[\"Approved business definitions\"]\n    C --> D[\"Time or scenario context\"]\n    D --> E[\"Variances, ratios and rates\"]\n    E --> F[\"Text, color and format helpers\"]",
+          "file": "site/diagrams/engineering-standards-dax-development-1.svg"
+        },
+        {
+          "source": "flowchart TD\n    A[\"Need reusable business logic?\"] --> B{\"Shared approved measure?\"}\n    B -->|Yes| S[\"Shared semantic model\"]\n    B -->|No| C{\"Need a callable function with parameters?\"}\n    C -->|Yes| D[\"DAX UDF with explicit contract\"]\n    C -->|No| E{\"Apply common transformation across measures?\"}\n    E -->|Yes| F[\"Calculation group with precedence and exclusions\"]\n    E -->|No| G[\"Curated explicit measures / script to scaffold if useful\"]",
+          "file": "site/diagrams/engineering-standards-dax-development-2.svg"
+        }
+      ]
+    },
+    {
+      "path": "engineering-standards/governance-administration.md",
+      "title": "Governance, security and Power BI administration",
+      "group": "engineering-standards",
+      "diagrams": []
+    },
+    {
+      "path": "engineering-standards/performance-and-tools.md",
+      "title": "Performance engineering and tool selection",
+      "group": "engineering-standards",
+      "diagrams": []
+    },
+    {
+      "path": "engineering-standards/power-query-development.md",
+      "title": "Power Query and source preparation",
+      "group": "engineering-standards",
+      "diagrams": []
+    },
+    {
+      "path": "engineering-standards/product-development-devops.md",
+      "title": "Analytics Product Development & DevOps",
+      "group": "engineering-standards",
+      "diagrams": [
+        {
+          "source": "flowchart TD\n    A[\"Engage and discover\"] --> B[\"Design and build\"]\n    B --> C[\"Reconcile and validate\"]\n    C -->|Changes needed| B\n    C -->|Accepted| D[\"Release and enable users\"]\n    D --> E[\"Monitor and support\"]\n    E -->|Enhance| A\n    E -->|Retire when justified| F[\"Controlled retirement\"]",
+          "file": "site/diagrams/engineering-standards-product-development-devops-1.svg"
+        }
+      ]
+    },
+    {
+      "path": "engineering-standards/report-development.md",
+      "title": "Report and analytical experience standards",
+      "group": "engineering-standards",
+      "diagrams": []
+    },
+    {
+      "path": "engineering-standards/semantic-model-development.md",
+      "title": "Semantic model development standard",
+      "group": "engineering-standards",
+      "diagrams": [
+        {
+          "source": "flowchart TD\n    A[\"Decisions, users and security boundaries\"] --> B[\"Define fact grain and dimensions\"]\n    B --> C[\"Confirm keys, relationships and filtering\"]\n    C --> D[\"Choose storage and connectivity\"]\n    D --> E[\"Build reusable measures and metadata\"]\n    E --> F[\"Reconcile totals and test exceptional context\"]\n    F --> G[\"Security and performance review\"]\n    G --> H{\"Ready for consumers?\"}\n    H -->|Revise| B\n    H -->|Yes| I[\"Publish and steward model\"]",
+          "file": "site/diagrams/engineering-standards-semantic-model-development-1.svg"
+        }
+      ]
+    },
+    {
+      "path": "engineering-standards/source-control-and-release.md",
+      "title": "Source control, automated validation and release procedures",
+      "group": "engineering-standards",
+      "diagrams": [
+        {
+          "source": "flowchart TD\n    A[\"Versioned baseline\"] --> B[\"Feature branch / isolated development\"]\n    B --> C[\"Review TMDL or PBIR diff\"]\n    C --> D[\"Static checks and development engine tests\"]\n    D --> E{\"Technical and business review\"}\n    E -->|Revise| B\n    E -->|Approved| F[\"Test deployment and security / UAT\"]\n    F --> G{\"Release gate passed?\"}\n    G -->|No| B\n    G -->|Yes| H[\"Authorized production deployment\"]\n    H --> I[\"Verify freshness, monitor and record version\"]\n    I -->|Incident requiring recovery| J[\"Approved rollback / recovery\"]",
+          "file": "site/diagrams/engineering-standards-source-control-and-release-1.svg"
+        }
+      ]
+    },
+    {
+      "path": "technical-library/README.md",
+      "title": "Technical Library",
+      "group": "technical-library",
+      "diagrams": []
+    },
+    {
+      "path": "technical-library/best-practice-rules/README.md",
+      "title": "Best Practice Analyzer rule design",
+      "group": "technical-library",
+      "diagrams": []
+    },
+    {
+      "path": "technical-library/dax-patterns/README.md",
+      "title": "DAX pattern library",
+      "group": "technical-library",
+      "diagrams": []
+    },
+    {
+      "path": "technical-library/dax-queries/README.md",
+      "title": "Read-only metadata and validation queries",
+      "group": "technical-library",
+      "diagrams": []
+    },
+    {
+      "path": "technical-library/dax-udfs/README.md",
+      "title": "DAX user-defined function library",
+      "group": "technical-library",
+      "diagrams": [
+        {
+          "source": "flowchart TD\n    A[\"Portable Math functions\"] --> B[\"Portable Display helpers\"]\n    C[\"Date table contract\"] --> D[\"Date-bound Time functions\"]\n    E[\"Account category and scenario contracts\"] --> F[\"Model-bound Finance functions\"]\n    G[\"Ordered fiscal period contract\"] --> H[\"Separate Fiscal adapter\"]\n    A -.-> T[\"Test on isolated compatible model\"]\n    B -.-> T\n    D -.-> T\n    F -.-> T\n    H -.-> T\n    T --> R[\"Review and version approved components\"]",
+          "file": "site/diagrams/technical-library-dax-udfs-README-1.svg"
+        }
+      ]
+    },
+    {
+      "path": "technical-library/power-query-m/README.md",
+      "title": "Power Query functions",
+      "group": "technical-library",
+      "diagrams": []
+    },
+    {
+      "path": "technical-library/report-templates/README.md",
+      "title": "Report visual identity starter",
+      "group": "technical-library",
+      "diagrams": []
+    },
+    {
+      "path": "technical-library/sql/README.md",
+      "title": "SQL validation patterns",
+      "group": "technical-library",
+      "diagrams": []
+    },
+    {
+      "path": "technical-library/tabular-editor-csharp/README.md",
+      "title": "Tabular Editor C# automation library",
+      "group": "technical-library",
+      "diagrams": [
+        {
+          "source": "flowchart TD\n    A[\"Select compatible disposable model and script\"] --> B{\"Read-only or mutation?\"}\n    B -->|Read-only| C[\"Run diagnostics locally\"]\n    B -->|Mutation| D[\"Run with apply = false\"]\n    D --> E[\"Review exact proposed object changes\"]\n    E --> F{\"Approved and backed up?\"}\n    F -->|No| G[\"Stop or revise configuration\"]\n    F -->|Yes| H[\"Set apply = true and rerun\"]\n    H --> I[\"Inspect diff and engine validate\"]\n    I --> J{\"Validation passed?\"}\n    J -->|No| G\n    J -->|Yes| K[\"Save manually, commit and use release process\"]",
+          "file": "site/diagrams/technical-library-tabular-editor-csharp-README-1.svg"
+        }
+      ]
+    },
+    {
+      "path": "technical-library/tmdl/README.md",
+      "title": "TMDL model components",
+      "group": "technical-library",
+      "diagrams": []
+    },
+    {
+      "path": "technical-library/best-practice-rules/model-quality-checklist.md",
+      "title": "Model quality rule specification",
+      "group": "technical-library",
+      "diagrams": []
+    },
+    {
+      "path": "technical-library/dax-udfs/fiscal-adapter-contract.md",
+      "title": "Fiscal period and scenario adapter",
+      "group": "technical-library",
+      "diagrams": []
+    },
+    {
+      "path": "ai-engineering/README.md",
+      "title": "AI Engineering",
+      "group": "ai-engineering",
+      "diagrams": []
+    },
+    {
+      "path": "ai-engineering/enterprise-ai-agentic-development.md",
+      "title": "Enterprise AI & Agentic Development",
+      "group": "ai-engineering",
+      "diagrams": [
+        {
+          "source": "flowchart TD\n    U[\"User question or workflow request\"] --> I[\"Identity and risk check\"]\n    I --> A[\"Assistant or scoped agent\"]\n    A --> M[\"Authorized models and measures\"]\n    A --> K[\"Authorized knowledge and context\"]\n    M --> V[\"Check grounding, context and permissions\"]\n    K --> V\n    V --> Q{\"Evidence sufficient and authorized?\"}\n    Q -->|No| C[\"Clarify, disclose limitations or stop\"]\n    Q -->|Yes| R{\"External or consequential action?\"}\n    R -->|No| S[\"Return supported insight\"]\n    R -->|Yes| G[\"Apply required approval and access checks\"]\n    G -->|Approved| X[\"Execute permitted action and audit\"]\n    G -->|Not approved| C",
+          "file": "site/diagrams/ai-engineering-enterprise-ai-agentic-development-1.svg"
+        }
+      ]
+    },
+    {
+      "path": "ai-engineering/governed-engineering-workflow.md",
+      "title": "Governed AI-assisted development workflow",
+      "group": "ai-engineering",
+      "diagrams": [
+        {
+          "source": "flowchart TD\n    A[\"Approved minimized context\"] --> B[\"Agent proposes plan and assumptions\"]\n    B --> C{\"Human approves scope?\"}\n    C -->|Clarify| B\n    C -->|Yes| D[\"Generate scoped patch and tests\"]\n    D --> E[\"Human diff review and engine validation\"]\n    E --> F{\"Business and security checks passed?\"}\n    F -->|No| D\n    F -->|Yes| G[\"Authorize release through normal controls\"]\n    G --> H[\"Monitor and record limitations\"]",
+          "file": "site/diagrams/ai-engineering-governed-engineering-workflow-1.svg"
+        }
+      ]
+    },
+    {
+      "path": "reference-implementations/README.md",
+      "title": "Reference Implementations",
+      "group": "reference-implementations",
+      "diagrams": []
+    },
+    {
+      "path": "reference-implementations/finance-model/README.md",
+      "title": "Synthetic finance semantic model lab",
+      "group": "reference-implementations",
+      "diagrams": []
+    },
+    {
+      "path": "reference-implementations/model-documentation-toolkit/README.md",
+      "title": "Semantic model documentation toolkit",
+      "group": "reference-implementations",
+      "diagrams": []
+    },
+    {
+      "path": "reference-implementations/project-roadmap.md",
+      "title": "Portfolio demonstration roadmap",
+      "group": "reference-implementations",
+      "diagrams": []
+    },
+    {
+      "path": "reference-implementations/finance-model/TESTS.md",
+      "title": "Engine validation checklist",
+      "group": "reference-implementations",
+      "diagrams": []
+    },
+    {
+      "path": "frameworks/README.md",
+      "title": "Frameworks",
+      "group": "frameworks",
+      "diagrams": []
+    },
+    {
+      "path": "frameworks/library-component-contract.md",
+      "title": "Reusable library component contract",
+      "group": "frameworks",
+      "diagrams": []
+    },
+    {
+      "path": "frameworks/portfolio-project-alignment.md",
+      "title": "Portfolio Project Alignment",
+      "group": "frameworks",
+      "diagrams": []
+    },
+    {
+      "path": "frameworks/reusable-implementation-frameworks.md",
+      "title": "Reusable Implementation Frameworks",
+      "group": "frameworks",
+      "diagrams": [
+        {
+          "source": "flowchart LR\n    A[Discover] --> B[Develop]\n    B --> C[Validate]\n    C --> D[Deploy]\n    D --> E[Maintain]\n    E --> F[Enhance]\n    F --> C\n    E --> G[Retire]",
+          "file": "site/diagrams/frameworks-reusable-implementation-frameworks-1.svg"
+        }
+      ]
+    },
+    {
+      "path": "frameworks/technical-onboarding.md",
+      "title": "Technical onboarding and readiness checklist",
+      "group": "frameworks",
+      "diagrams": []
+    },
+    {
+      "path": "visuals/README.md",
+      "title": "Visual guide",
+      "group": "resources",
+      "diagrams": []
+    },
+    {
+      "path": "VALIDATION.md",
+      "title": "Validation and release scope",
+      "group": "resources",
+      "diagrams": []
+    }
+  ]
+}

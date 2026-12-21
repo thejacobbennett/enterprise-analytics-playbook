@@ -1,0 +1,146 @@
+<svg width="444pt" height="820pt"
+ viewBox="0.00 0.00 443.50 820.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 802)">
+<title>flow</title>
+<polygon fill="#ffffff" stroke="transparent" points="-18,18 -18,-802 425.5,-802 425.5,18 -18,18"/>
+
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#e9f4f2" stroke="#7a9bac" stroke-width="1.2" d="M293.5,-784C293.5,-784 111.5,-784 111.5,-784 105.5,-784 99.5,-778 99.5,-772 99.5,-772 99.5,-750 99.5,-750 99.5,-744 105.5,-738 111.5,-738 111.5,-738 293.5,-738 293.5,-738 299.5,-738 305.5,-744 305.5,-750 305.5,-750 305.5,-772 305.5,-772 305.5,-778 299.5,-784 293.5,-784"/>
+<text text-anchor="middle" x="202.5" y="-764.6" font-family="Arial" font-size="13.00" fill="#193952">Automated check or consumer</text>
+<text text-anchor="middle" x="202.5" y="-750.6" font-family="Arial" font-size="13.00" fill="#193952">reports issue</text>
+</g>
+
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#e9f4f2" stroke="#7a9bac" stroke-width="1.2" d="M295,-707C295,-707 110,-707 110,-707 104,-707 98,-701 98,-695 98,-695 98,-673 98,-673 98,-667 104,-661 110,-661 110,-661 295,-661 295,-661 301,-661 307,-667 307,-673 307,-673 307,-695 307,-695 307,-701 301,-707 295,-707"/>
+<text text-anchor="middle" x="202.5" y="-687.6" font-family="Arial" font-size="13.00" fill="#193952">Steward records impact, scope</text>
+<text text-anchor="middle" x="202.5" y="-673.6" font-family="Arial" font-size="13.00" fill="#193952">and evidence</text>
+</g>
+
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#668096" stroke-width="1.15" d="M202.5,-737.9C202.5,-730.49 202.5,-722.11 202.5,-714.24"/>
+<polygon fill="#668096" stroke="#668096" stroke-width="1.15" points="204.95,-714.2 202.5,-707.2 200.05,-714.2 204.95,-714.2"/>
+</g>
+
+<g id="node3" class="node">
+<title>C</title>
+<polygon fill="#fff3d8" stroke="#bda264" stroke-width="1.2" points="202.5,-630 21.5,-584 202.5,-538 383.5,-584 202.5,-630"/>
+<text text-anchor="middle" x="202.5" y="-587.6" font-family="Arial" font-size="13.00" fill="#193952">Material risk to decision or</text>
+<text text-anchor="middle" x="202.5" y="-573.6" font-family="Arial" font-size="13.00" fill="#193952">sensitive data?</text>
+</g>
+
+<g id="edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#668096" stroke-width="1.15" d="M202.5,-660.76C202.5,-653.84 202.5,-645.9 202.5,-637.82"/>
+<polygon fill="#668096" stroke="#668096" stroke-width="1.15" points="204.95,-637.38 202.5,-630.38 200.05,-637.38 204.95,-637.38"/>
+</g>
+
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#e9f4f2" stroke="#7a9bac" stroke-width="1.2" d="M177,-497C177,-497 14,-497 14,-497 8,-497 2,-491 2,-485 2,-485 2,-463 2,-463 2,-457 8,-451 14,-451 14,-451 177,-451 177,-451 183,-451 189,-457 189,-463 189,-463 189,-485 189,-485 189,-491 183,-497 177,-497"/>
+<text text-anchor="middle" x="95.5" y="-477.6" font-family="Arial" font-size="13.00" fill="#193952">Contain, communicate and</text>
+<text text-anchor="middle" x="95.5" y="-463.6" font-family="Arial" font-size="13.00" fill="#193952">escalate per incident policy</text>
+</g>
+
+<g id="edge3" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#668096" stroke-width="1.15" d="M166.87,-547.04C152.49,-532.52 136.16,-516.04 122.75,-502.5"/>
+<polygon fill="#668096" stroke="#668096" stroke-width="1.15" points="124.24,-500.53 117.58,-497.28 120.76,-503.98 124.24,-500.53"/>
+<text text-anchor="middle" x="152" y="-515" font-family="Arial" font-size="10.00" fill="#344b60">Yes</text>
+</g>
+
+<g id="node5" class="node">
+<title>E</title>
+<path fill="#e9f4f2" stroke="#7a9bac" stroke-width="1.2" d="M395.5,-492C395.5,-492 225.5,-492 225.5,-492 219.5,-492 213.5,-486 213.5,-480 213.5,-480 213.5,-468 213.5,-468 213.5,-462 219.5,-456 225.5,-456 225.5,-456 395.5,-456 395.5,-456 401.5,-456 407.5,-462 407.5,-468 407.5,-468 407.5,-480 407.5,-480 407.5,-486 401.5,-492 395.5,-492"/>
+<text text-anchor="middle" x="310.5" y="-470.6" font-family="Arial" font-size="13.00" fill="#193952">Prioritize with product owner</text>
+</g>
+
+<g id="edge4" class="edge">
+<title>C&#45;&gt;E</title>
+<path fill="none" stroke="#668096" stroke-width="1.15" d="M238.46,-547.04C254.97,-530.53 274.01,-511.49 288.37,-497.13"/>
+<polygon fill="#668096" stroke="#668096" stroke-width="1.15" points="290.22,-498.74 293.44,-492.06 286.76,-495.28 290.22,-498.74"/>
+<text text-anchor="middle" x="278" y="-515" font-family="Arial" font-size="10.00" fill="#344b60">No</text>
+</g>
+
+<g id="node6" class="node">
+<title>F</title>
+<path fill="#e9f4f2" stroke="#7a9bac" stroke-width="1.2" d="M295.5,-420C295.5,-420 109.5,-420 109.5,-420 103.5,-420 97.5,-414 97.5,-408 97.5,-408 97.5,-386 97.5,-386 97.5,-380 103.5,-374 109.5,-374 109.5,-374 295.5,-374 295.5,-374 301.5,-374 307.5,-380 307.5,-386 307.5,-386 307.5,-408 307.5,-408 307.5,-414 301.5,-420 295.5,-420"/>
+<text text-anchor="middle" x="202.5" y="-400.6" font-family="Arial" font-size="13.00" fill="#193952">Assign functional and technical</text>
+<text text-anchor="middle" x="202.5" y="-386.6" font-family="Arial" font-size="13.00" fill="#193952">resolution</text>
+</g>
+
+<g id="edge5" class="edge">
+<title>D&#45;&gt;F</title>
+<path fill="none" stroke="#668096" stroke-width="1.15" d="M127.02,-450.9C138.89,-442.59 152.5,-433.04 164.87,-424.37"/>
+<polygon fill="#668096" stroke="#668096" stroke-width="1.15" points="166.5,-426.22 170.83,-420.2 163.69,-422.21 166.5,-426.22"/>
+</g>
+
+<g id="edge6" class="edge">
+<title>E&#45;&gt;F</title>
+<path fill="none" stroke="#668096" stroke-width="1.15" d="M285.99,-455.98C272.48,-446.6 255.41,-434.74 240.23,-424.2"/>
+<polygon fill="#668096" stroke="#668096" stroke-width="1.15" points="241.44,-422.06 234.29,-420.08 238.65,-426.08 241.44,-422.06"/>
+</g>
+
+<g id="node7" class="node">
+<title>G</title>
+<path fill="#e9f4f2" stroke="#7a9bac" stroke-width="1.2" d="M209.5,-343C209.5,-343 65.5,-343 65.5,-343 59.5,-343 53.5,-337 53.5,-331 53.5,-331 53.5,-309 53.5,-309 53.5,-303 59.5,-297 65.5,-297 65.5,-297 209.5,-297 209.5,-297 215.5,-297 221.5,-303 221.5,-309 221.5,-309 221.5,-331 221.5,-331 221.5,-337 215.5,-343 209.5,-343"/>
+<text text-anchor="middle" x="137.5" y="-323.6" font-family="Arial" font-size="13.00" fill="#193952">Identify source cause or</text>
+<text text-anchor="middle" x="137.5" y="-309.6" font-family="Arial" font-size="13.00" fill="#193952">definition conflict</text>
+</g>
+
+<g id="edge7" class="edge">
+<title>F&#45;&gt;G</title>
+<path fill="none" stroke="#668096" stroke-width="1.15" d="M183.35,-373.9C176.53,-366.04 168.77,-357.08 161.59,-348.8"/>
+<polygon fill="#668096" stroke="#668096" stroke-width="1.15" points="163.17,-346.88 156.74,-343.2 159.47,-350.09 163.17,-346.88"/>
+</g>
+
+<g id="node8" class="node">
+<title>H</title>
+<path fill="#e9f4f2" stroke="#7a9bac" stroke-width="1.2" d="M217,-256C217,-256 12,-256 12,-256 6,-256 0,-250 0,-244 0,-244 0,-222 0,-222 0,-216 6,-210 12,-210 12,-210 217,-210 217,-210 223,-210 229,-216 229,-222 229,-222 229,-244 229,-244 229,-250 223,-256 217,-256"/>
+<text text-anchor="middle" x="114.5" y="-236.6" font-family="Arial" font-size="13.00" fill="#193952">Approve correction and implement</text>
+<text text-anchor="middle" x="114.5" y="-222.6" font-family="Arial" font-size="13.00" fill="#193952">control</text>
+</g>
+
+<g id="edge8" class="edge">
+<title>G&#45;&gt;H</title>
+<path fill="none" stroke="#668096" stroke-width="1.15" d="M131.46,-296.67C128.68,-286.42 125.36,-274.13 122.39,-263.17"/>
+<polygon fill="#668096" stroke="#668096" stroke-width="1.15" points="124.7,-262.3 120.5,-256.18 119.97,-263.58 124.7,-262.3"/>
+</g>
+
+<g id="node9" class="node">
+<title>I</title>
+<polygon fill="#fff3d8" stroke="#bda264" stroke-width="1.2" points="190.5,-179 3.5,-133 190.5,-87 377.5,-133 190.5,-179"/>
+<text text-anchor="middle" x="190.5" y="-136.6" font-family="Arial" font-size="13.00" fill="#193952">Reconciliation and affected</text>
+<text text-anchor="middle" x="190.5" y="-122.6" font-family="Arial" font-size="13.00" fill="#193952">consumers validated?</text>
+</g>
+
+<g id="edge9" class="edge">
+<title>H&#45;&gt;I</title>
+<path fill="none" stroke="#668096" stroke-width="1.15" d="M131.75,-209.76C139.13,-200.24 148.02,-188.77 156.63,-177.68"/>
+<polygon fill="#668096" stroke="#668096" stroke-width="1.15" points="158.74,-178.95 161.09,-171.92 154.87,-175.95 158.74,-178.95"/>
+</g>
+
+<g id="edge10" class="edge">
+<title>I&#45;&gt;F</title>
+<path fill="none" stroke="#668096" stroke-width="1.15" d="M216.6,-172.89C229.15,-191.59 241.5,-210 241.5,-210 241.5,-210 241.5,-256 241.5,-256 241.5,-256 233.5,-343 233.5,-343 233.5,-343 226.46,-355.04 219.08,-367.65"/>
+<polygon fill="#668096" stroke="#668096" stroke-width="1.15" points="216.89,-366.55 215.47,-373.83 221.12,-369.02 216.89,-366.55"/>
+<text text-anchor="middle" x="247" y="-274" font-family="Arial" font-size="10.00" fill="#344b60">No</text>
+</g>
+
+<g id="node10" class="node">
+<title>J</title>
+<path fill="#e9f4f2" stroke="#7a9bac" stroke-width="1.2" d="M288.5,-46C288.5,-46 92.5,-46 92.5,-46 86.5,-46 80.5,-40 80.5,-34 80.5,-34 80.5,-12 80.5,-12 80.5,-6 86.5,0 92.5,0 92.5,0 288.5,0 288.5,0 294.5,0 300.5,-6 300.5,-12 300.5,-12 300.5,-34 300.5,-34 300.5,-40 294.5,-46 288.5,-46"/>
+<text text-anchor="middle" x="190.5" y="-26.6" font-family="Arial" font-size="13.00" fill="#193952">Close, communicate and prevent</text>
+<text text-anchor="middle" x="190.5" y="-12.6" font-family="Arial" font-size="13.00" fill="#193952">recurrence</text>
+</g>
+
+<g id="edge11" class="edge">
+<title>I&#45;&gt;J</title>
+<path fill="none" stroke="#668096" stroke-width="1.15" d="M190.5,-86.82C190.5,-75.47 190.5,-63.59 190.5,-53.25"/>
+<polygon fill="#668096" stroke="#668096" stroke-width="1.15" points="192.95,-53.03 190.5,-46.03 188.05,-53.03 192.95,-53.03"/>
+<text text-anchor="middle" x="199" y="-64" font-family="Arial" font-size="10.00" fill="#344b60">Yes</text>
+</g>
+</g>
+</svg>

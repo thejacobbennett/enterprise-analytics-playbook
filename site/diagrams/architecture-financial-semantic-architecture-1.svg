@@ -1,0 +1,101 @@
+<svg width="481pt" height="432pt"
+ viewBox="0.00 0.00 481.00 432.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 414)">
+<title>flow</title>
+<polygon fill="#ffffff" stroke="transparent" points="-18,18 -18,-414 463,-414 463,18 -18,18"/>
+
+<g id="node1" class="node">
+<title>L</title>
+<path fill="#e9f4f2" stroke="#7a9bac" stroke-width="1.2" d="M196.5,-396C196.5,-396 24.5,-396 24.5,-396 18.5,-396 12.5,-390 12.5,-384 12.5,-384 12.5,-372 12.5,-372 12.5,-366 18.5,-360 24.5,-360 24.5,-360 196.5,-360 196.5,-360 202.5,-360 208.5,-366 208.5,-372 208.5,-372 208.5,-384 208.5,-384 208.5,-390 202.5,-396 196.5,-396"/>
+<text text-anchor="middle" x="110.5" y="-374.6" font-family="Arial" font-size="13.00" fill="#193952">Ledger facts at defined grain</text>
+</g>
+
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#e9f4f2" stroke="#7a9bac" stroke-width="1.2" d="M184.5,-330C184.5,-330 36.5,-330 36.5,-330 30.5,-330 24.5,-324 24.5,-318 24.5,-318 24.5,-306 24.5,-306 24.5,-300 30.5,-294 36.5,-294 36.5,-294 184.5,-294 184.5,-294 190.5,-294 196.5,-300 196.5,-306 196.5,-306 196.5,-318 196.5,-318 196.5,-324 190.5,-330 184.5,-330"/>
+<text text-anchor="middle" x="110.5" y="-308.6" font-family="Arial" font-size="13.00" fill="#193952">Base scenario measures</text>
+</g>
+
+<g id="edge1" class="edge">
+<title>L&#45;&gt;B</title>
+<path fill="none" stroke="#668096" stroke-width="1.15" d="M110.5,-359.85C110.5,-352.96 110.5,-344.9 110.5,-337.42"/>
+<polygon fill="#668096" stroke="#668096" stroke-width="1.15" points="112.95,-337.2 110.5,-330.2 108.05,-337.2 112.95,-337.2"/>
+</g>
+
+<g id="node3" class="node">
+<title>M</title>
+<path fill="#e9f4f2" stroke="#7a9bac" stroke-width="1.2" d="M209,-259C209,-259 12,-259 12,-259 6,-259 0,-253 0,-247 0,-247 0,-235 0,-235 0,-229 6,-223 12,-223 12,-223 209,-223 209,-223 215,-223 221,-229 221,-235 221,-235 221,-247 221,-247 221,-253 215,-259 209,-259"/>
+<text text-anchor="middle" x="110.5" y="-237.6" font-family="Arial" font-size="13.00" fill="#193952">Governed account classifications</text>
+</g>
+
+<g id="edge2" class="edge">
+<title>B&#45;&gt;M</title>
+<path fill="none" stroke="#668096" stroke-width="1.15" d="M110.5,-293.94C110.5,-285.63 110.5,-275.48 110.5,-266.37"/>
+<polygon fill="#668096" stroke="#668096" stroke-width="1.15" points="112.95,-266.34 110.5,-259.34 108.05,-266.34 112.95,-266.34"/>
+</g>
+
+<g id="node4" class="node">
+<title>T</title>
+<path fill="#e9f4f2" stroke="#7a9bac" stroke-width="1.2" d="M176.5,-188C176.5,-188 66.5,-188 66.5,-188 60.5,-188 54.5,-182 54.5,-176 54.5,-176 54.5,-154 54.5,-154 54.5,-148 60.5,-142 66.5,-142 66.5,-142 176.5,-142 176.5,-142 182.5,-142 188.5,-148 188.5,-154 188.5,-154 188.5,-176 188.5,-176 188.5,-182 182.5,-188 176.5,-188"/>
+<text text-anchor="middle" x="121.5" y="-168.6" font-family="Arial" font-size="13.00" fill="#193952">Period or scenario</text>
+<text text-anchor="middle" x="121.5" y="-154.6" font-family="Arial" font-size="13.00" fill="#193952">transformation</text>
+</g>
+
+<g id="edge3" class="edge">
+<title>M&#45;&gt;T</title>
+<path fill="none" stroke="#668096" stroke-width="1.15" d="M113.05,-222.84C114.28,-214.6 115.78,-204.51 117.17,-195.12"/>
+<polygon fill="#668096" stroke="#668096" stroke-width="1.15" points="119.6,-195.41 118.21,-188.13 114.76,-194.69 119.6,-195.41"/>
+</g>
+
+<g id="node5" class="node">
+<title>C</title>
+<path fill="#e9f4f2" stroke="#7a9bac" stroke-width="1.2" d="M324,-112C324,-112 131,-112 131,-112 125,-112 119,-106 119,-100 119,-100 119,-88 119,-88 119,-82 125,-76 131,-76 131,-76 324,-76 324,-76 330,-76 336,-82 336,-88 336,-88 336,-100 336,-100 336,-106 330,-112 324,-112"/>
+<text text-anchor="middle" x="227.5" y="-90.6" font-family="Arial" font-size="13.00" fill="#193952">Numeric comparisons and ratios</text>
+</g>
+
+<g id="edge4" class="edge">
+<title>T&#45;&gt;C</title>
+<path fill="none" stroke="#668096" stroke-width="1.15" d="M155.33,-141.98C168.14,-133.64 182.67,-124.18 195.33,-115.94"/>
+<polygon fill="#668096" stroke="#668096" stroke-width="1.15" points="196.84,-117.88 201.37,-112.01 194.17,-113.77 196.84,-117.88"/>
+</g>
+
+<g id="node8" class="node">
+<title>P</title>
+<path fill="#e9f4f2" stroke="#7a9bac" stroke-width="1.2" d="M310.5,-46C310.5,-46 144.5,-46 144.5,-46 138.5,-46 132.5,-40 132.5,-34 132.5,-34 132.5,-12 132.5,-12 132.5,-6 138.5,0 144.5,0 144.5,0 310.5,0 310.5,0 316.5,0 322.5,-6 322.5,-12 322.5,-12 322.5,-34 322.5,-34 322.5,-40 316.5,-46 310.5,-46"/>
+<text text-anchor="middle" x="227.5" y="-26.6" font-family="Arial" font-size="13.00" fill="#193952">Statement presentation and</text>
+<text text-anchor="middle" x="227.5" y="-12.6" font-family="Arial" font-size="13.00" fill="#193952">formatting</text>
+</g>
+
+<g id="edge7" class="edge">
+<title>C&#45;&gt;P</title>
+<path fill="none" stroke="#668096" stroke-width="1.15" d="M227.5,-75.94C227.5,-69.04 227.5,-60.87 227.5,-53.08"/>
+<polygon fill="#668096" stroke="#668096" stroke-width="1.15" points="229.95,-53.07 227.5,-46.07 225.05,-53.07 229.95,-53.07"/>
+</g>
+
+<g id="node6" class="node">
+<title>S</title>
+<path fill="#e9f4f2" stroke="#7a9bac" stroke-width="1.2" d="M433,-264C433,-264 258,-264 258,-264 252,-264 246,-258 246,-252 246,-252 246,-230 246,-230 246,-224 252,-218 258,-218 258,-218 433,-218 433,-218 439,-218 445,-224 445,-230 445,-230 445,-252 445,-252 445,-258 439,-264 433,-264"/>
+<text text-anchor="middle" x="345.5" y="-244.6" font-family="Arial" font-size="13.00" fill="#193952">Balance snapshots at closing</text>
+<text text-anchor="middle" x="345.5" y="-230.6" font-family="Arial" font-size="13.00" fill="#193952">boundary</text>
+</g>
+
+<g id="node7" class="node">
+<title>Q</title>
+<path fill="#e9f4f2" stroke="#7a9bac" stroke-width="1.2" d="M421.5,-188C421.5,-188 247.5,-188 247.5,-188 241.5,-188 235.5,-182 235.5,-176 235.5,-176 235.5,-154 235.5,-154 235.5,-148 241.5,-142 247.5,-142 247.5,-142 421.5,-142 421.5,-142 427.5,-142 433.5,-148 433.5,-154 433.5,-154 433.5,-176 433.5,-176 433.5,-182 427.5,-188 421.5,-188"/>
+<text text-anchor="middle" x="334.5" y="-168.6" font-family="Arial" font-size="13.00" fill="#193952">Opening and closing balance</text>
+<text text-anchor="middle" x="334.5" y="-154.6" font-family="Arial" font-size="13.00" fill="#193952">logic</text>
+</g>
+
+<g id="edge5" class="edge">
+<title>S&#45;&gt;Q</title>
+<path fill="none" stroke="#668096" stroke-width="1.15" d="M342.2,-217.8C341.16,-210.77 339.98,-202.9 338.88,-195.45"/>
+<polygon fill="#668096" stroke="#668096" stroke-width="1.15" points="341.25,-194.75 337.8,-188.19 336.4,-195.47 341.25,-194.75"/>
+</g>
+
+<g id="edge6" class="edge">
+<title>Q&#45;&gt;C</title>
+<path fill="none" stroke="#668096" stroke-width="1.15" d="M300.35,-141.98C287.42,-133.64 272.75,-124.18 259.98,-115.94"/>
+<polygon fill="#668096" stroke="#668096" stroke-width="1.15" points="261.09,-113.74 253.88,-112.01 258.43,-117.86 261.09,-113.74"/>
+</g>
+</g>
+</svg>
