@@ -69,6 +69,8 @@ Ongoing enablement can be supported through internal consulting, paired developm
 
 ## Content lifecycle
 
+Use the [risk-based governance and certification framework](data-governance.md#risk-based-access-publication-and-certification) to establish proportional controls, business/technical accountability and appropriate publication requirements.
+
 | Content classification | Typical expectation |
 |---|---|
 | Personal exploration | Limited audience and basic controls |

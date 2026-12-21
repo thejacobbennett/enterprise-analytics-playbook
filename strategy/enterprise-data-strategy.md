@@ -64,6 +64,8 @@ A medallion architecture—Bronze for source-aligned preservation, Silver for cl
 
 ## Governance and accountability
 
+See [Enterprise Data Governance & Stewardship](data-governance.md) for the federated operating model, decision rights, data quality, metadata, master data, semantic and AI governance, certification and operational workflows.
+
 Data governance should establish clear decision rights while preserving appropriate business flexibility.
 
 | Role | Accountability |

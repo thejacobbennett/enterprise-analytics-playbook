@@ -16,7 +16,7 @@ My approach is grounded in experience across finance, business operations, analy
 
 | Area | What you will find |
 |---|---|
-| [Strategy and leadership](strategy/README.md) | Operating philosophy, enterprise data strategy, centers of excellence, self-service and execution readiness |
+| [Strategy and leadership](strategy/README.md) | Operating philosophy, enterprise data strategy, data governance, centers of excellence, self-service and execution readiness |
 | [Architecture](architecture/README.md) | Semantic architecture, cross-system integration, master data and analytical applications |
 | [Engineering standards](engineering-standards/README.md) | Development standards, model quality, DAX, reporting, governance, DevOps and operational procedures |
 | [Technical library](technical-library/README.md) | DAX patterns, UDFs, C# automation, Power Query, SQL, TMDL and validation examples |
@@ -26,7 +26,7 @@ My approach is grounded in experience across finance, business operations, analy
 
 ## Start here
 
-- **Analytics leaders:** [Analytics philosophy](strategy/analytics-philosophy.md), [Center of excellence](strategy/center-of-excellence.md), [Managed self-service](strategy/managed-self-service.md).
+- **Analytics leaders:** [Analytics philosophy](strategy/analytics-philosophy.md), [Enterprise data governance](strategy/data-governance.md), [Center of excellence](strategy/center-of-excellence.md), [Managed self-service](strategy/managed-self-service.md).
 - **Technical architects:** [Semantic model architecture](architecture/semantic-model-architecture.md), [Semantic model development](engineering-standards/semantic-model-development.md), [Development operations](engineering-standards/product-development-devops.md).
 - **Developers:** [DAX library](technical-library/dax-patterns/README.md), [DAX UDFs](technical-library/dax-udfs/README.md), [Tabular Editor automation](technical-library/tabular-editor-csharp/README.md), [Synthetic finance lab](reference-implementations/finance-model/README.md).
 

@@ -89,6 +89,8 @@ Evaluation should occur before and after production deployment.
 
 ## Risk-based AI governance
 
+See [AI governance and readiness within the enterprise governance framework](../strategy/data-governance.md#ai-governance-and-readiness) for use-case accountability, data authorization, evaluation, monitoring and action boundaries.
+
 | Risk profile | Appropriate considerations |
 |---|---|
 | Lower-risk productivity | Approved tools, usage guidance and data protection |

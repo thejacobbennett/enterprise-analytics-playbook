@@ -13,6 +13,7 @@ Use this guide to explore the architecture, operating model, design patterns, an
 | [Star schema: inverted-L](star-schema-inverted-l.svg) | [Alternate model layouts](../architecture/semantic-model-architecture.md#inverted-l) |
 | [Synthetic finance: two facts, conformed dimensions](finance-lab-schema.svg) | [Finance lab schema](../reference-implementations/finance-model/README.md#schema-contract) |
 | [Federated analytics operating model](coe-hub-spoke.svg) | [Center of Excellence](../strategy/center-of-excellence.md#federated-delivery-in-practice) |
+| [Data governance operating model](data-governance-operating-model.svg) | [Enterprise data governance](../strategy/data-governance.md#federated-operating-model-and-decision-rights) |
 | [Shared report layout blueprint](report-layout-blueprint.svg) | [Report development standard](../engineering-standards/report-development.md#example-shared-report-layout) |
 
 ## Workflow and decision diagrams
@@ -22,6 +23,9 @@ Use this guide to explore the architecture, operating model, design patterns, an
 | Analytics value cycle | [Enterprise analytics philosophy](../strategy/analytics-philosophy.md#the-enterprise-analytics-value-cycle) |
 | Enterprise data flow | [Enterprise data strategy](../strategy/enterprise-data-strategy.md#enterprise-architecture) |
 | Technical ownership decision | [Center of Excellence](../strategy/center-of-excellence.md#determining-technical-ownership) |
+| Data product onboarding and certification | [Governance operational workflows](../strategy/data-governance.md#product-onboarding-and-certification) |
+| Data quality and definition issue resolution | [Governance issue resolution](../strategy/data-governance.md#quality-and-definition-issue-resolution) |
+| AI governance readiness gate | [AI governance and readiness](../strategy/data-governance.md#ai-governance-and-readiness) |
 | Managed self-service routing | [Managed self-service](../strategy/managed-self-service.md#routing-analytical-requests) |
 | Directional maturity progression | [Organizational maturity](../strategy/organizational-maturity.md#directional-maturity-model) |
 | Reference implementation gate | [Implementation readiness](../strategy/implementation-readiness.md#reference-implementation-strategy) |

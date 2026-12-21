@@ -15,6 +15,8 @@
 
 ## Data product definition
 
+The [enterprise governance framework](../strategy/data-governance.md#reusable-governance-artifacts) provides a fuller list of reusable governance records, product contracts and readiness checks.
+
 - Business purpose and consumer audience
 - Business owner, technical owner, and support arrangements
 - Source dependencies and data granularity

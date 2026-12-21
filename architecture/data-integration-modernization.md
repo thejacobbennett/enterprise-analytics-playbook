@@ -8,6 +8,8 @@ Enterprise integration is not merely the movement of data into a shared location
 
 ## Master data management
 
+See [master data stewardship and business conformity](../strategy/data-governance.md#master-data-and-business-conformity) for business accountability, decision rights and the distinction between agreeing an identity policy and implementing it.
+
 Master data establishes consistent representations of important business entities. Examples include customers, suppliers, products, locations, assets, employees, and legal entities.
 
 **Local system entities → Entity resolution and crosswalks → Governed enterprise entities.**

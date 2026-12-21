@@ -85,6 +85,8 @@ Technical ownership should be reviewed as capabilities and organizational needs 
 
 ## Operating model safeguards
 
+The [enterprise governance framework](data-governance.md#federated-operating-model-and-decision-rights) defines decision rights, stewardship and escalation separately from technical ownership. Governance and the COE work together; the COE retains engineering expertise and enables distributed development rather than owning every data decision.
+
 An effective distributed model requires clear enterprise standards, shared governance and architecture, defined technical accountability, support and escalation arrangements, accessible training and documentation, practical mechanisms for reviewing significant changes, and ongoing collaboration.
 
 The central team must retain hands-on engineering expertise. Standards and procedures should reflect practical knowledge of developing and maintaining production solutions.
