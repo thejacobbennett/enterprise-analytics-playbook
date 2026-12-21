@@ -51,7 +51,7 @@ Source-system and functional experts must explain how transactions are generated
 
 ### Star schema layouts
 
-A star schema is a logical modeling pattern: a fact table at a documented grain, related to dimensions with unique keys. The two views below show the **same illustrative Sales model**, with one row per sales line and a single-direction, one-to-many relationship from each dimension to the fact. PK denotes a unique dimension key and FK the matching fact key. Neither layout changes DAX filter behavior.
+A star schema is a logical modeling pattern: a fact table at a documented grain, related to dimensions with unique keys. Several facts can share conformed dimensions as appropriate (a collection of related stars). The following diagrams contrast a simple single-fact hub-and-spoke view with a multi-fact inverted-L engineering layout. PK denotes a unique dimension key; corresponding fact keys define the relationships. Both examples prefer one-to-many, single-direction filters from dimensions to facts. Visual organization does not change DAX filter behavior.
 
 #### Hub-and-spoke
 
@@ -61,9 +61,13 @@ Use this layout to communicate the business process and its analytical perspecti
 
 #### Inverted-L
 
-![Inverted-L Sales star schema with Date and Product above, Customer and Entity to the left, and Sales below and right](../visuals/star-schema-inverted-l.svg)
+![Inverted-L multi-fact dimensional model with facts stacked along the left, business dimensions across the top, and date dimensions across the bottom](../visuals/star-schema-inverted-l.svg)
 
-For an engineering workspace, an inverted-L arrangement can be more practical: align commonly used dimensions along the top and left, keep related facts below/right, and minimize crossing relationship lines. For a multi-fact model, group related facts and shared dimensions rather than crowding a single layout; separate subject-area views can make a model easier to review.
+My preferred production-model layout for complex subject areas is an inverted-L arrangement: **facts down the left, business dimensions across the top, and date dimensions across the bottom.** Keep shared dimensions aligned, order tables by analytical relevance, and route relationships into the applicable fact without joining facts directly. The separated date row makes time-filtering paths and role-specific date relationships easier to locate during model review.
+
+In this generic example, Sales, Purchase Receipts and Inventory Snapshot have distinct grains. Product and Location are conformed dimensions shared by all three facts; Customer filters Sales, and Supplier filters Purchase Receipts. Order Date, Receipt Date and Snapshot Date are separate role-specific calendar dimensions. That separation is illustrative: a shared conformed date table may be preferable for cross-fact reporting where the intended filter context is consistent, or multiple roles can be implemented through appropriate active/inactive relationships. Choose date architecture based on business meaning, comparison requirements and filter behavior—not the drawing convention.
+
+The layout allows new facts to extend vertically and new dimensions to extend horizontally, while keeping temporal relationships visually distinct. As complexity increases, group related facts into additional subject-area views rather than forcing every relationship into one canvas.
 
 The important decisions are grain, unique dimension keys, relationship cardinality, direction, role-playing dimensions, and the semantics of any exceptional paths—not which visual arrangement is used. See [Microsoft's star schema guidance](https://learn.microsoft.com/en-us/power-bi/guidance/star-schema) and the [synthetic finance lab](../reference-implementations/finance-model/README.md#schema-contract) for a practical two-fact example.
 

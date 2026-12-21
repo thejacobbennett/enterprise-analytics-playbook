@@ -30,7 +30,7 @@ flowchart TD
     H -->|Yes| I["Publish and steward model"]
 ```
 
-See the [hub-and-spoke and inverted-L examples](../architecture/semantic-model-architecture.md#star-schema-layouts) for alternate ways to organize model diagrams.
+See the [hub-and-spoke and inverted-L examples](../architecture/semantic-model-architecture.md#star-schema-layouts) for alternate ways to organize model diagrams. For complex multi-fact model views, prefer the inverted-L convention: facts down the left, non-date dimensions across the top and date dimensions across the bottom. Arrange the view for readability; choose the actual relationship design according to business grain, semantics and tested filtering.
 
 1. Identify primary decisions, intended consumers, source owner, data freshness expectations and authorization boundaries.
 2. Document every fact grain in one sentence: one row represents what, at which date/time, and for which entity? Identify additive, semi-additive and non-additive fields.

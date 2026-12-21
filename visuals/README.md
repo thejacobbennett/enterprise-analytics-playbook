@@ -10,7 +10,7 @@ Use this guide to explore the architecture, operating model, design patterns, an
 |---|---|
 | [Enterprise analytics overview](playbook-overview.svg) | [Playbook overview](../README.md) |
 | [Star schema: hub-and-spoke](star-schema-hub-spoke.svg) | [Semantic architecture](../architecture/semantic-model-architecture.md#star-schema-layouts) |
-| [Star schema: inverted-L](star-schema-inverted-l.svg) | [Alternate model layouts](../architecture/semantic-model-architecture.md#inverted-l) |
+| [Multi-fact dimensional model: inverted-L](star-schema-inverted-l.svg) | [Alternate model layouts](../architecture/semantic-model-architecture.md#inverted-l) |
 | [Synthetic finance: two facts, conformed dimensions](finance-lab-schema.svg) | [Finance lab schema](../reference-implementations/finance-model/README.md#schema-contract) |
 | [Federated analytics operating model](coe-hub-spoke.svg) | [Center of Excellence](../strategy/center-of-excellence.md#federated-delivery-in-practice) |
 | [Data governance operating model](data-governance-operating-model.svg) | [Enterprise data governance](../strategy/data-governance.md#federated-operating-model-and-decision-rights) |
@@ -42,10 +42,10 @@ Use this guide to explore the architecture, operating model, design patterns, an
 | Safe C# automation | [Tabular Editor scripts](../technical-library/tabular-editor-csharp/README.md#usage-principles) |
 | Analytical asset lifecycle | [Implementation frameworks](../frameworks/reusable-implementation-frameworks.md#analytical-asset-lifecycle) |
 
-## Preview: two layouts, one logical model
+## Preview: two approaches to dimensional model layout
 
 ![Hub-and-spoke Sales star schema](star-schema-hub-spoke.svg)
 
-![Inverted-L Sales star schema](star-schema-inverted-l.svg)
+![Inverted-L multi-fact model: facts left, business dimensions top, dates bottom](star-schema-inverted-l.svg)
 
 [Return to playbook](../README.md)
