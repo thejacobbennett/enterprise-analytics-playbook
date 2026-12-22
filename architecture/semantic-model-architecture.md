@@ -51,19 +51,19 @@ Source-system and functional experts must explain how transactions are generated
 
 ### Star schema layouts
 
-A star schema is a logical modeling pattern: a fact table at a documented grain, related to dimensions with unique keys. Several facts can share conformed dimensions as appropriate (a collection of related stars). The following diagrams contrast a simple single-fact hub-and-spoke view with a multi-fact inverted-L engineering layout. PK denotes a unique dimension key; corresponding fact keys define the relationships. Both examples prefer one-to-many, single-direction filters from dimensions to facts. Visual organization does not change DAX filter behavior.
+A star schema is a logical modeling pattern: a fact table at a documented grain, related to dimensions with unique keys. Several facts can share conformed dimensions as appropriate (a collection of related stars). The following diagrams use the same inverted-L layout for single-fact and multi-fact models. PK denotes a unique dimension key; corresponding fact keys define the relationships. Both examples prefer one-to-many, single-direction filters from dimensions to facts. Visual organization does not change DAX filter behavior.
 
-#### Hub-and-spoke
+#### Single-fact inverted-L
 
-![Hub-and-spoke Sales star schema with Date, Product, Customer and Entity dimensions](../visuals/star-schema-hub-spoke.svg)
+![Single-fact inverted-L Sales star schema with business dimensions above and Date below](../visuals/star-schema-hub-spoke.svg)
 
-Use this layout to communicate the business process and its analytical perspectives. It makes the fact and the role of each dimension obvious in a design discussion.
+Each relationship follows a horizontal run from the fact's right edge and a vertical run to the applicable dimension's inward-facing edge.
 
 #### Inverted-L
 
 ![Inverted-L multi-fact dimensional model with facts stacked along the left, business dimensions across the top, and date dimensions across the bottom](../visuals/star-schema-inverted-l.svg)
 
-My preferred production-model layout for complex subject areas is an inverted-L arrangement: **facts down the left, business dimensions across the top, and date dimensions across the bottom.** Keep shared dimensions aligned, order tables by analytical relevance, and route relationships into the applicable fact without joining facts directly. The separated date row makes time-filtering paths and role-specific date relationships easier to locate during model review.
+The standard layout for all semantic-model diagrams is an inverted-L arrangement: **facts down the left, business dimensions across the top, and date dimensions across the bottom.** Keep shared dimensions aligned, order tables by analytical relevance, and route relationships with distinct horizontal and vertical segments and right-angle elbows into the applicable fact without joining facts directly. Show cardinality and filter direction, and dash inactive relationships. The separated date row makes time-filtering paths and role-specific date relationships easier to locate during model review.
 
 In this generic example, Sales, Purchase Receipts and Inventory Snapshot have distinct grains. Product and Location are conformed dimensions shared by all three facts; Customer filters Sales, and Supplier filters Purchase Receipts. Order Date, Receipt Date and Snapshot Date are separate role-specific calendar dimensions. That separation is illustrative: a shared conformed date table may be preferable for cross-fact reporting where the intended filter context is consistent, or multiple roles can be implemented through appropriate active/inactive relationships. Choose date architecture based on business meaning, comparison requirements and filter behavior—not the drawing convention.
 

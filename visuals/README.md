@@ -9,8 +9,8 @@ This guide highlights architecture, operating models, design patterns and workfl
 | Illustration | Related reading |
 |---|---|
 | [Enterprise analytics overview](playbook-overview.svg) | [Playbook overview](../README.md) |
-| [Star schema: hub-and-spoke](star-schema-hub-spoke.svg) | [Semantic architecture](../architecture/semantic-model-architecture.md#star-schema-layouts) |
-| [Multi-fact dimensional model: inverted-L](star-schema-inverted-l.svg) | [Alternate model layouts](../architecture/semantic-model-architecture.md#inverted-l) |
+| [Star schema: single-fact inverted-L](star-schema-hub-spoke.svg) | [Semantic architecture](../architecture/semantic-model-architecture.md#star-schema-layouts) |
+| [Multi-fact dimensional model: inverted-L](star-schema-inverted-l.svg) | [Multi-fact model layout](../architecture/semantic-model-architecture.md#inverted-l) |
 | [Synthetic finance: two facts, conformed dimensions](finance-lab-schema.svg) | [Finance lab schema](../reference-implementations/finance-model/README.md#schema-contract) |
 | [Federated analytics operating model](coe-hub-spoke.svg) | [Center of Excellence](../strategy/center-of-excellence.md#federated-delivery-in-practice) |
 | [Data governance operating model](data-governance-operating-model.svg) | [Enterprise data governance](../strategy/data-governance.md#federated-operating-model-and-decision-rights) |
@@ -32,9 +32,9 @@ This guide highlights architecture, operating models, design patterns and workfl
 | Governed AI | [Enterprise AI](../ai-engineering/enterprise-ai-agentic-development.md#governed-ai-architecture) |
 | Safe C# automation | [Tabular Editor scripts](../technical-library/tabular-editor-csharp/README.md#usage-principles) |
 
-## Preview: two approaches to dimensional model layout
+## Preview: consistent inverted-L dimensional model layout
 
-![Hub-and-spoke Sales star schema](star-schema-hub-spoke.svg)
+![Single-fact inverted-L Sales star schema](star-schema-hub-spoke.svg)
 
 ![Inverted-L multi-fact model: facts left, business dimensions top, dates bottom](star-schema-inverted-l.svg)
 

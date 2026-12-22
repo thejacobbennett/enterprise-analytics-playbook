@@ -17,7 +17,7 @@ Use shared models where common meaning and security matter. A model can span adj
 
 ## Model design procedure
 
-See the [hub-and-spoke and inverted-L examples](../architecture/semantic-model-architecture.md#star-schema-layouts) for alternate ways to organize model diagrams. For complex multi-fact model views, prefer the inverted-L convention: facts down the left, non-date dimensions across the top and date dimensions across the bottom. Arrange the view for readability; choose the actual relationship design according to business grain, semantics and tested filtering.
+See the [single- and multi-fact inverted-L examples](../architecture/semantic-model-architecture.md#star-schema-layouts). Use the inverted-L convention for all model depictions: facts stacked on the left, business dimensions across the top and date dimensions across the bottom. Route relationships with distinct horizontal lanes from fact ports and vertical lanes to dimension ports, using right-angle elbows (no diagonal lines). Show cardinality and filter direction, and dash inactive relationships. Choose actual relationships according to business grain, semantics and tested filtering.
 
 1. Identify primary decisions, intended consumers, source owner, data freshness expectations and authorization boundaries.
 2. Document every fact grain in one sentence: one row represents what, at which date/time, and for which entity? Identify additive, semi-additive and non-additive fields.
