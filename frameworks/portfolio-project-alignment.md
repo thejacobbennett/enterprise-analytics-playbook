@@ -17,6 +17,16 @@ The technical projects accompanying this playbook can demonstrate practical appl
 | Analytics DevOps toolkit | Source control, automation, testing and release management |
 | COE management framework | Technical ownership, prioritization, asset lifecycle and operational visibility |
 
+## Current public demonstrations
+
+- [Finance Insights](https://github.com/thejacobbennett/finance-insights-reporting) — recorded synthetic reporting demo; not a live semantic model.
+- [Reporting Studio](https://github.com/thejacobbennett/reporting-studio) — design, standards checks and PBIR generation.
+- [Data Enablement Portal](https://github.com/thejacobbennett/data-enablement-portal) — illustrative model catalogue, dictionary and lineage.
+- [Finance lab and worked case](../reference-implementations/finance-model/defensibility-case.md) — executable independent arithmetic and sensitivity evidence.
+- [Governed analytical answers](../ai-engineering/analytical-answer-evaluation.md) — deterministic reference evaluator, not an LLM.
+
+See [the current roadmap](../reference-implementations/project-roadmap.md) for boundaries and remaining work. The public examples do not share a live model.
+
 ## Recommended case study structure
 
 1. Business problem and intended users
@@ -28,6 +38,7 @@ The technical projects accompanying this playbook can demonstrate practical appl
 7. Demonstrated functionality
 8. Limitations and future improvements
 9. Alignment with the enterprise analytics playbook
+10. Sensitivity, exclusions, independent evidence, and downstream impact (see [Analytical Integrity & Defensibility](../strategy/analytical-integrity-defensibility.md))
 
 Use synthetic or publicly authorized data in demonstrations. Clearly distinguish proposed capabilities, prototypes, and measured production outcomes.
 

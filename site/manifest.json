@@ -61,6 +61,12 @@
       "diagrams": []
     },
     {
+      "path": "strategy/analytical-integrity-defensibility.md",
+      "title": "Analytical Integrity & Defensibility",
+      "group": "strategy",
+      "diagrams": []
+    },
+    {
       "path": "strategy/center-of-excellence.md",
       "title": "Central Analytics & Center of Excellence",
       "group": "strategy",
@@ -360,6 +366,12 @@
       "diagrams": []
     },
     {
+      "path": "ai-engineering/analytical-answer-evaluation.md",
+      "title": "Evaluating governed analytical answers",
+      "group": "ai-engineering",
+      "diagrams": []
+    },
+    {
       "path": "reference-implementations/README.md",
       "title": "Reference Implementations",
       "group": "reference-implementations",
@@ -368,6 +380,12 @@
     {
       "path": "reference-implementations/finance-model/README.md",
       "title": "Synthetic finance semantic model lab",
+      "group": "reference-implementations",
+      "diagrams": []
+    },
+    {
+      "path": "reference-implementations/finance-model/defensibility-case.md",
+      "title": "Worked case: defensible gross margin",
       "group": "reference-implementations",
       "diagrams": []
     },

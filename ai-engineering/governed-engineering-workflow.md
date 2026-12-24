@@ -14,6 +14,10 @@ Use AI to accelerate discovery, explanation, implementation, test generation and
 
 A safe metadata-enrichment use case is drafting descriptions from approved schema and expressions. Review them against official definitions and save by stable table/object name; avoid overwriting reviewed metadata. Use separate restricted technical metadata for expression details. Do not assume fluent generated descriptions are correct.
 
+## Evidence for analytical answers
+
+Use the [governed analytical-answer evaluation](analytical-answer-evaluation.md) as a reference contract for checking grounding, scope, abstention, and independent expected results. Its simulated authorization and deterministic arithmetic are not a claim of deployed security or agent reliability.
+
 ## Example agent instruction
 
 > Read only the provided synthetic contract. Identify every assumption. Suggest a minimal patch and targeted tests. Do not create or modify credentials, roles, workspaces, production resources, or source data. No deploy or save until a human approves an engine-validated diff. Report uncertainty and unsatisfied prerequisites.

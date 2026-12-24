@@ -31,6 +31,10 @@ Relationships: Date[Date] → Ledger[Date] and BalanceSnapshot[Date]; Entity[Ent
 
 The ledger contains complete Actual data through June 2025, Budget for all months, Forecast for all 2025 months. Costs and revenue use positive magnitudes. Quantity exists only for revenue rows. Cash snapshots exist through the last actual month; cash movement is a simplified synthetic field included for reconciliation (not a real cash-flow accounting rule). The first month has no opening snapshot within the observed history. Date filters preserve entity, account and scenario context unless the measure intentionally changes scenario or classification. Distinguish missing data from 0.
 
+## Worked case and sensitivity
+
+The [gross margin case](defensibility-case.md) traces a specific metric from the included ledger, reconciles scope, changes assumptions while preserving its baseline, and tests a deterministic analytical-answer contract. It is separate from the Summit Ridge demo and its July–June fiscal calendar.
+
 ## Checks
 
 Run `python validate_fixture.py` from this folder. It validates dimension uniqueness, fact grain, foreign keys, cutoff, snapshot reconciliation and independent arithmetic. `expected_results.json` contains fixture-specific expected values for June 2025 and boundary tests. [Manual engine test checklist](TESTS.md) specifies tests that still require Power BI. Use synthetic values only; no organizational metrics are included.

@@ -34,6 +34,10 @@ The [enterprise governance framework](../strategy/data-governance.md#reusable-go
 - Time context and dependencies
 - Validation approach, known limitations, and change history
 
+## Analytical evidence record
+
+For a material result, record decision, source and grain, definition and assumptions, inclusion/exclusion rules, versioned input and expected result, observed test status/environment, and expected change under an alternate assumption. Identify affected downstream assets and record owner/reviewer and unresolved limitations. See the [analytical defensibility framework](../strategy/analytical-integrity-defensibility.md) and [worked example](../reference-implementations/finance-model/defensibility-case.md).
+
 ## Architecture decision record
 
 - Business and technical context

@@ -28,6 +28,10 @@ Improve an organization's sustainable ability to make informed decisions by esta
 
 Trust encourages reuse. Reuse accelerates delivery. Effective engineering practices and enablement support adoption. Demonstrated value justifies further investment in the foundation.
 
+## Analytical integrity
+
+The [analytical defensibility framework](analytical-integrity-defensibility.md) puts trust through transparency into practice: explain the decision, source, assumptions, exclusions, reproducibility and sensitivity of the result.
+
 ## Defining successful enterprise analytics
 
 Success is not measured by how much development is performed centrally, how many users create their own reports, or how many technologies an organization adopts. It is measured by the organization's ability to:

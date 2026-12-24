@@ -14,6 +14,10 @@ My approach is grounded in experience across finance, business operations, analy
 
 ![Enterprise analytics from data foundations through governed semantics to decision experiences](visuals/playbook-overview.svg)
 
+## Analytical integrity and defensibility
+
+How do we know the numbers are trustworthy? My [analytical defensibility framework](strategy/analytical-integrity-defensibility.md) connects purpose, provenance, assumptions, scope, validation and sensitivity. Explore the [worked reproducible finance case](reference-implementations/finance-model/defensibility-case.md) and [current portfolio roadmap](reference-implementations/project-roadmap.md) for practical evidence and clear limitations.
+
 ## Explore the playbook
 
 | Area | What you will find |
@@ -23,7 +27,7 @@ My approach is grounded in experience across finance, business operations, analy
 | [Engineering standards](engineering-standards/README.md) | Development standards, model quality, DAX, reporting, governance, DevOps and operational procedures |
 | [Technical library](technical-library/README.md) | DAX patterns, UDFs, C# automation, Power Query, SQL, TMDL and validation examples |
 | [AI engineering](ai-engineering/README.md) | Governed AI, semantic context and responsible agentic development |
-| [Reference implementations](reference-implementations/README.md) | Synthetic finance model, documentation toolkit and proposed project demonstrations |
+| [Reference implementations](reference-implementations/README.md) | Synthetic finance model, worked case, documentation toolkit and current portfolio roadmap |
 | [Implementation frameworks](frameworks/README.md) | Reusable discovery, readiness, data-product and portfolio templates |
 
 ## Start here
