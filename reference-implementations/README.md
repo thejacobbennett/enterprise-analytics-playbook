@@ -7,6 +7,7 @@ Independent examples to demonstrate implementation.
 ## Contents
 
 - [Synthetic finance semantic model lab](finance-model/README.md)
+- [Worked case: defensible gross margin](finance-model/defensibility-case.md)
 - [Semantic model documentation toolkit](model-documentation-toolkit/README.md)
 - [Portfolio demonstration roadmap](project-roadmap.md)
 

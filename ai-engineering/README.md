@@ -8,5 +8,6 @@ Governed AI and responsible development practices.
 
 - [Enterprise AI & Agentic Development](enterprise-ai-agentic-development.md)
 - [Governed AI-assisted development workflow](governed-engineering-workflow.md)
+- [Evaluating governed analytical answers](analytical-answer-evaluation.md)
 
 [Return to portfolio](../README.md)
